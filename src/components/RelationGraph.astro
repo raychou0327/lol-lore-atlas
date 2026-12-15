@@ -1,0 +1,238 @@
+---
+interface GraphNode {
+  id: string;
+  name: string;
+  region: string;
+  avatarUrl: string;
+  href: string;
+  isFocus?: boolean;
+}
+
+interface GraphEdge {
+  source: string;
+  target: string;
+  type: string;
+  label: string;
+  description: string;
+}
+
+interface Props {
+  nodes: GraphNode[];
+  edges: GraphEdge[];
+  height?: string;
+  showFilters?: boolean;
+}
+
+const { nodes, edges, height = '420px', showFilters = false } = Astro.props;
+const payload = JSON.stringify({ nodes, edges });
+---
+
+<div class="rel-graph-wrapper" data-graph={payload}>
+  {showFilters && (
+    <div class="rel-graph__filters" role="group" aria-label="篩選關係類型">
+      <button type="button" class="filter-chip is-active" data-type="all">全部關係</button>
+      <button type="button" class="filter-chip" data-type="family">血親／姊妹</button>
+      <button type="button" class="filter-chip" data-type="ally">盟友／搭檔</button>
+      <button type="button" class="filter-chip" data-type="rival">宿敵／對立</button>
+    </div>
+  )}
+
+  <div class="rel-graph__canvas" style={`height: ${height};`}></div>
+
+  <div class="rel-graph__inspector">
+    <span class="rel-graph__hint">點擊任一英雄頭像可前往介紹頁；點擊連線可查看兩人關係詳情。</span>
+  </div>
+</div>
+
+<style>
+  .rel-graph-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .rel-graph__filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .filter-chip {
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-subtle);
+    background: rgba(13, 24, 41, 0.85);
+    color: var(--text-muted);
+    font-size: 0.84rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .filter-chip.is-active,
+  .filter-chip:hover {
+    border-color: var(--gold);
+    color: var(--gold-bright);
+    background: rgba(200, 155, 60, 0.18);
+  }
+
+  .rel-graph__canvas {
+    width: 100%;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-subtle);
+    background: radial-gradient(circle at center, rgba(16, 36, 61, 0.7) 0%, rgba(6, 13, 24, 0.95) 100%);
+  }
+
+  .rel-graph__inspector {
+    padding: 0.85rem 1.1rem;
+    border-radius: 10px;
+    background: rgba(10, 20, 36, 0.85);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.92rem;
+    color: var(--text-main);
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+  }
+
+  .rel-graph__hint {
+    color: var(--text-muted);
+  }
+</style>
+
+<script>
+  import cytoscape from 'cytoscape';
+
+  const EDGE_COLORS: Record<string, string> = {
+    family: '#f472b6',
+    ally: '#0ac8b9',
+    rival: '#f97316',
+    mentor: '#facc15',
+  };
+
+  function initGraph(wrapper: HTMLElement) {
+    const raw = wrapper.dataset.graph;
+    const container = wrapper.querySelector<HTMLElement>('.rel-graph__canvas');
+    const inspector = wrapper.querySelector<HTMLElement>('.rel-graph__inspector');
+    if (!raw || !container || !inspector) return;
+
+    const { nodes, edges } = JSON.parse(raw);
+
+    const cy = cytoscape({
+      container,
+      elements: [
+        ...nodes.map((n: any) => ({
+          data: {
+            id: n.id,
+            label: n.name,
+            avatarUrl: n.avatarUrl,
+            href: n.href,
+            isFocus: Boolean(n.isFocus),
+          },
+        })),
+        ...edges.map((e: any, idx: number) => ({
+          data: {
+            id: `edge-${idx}`,
+            source: e.source,
+            target: e.target,
+            type: e.type,
+            label: e.label,
+            description: e.description,
+            color: EDGE_COLORS[e.type] || '#93a4bc',
+          },
+        })),
+      ],
+      style: [
+        {
+          selector: 'node',
+          style: {
+            width: 58,
+            height: 58,
+            'background-image': 'data(avatarUrl)',
+            'background-fit': 'cover',
+            'border-width': 2.5,
+            'border-color': '#c89b3c',
+            label: 'data(label)',
+            color: '#f0e6d2',
+            'font-size': 12,
+            'text-valign': 'bottom',
+            'text-margin-y': 7,
+            'text-outline-color': '#060d18',
+            'text-outline-width': 2,
+          },
+        },
+        {
+          selector: 'node[?isFocus]',
+          style: {
+            width: 72,
+            height: 72,
+            'border-width': 4,
+            'border-color': '#0ac8b9',
+          },
+        },
+        {
+          selector: 'edge',
+          style: {
+            width: 2.5,
+            'line-color': 'data(color)',
+            'curve-style': 'bezier',
+            label: 'data(label)',
+            color: '#dbe6f5',
+            'font-size': 11,
+            'text-background-color': '#091428',
+            'text-background-opacity': 0.85,
+            'text-background-padding': '3px',
+            'text-rotation': 'autorotate',
+          },
+        },
+        {
+          selector: 'edge:selected',
+          style: {
+            width: 4.5,
+          },
+        },
+      ],
+      layout: {
+        name: 'cose',
+        animate: false,
+        padding: 36,
+        nodeRepulsion: () => 9500,
+        idealEdgeLength: () => 135,
+      },
+      userZoomingEnabled: true,
+      userPanningEnabled: true,
+    });
+
+    cy.on('tap', 'node', (evt) => {
+      const node = evt.target;
+      const href = node.data('href');
+      if (href && !node.data('isFocus')) {
+        window.location.href = href;
+      }
+    });
+
+    cy.on('tap', 'edge', (evt) => {
+      const edge = evt.target;
+      const sourceName = edge.source().data('label');
+      const targetName = edge.target().data('label');
+      const relLabel = edge.data('label');
+      const desc = edge.data('description');
+      inspector.innerHTML = `<div><strong style="color:#f0e6d2;">${sourceName} ⇄ ${targetName}（${relLabel}）</strong>：${desc}</div>`;
+    });
+
+    // 篩選按鈕
+    wrapper.querySelectorAll<HTMLButtonElement>('.filter-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const type = btn.dataset.type || 'all';
+        wrapper.querySelectorAll('.filter-chip').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+
+        cy.edges().forEach((edge) => {
+          const visible = type === 'all' || edge.data('type') === type;
+          edge.style('display', visible ? 'element' : 'none');
+        });
+      });
+    });
+  }
+
+  document.querySelectorAll<HTMLElement>('.rel-graph-wrapper').forEach(initGraph);
+</script>

@@ -1,0 +1,308 @@
+---
+import '../styles/global.css';
+import champions from '../data/champions.json';
+import { getAvatarUrl } from '../utils/ddragon';
+import { withBase } from '../utils/paths';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = '英雄聯盟遊戲介紹、角色背景資料、關聯故事、互動關係圖譜與 2.5D 立體動態立繪。' } = Astro.props;
+const currentPath = Astro.url.pathname;
+const homeHref = withBase('');
+const championsHref = withBase('champions/');
+const graphHref = withBase('graph/');
+
+const groupedByRegion = champions.reduce<Record<string, typeof champions>>((acc, champ) => {
+  if (!acc[champ.region]) acc[champ.region] = [];
+  acc[champ.region].push(champ);
+  return acc;
+}, {});
+const regionEntries = Object.entries(groupedByRegion);
+---
+
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href={homeHref} class="brand" aria-label="返回首頁">
+          <span class="brand-mark">LoL</span>
+        </a>
+
+        <nav class="nav-links" aria-label="主導覽列">
+          <a href={homeHref} class={currentPath === homeHref ? 'active' : ''}>首頁</a>
+
+          <div class="nav-dropdown">
+            <a
+              href={championsHref}
+              class={`nav-dropdown__trigger ${currentPath.includes('/champions') ? 'active' : ''}`}
+            >
+              英雄總覽
+              <span class="nav-caret" aria-hidden="true">▾</span>
+            </a>
+
+            <div class="nav-dropdown__panel" role="menu" aria-label="依陣營快速前往英雄">
+              <div class="nav-dropdown__scroll">
+                <div
+                  class="nav-dropdown__columns"
+                  style={`grid-template-columns: repeat(${regionEntries.length}, 152px);`}
+                >
+                  {regionEntries.map(([region, list]) => (
+                    <div class="nav-region-col">
+                      <div class="nav-region-title">
+                        <span>{region}</span>
+                        <span class="nav-region-count">{list.length}</span>
+                      </div>
+                      <ul class="nav-region-list">
+                        {list.map((c) => (
+                          <li>
+                            <a href={withBase(`champions/${c.id}/`)} class="nav-champ-link" role="menuitem">
+                              <img
+                                src={getAvatarUrl(c.ddragonKey)}
+                                alt=""
+                                class="nav-champ-avatar"
+                                decoding="async"
+                              />
+                              <span class="nav-champ-name">{c.name}</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </div>
+              <div class="nav-dropdown__footer">
+                <a href={championsHref} class="nav-all-link">瀏覽完整英雄總覽與搜尋（共 {champions.length} 位）→</a>
+              </div>
+            </div>
+          </div>
+
+          <a href={graphHref} class={currentPath.includes('/graph') ? 'active' : ''}>互動關係圖譜</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p style="margin: 0 0 0.5rem; color: var(--gold-bright);">
+          英雄聯盟非官方粉絲資料庫
+        </p>
+        <p style="margin: 0;">
+          本網站依據 Riot Games「Legal Jibber Jabber」政策使用 Riot Games 所擁有之素材製作。Riot Games 並未背書或贊助本專案，本網站內容亦不代表 Riot Games 或任何官方人員之觀點。英雄聯盟（League of Legends）及所有相關商標與資產皆為 Riot Games, Inc. 之財產。
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .nav-links {
+    align-items: center;
+  }
+
+  .nav-dropdown {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .nav-dropdown__trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.35rem 0;
+  }
+
+  .nav-caret {
+    font-size: 0.72rem;
+    transition: transform 0.2s ease;
+  }
+
+  .nav-dropdown:hover .nav-caret,
+  .nav-dropdown:focus-within .nav-caret {
+    transform: rotate(180deg);
+  }
+
+  .nav-dropdown::after {
+    content: '';
+    position: absolute;
+    left: -32px;
+    right: -16px;
+    top: 100%;
+    height: 16px;
+  }
+
+  /* 以整個 header（全寬）為基準靠右對齊並向左橫向展開，避免左側超出視窗被裁切 */
+  .nav-dropdown__panel {
+    position: fixed;
+    top: calc(100% + 4px);
+    right: 1rem;
+    left: auto;
+    transform: translateY(8px);
+    width: max-content;
+    max-width: calc(100vw - 2rem);
+    padding: 1rem 1.15rem 0.85rem;
+    border-radius: 14px;
+    background: rgba(9, 18, 32, 0.985);
+    border: 1px solid var(--border-gold);
+    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.78);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+    z-index: 60;
+  }
+
+  .nav-dropdown:hover .nav-dropdown__panel,
+  .nav-dropdown:focus-within .nav-dropdown__panel {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nav-dropdown__scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-behavior: auto;
+    will-change: scroll-position;
+    padding-bottom: 0.55rem;
+    scrollbar-width: auto;
+    scrollbar-color: rgba(200, 155, 60, 0.55) rgba(255, 255, 255, 0.06);
+  }
+
+  .nav-dropdown__scroll::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .nav-dropdown__scroll::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 999px;
+  }
+
+  .nav-dropdown__scroll::-webkit-scrollbar-thumb {
+    background: rgba(200, 155, 60, 0.55);
+    border-radius: 999px;
+  }
+
+  .nav-dropdown__scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(200, 155, 60, 0.85);
+  }
+
+  /* 強制單排水平多欄，絕不往下折疊 */
+  .nav-dropdown__columns {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: start;
+    gap: 0.85rem;
+    width: max-content;
+  }
+
+  .nav-region-col {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid var(--border-subtle);
+    padding-right: 0.8rem;
+    min-width: 0;
+    contain: content;
+  }
+
+  .nav-region-col:last-child {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .nav-region-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--gold);
+    padding-bottom: 0.45rem;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-subtle);
+    white-space: nowrap;
+  }
+
+  .nav-region-count {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    background: rgba(147, 164, 188, 0.14);
+    padding: 0.05rem 0.45rem;
+    border-radius: 999px;
+  }
+
+  .nav-region-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 0.2rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.26rem;
+    max-height: 58vh;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(200, 155, 60, 0.45) transparent;
+  }
+
+  .nav-champ-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.28rem 0.4rem;
+    border-radius: 8px;
+    color: var(--text-main);
+    font-size: 0.85rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .nav-champ-link:hover {
+    background: rgba(200, 155, 60, 0.16);
+    color: var(--gold-bright);
+  }
+
+  .nav-champ-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1px solid var(--border-gold);
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  .nav-dropdown__footer {
+    margin-top: 0.85rem;
+    padding-top: 0.7rem;
+    border-top: 1px solid var(--border-subtle);
+    text-align: right;
+  }
+
+  .nav-all-link {
+    font-size: 0.82rem;
+    color: var(--cyan);
+  }
+
+  .nav-all-link:hover {
+    color: var(--gold-bright);
+  }
+</style>

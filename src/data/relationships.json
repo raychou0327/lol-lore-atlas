@@ -1,0 +1,744 @@
+[
+  {
+    "source": "jinx",
+    "target": "vi",
+    "type": "family",
+    "label": "姊妹／對立",
+    "description": "兩人曾是佐恩相依為命的親姊妹，卻因一場悲劇徹底決裂，如今分處法律與混亂的兩端。"
+  },
+  {
+    "source": "vi",
+    "target": "caitlyn",
+    "type": "ally",
+    "label": "執法搭檔",
+    "description": "性格一衝動一冷靜，卻是皮爾托福最具默契的調查與執法夥伴，彼此深深信任。"
+  },
+  {
+    "source": "jinx",
+    "target": "caitlyn",
+    "type": "rival",
+    "label": "頭號宿敵",
+    "description": "吉茵珂絲視凱特琳為搶走姊姊的眼中釘，凱特琳則將追捕吉茵珂絲視為守護雙城的關鍵。"
+  },
+  {
+    "source": "ekko",
+    "target": "jinx",
+    "type": "rival",
+    "label": "昔日玩伴",
+    "description": "年少時曾是無話不談的青梅竹馬，如今艾克只能痛心地看著她沉淪於破壞與混亂。"
+  },
+  {
+    "source": "ekko",
+    "target": "vi",
+    "type": "ally",
+    "label": "底城舊識",
+    "description": "在佐恩街頭一同成長的夥伴，雖然立場偶有摩擦，關鍵時刻仍願意並肩守護底城。"
+  },
+  {
+    "source": "jayce",
+    "target": "viktor",
+    "type": "rival",
+    "label": "決裂搭檔",
+    "description": "共同開創海克斯科技的摯友，最終因科技倫理與「光榮進化」的理念衝突走向對立。"
+  },
+  {
+    "source": "jayce",
+    "target": "caitlyn",
+    "type": "ally",
+    "label": "家族舊識",
+    "description": "兩人自幼相識，凱特琳家族長期資助杰西的研究，雙方在雙城危機中多次互相支援。"
+  },
+  {
+    "source": "jayce",
+    "target": "vi",
+    "type": "ally",
+    "label": "裝備支援",
+    "description": "菲艾所使用的海克斯科技重型拳套出自杰西之手，兩人因對抗佐恩地下勢力而產生交集。"
+  },
+  {
+    "source": "heimerdinger",
+    "target": "jayce",
+    "type": "mentor",
+    "label": "昔日師徒",
+    "description": "漢默丁格曾提拔並指導杰西，卻因對海克斯科技潛在風險的意見不合而被迫離開議會。"
+  },
+  {
+    "source": "heimerdinger",
+    "target": "ekko",
+    "type": "ally",
+    "label": "忘年搭檔",
+    "description": "走入佐恩後的漢默丁格與艾克一拍即合，攜手研發造福底城的創新裝置。"
+  },
+  {
+    "source": "viktor",
+    "target": "blitzcrank",
+    "type": "mentor",
+    "label": "造物淵源",
+    "description": "維克特是最初設計布里茨的發明家，這具蒸汽魔像後來發展出獨立守護弱小的靈魂。"
+  },
+  {
+    "source": "singed",
+    "target": "warwick",
+    "type": "rival",
+    "label": "改造與實驗體",
+    "description": "辛吉德殘酷的人體煉金實驗將沃維克改造成嗜血巨獸，留下難以磨滅的痛苦記憶。"
+  },
+  {
+    "source": "warwick",
+    "target": "vi",
+    "type": "family",
+    "label": "殘存羈絆",
+    "description": "沃維克破碎的人類記憶深處，仍殘留著對過去守護菲艾與吉茵珂絲的模糊印象。"
+  },
+  {
+    "source": "jinx",
+    "target": "ziggs",
+    "type": "ally",
+    "label": "爆破好友",
+    "description": "同樣熱愛炸藥與混亂的兩人曾在雙城一拍即合，展開一場又一場失控的爆破狂歡。"
+  },
+  {
+    "source": "ekko",
+    "target": "zeri",
+    "type": "ally",
+    "label": "底城戰友",
+    "description": "同為守護佐恩普通居民的新世代英雄，彼此聯手對抗煉金男爵的剝削。"
+  },
+  {
+    "source": "zeri",
+    "target": "renata",
+    "type": "rival",
+    "label": "反抗與霸權",
+    "description": "婕莉誓言保護底城工人家庭，與靠煉金藥劑操控佐恩命脈的睿娜妲站在對立面。"
+  },
+  {
+    "source": "camille",
+    "target": "renata",
+    "type": "rival",
+    "label": "暗影角力",
+    "description": "卡蜜兒代表皮爾托福菲羅斯家族的舊秩序，與迅速崛起的佐恩煉金女爵暗中交鋒。"
+  },
+  {
+    "source": "seraphine",
+    "target": "caitlyn",
+    "type": "ally",
+    "label": "雙城共鳴",
+    "description": "同為皮爾托福人，瑟菈紛以歌聲凝聚雙城人心，期盼帶來比執法更溫柔的和解。"
+  },
+  {
+    "source": "orianna",
+    "target": "singed",
+    "type": "family",
+    "label": "命運牽連",
+    "description": "奧莉安娜的機械之軀與佐恩毒氣悲劇緊密相連，背後亦牽動著雙城最深沉的親情執念。"
+  },
+  {
+    "source": "mel",
+    "target": "jayce",
+    "type": "ally",
+    "label": "議會盟友",
+    "description": "梅爾在皮爾托福議會大力扶持杰西推動海克斯科技，兩人既是政治夥伴也是深厚知己。"
+  },
+  {
+    "source": "ambessa",
+    "target": "mel",
+    "type": "family",
+    "label": "母女／對立",
+    "description": "安比薩以鐵血狼性要求女兒，梅爾則拒絕殘酷統治，母女因權力與理念爆發正面衝突。"
+  },
+  {
+    "source": "singed",
+    "target": "riven",
+    "type": "rival",
+    "label": "戰場陰影",
+    "description": "辛吉德替諾克薩斯研製的生化武器在愛歐尼亞戰場無差別轟炸，直接粉碎了雷玟的信仰。"
+  },
+  {
+    "source": "urgot",
+    "target": "swain",
+    "type": "rival",
+    "label": "放逐之仇",
+    "description": "烏爾加特曾是諾克薩斯劊子手，遭斯溫設計流放至佐恩毒坑後對其懷恨在心。"
+  },
+  {
+    "source": "darius",
+    "target": "draven",
+    "type": "family",
+    "label": "親兄弟",
+    "description": "從孤兒一路相依為命的諾克薩斯兄弟，一人成為帝國統帥，一人成為競技場巨星。"
+  },
+  {
+    "source": "darius",
+    "target": "swain",
+    "type": "ally",
+    "label": "崔法利議會",
+    "description": "分別代表「力量」與「遠見」，兩人聯手推翻舊暴政並共同統治新諾克薩斯。"
+  },
+  {
+    "source": "swain",
+    "target": "leblanc",
+    "type": "rival",
+    "label": "暗影博弈",
+    "description": "諾克薩斯大將軍與黑色玫瑰首腦之間的權謀死對頭，彼此算計卻又默契防範共同大敵。"
+  },
+  {
+    "source": "leblanc",
+    "target": "vladimir",
+    "type": "ally",
+    "label": "黑色玫瑰元老",
+    "description": "兩人共同創立秘密結社黑色玫瑰，數百年來在諾克薩斯暗影中編織政治與魔法陰謀。"
+  },
+  {
+    "source": "leblanc",
+    "target": "mordekaiser",
+    "type": "rival",
+    "label": "背叛與封印",
+    "description": "勒布朗曾聯手背叛並封印鐵鎧冥魂，至今仍不斷佈局以防這位遠古暴君歸來。"
+  },
+  {
+    "source": "leblanc",
+    "target": "rell",
+    "type": "rival",
+    "label": "實驗與復仇",
+    "description": "黑色玫瑰殘酷培育銳兒作為對抗魔鬥凱薩的兵器，銳兒叛逃後誓言徹底摧毀結社。"
+  },
+  {
+    "source": "leblanc",
+    "target": "ambessa",
+    "type": "rival",
+    "label": "家族血仇",
+    "description": "黑色玫瑰與梅德拉達家族勢同水火，迫使安比薩不惜遠征皮爾托福尋求新兵器。"
+  },
+  {
+    "source": "vladimir",
+    "target": "briar",
+    "type": "mentor",
+    "label": "血魔法造物",
+    "description": "布蕾爾是黑色玫瑰運用血魔法打造的失控活體兵器，逃離牢籠後踏上自我探索之路。"
+  },
+  {
+    "source": "vladimir",
+    "target": "sion",
+    "type": "mentor",
+    "label": "死靈復活",
+    "description": "黑色玫瑰與血魔法將戰死百年的英雄賽恩強行喚醒，化為諾克薩斯無堅不摧的亡靈攻城鎚。"
+  },
+  {
+    "source": "katarina",
+    "target": "cassiopeia",
+    "type": "family",
+    "label": "親姊妹",
+    "description": "同屬杜・克卡奧顯赫家族的姊妹，一人以匕首效忠帝國，一人以毒謀追逐權勢。"
+  },
+  {
+    "source": "katarina",
+    "target": "talon",
+    "type": "family",
+    "label": "義姊弟",
+    "description": "塔隆由卡特蓮娜的父親收養，兩人同為家族頂尖刺客，關係既戒備又暗含牽掛。"
+  },
+  {
+    "source": "katarina",
+    "target": "swain",
+    "type": "ally",
+    "label": "密令執行者",
+    "description": "卡特蓮娜曾協助斯溫掃除舊勢力，成為大將軍手中一把鋒利卻獨立的暗影之刃。"
+  },
+  {
+    "source": "samira",
+    "target": "rell",
+    "type": "rival",
+    "label": "懸賞追捕",
+    "description": "煞蜜拉曾承接追捕逃亡者銳兒的高危任務，兩人實力與氣場互不相讓。"
+  },
+  {
+    "source": "katarina",
+    "target": "garen",
+    "type": "rival",
+    "label": "宿命對手",
+    "description": "分屬諾克薩斯與德瑪西亞兩大敵國的頂尖戰士，多次在戰場交鋒卻也彼此敬重。"
+  },
+  {
+    "source": "sion",
+    "target": "jarvaniv",
+    "type": "rival",
+    "label": "王朝世仇",
+    "description": "賽恩生前曾親手斬殺光盾王朝先王嘉文一世，與德瑪西亞王室結下跨越百年的血仇。"
+  },
+  {
+    "source": "garen",
+    "target": "lux",
+    "type": "family",
+    "label": "親兄妹",
+    "description": "皇冠衛隊家族的兄妹，蓋倫深愛妹妹卻又為她的魔法身分在忠誠與親情間掙扎。"
+  },
+  {
+    "source": "garen",
+    "target": "jarvaniv",
+    "type": "ally",
+    "label": "君臣摯友",
+    "description": "自幼一起長大的生死之交，蓋倫始終是嘉文四世最堅實的盾牌與軍團統帥。"
+  },
+  {
+    "source": "lux",
+    "target": "sylas",
+    "type": "rival",
+    "label": "背叛與啟蒙",
+    "description": "拉克絲曾同情並探視被囚的賽勒斯，卻遭其利用脫逃引爆德瑪西亞法師叛亂。"
+  },
+  {
+    "source": "sylas",
+    "target": "jarvaniv",
+    "type": "rival",
+    "label": "革命與王權",
+    "description": "賽勒斯誓言推翻禁魔貴族體制，成為新王嘉文四世即位後最嚴峻的王國危機。"
+  },
+  {
+    "source": "lux",
+    "target": "galio",
+    "type": "ally",
+    "label": "秘密摯友",
+    "description": "拉克絲強大的光魔法喚醒了沉睡的巨像加里歐，兩人建立起跨越體型與時代的純真友誼。"
+  },
+  {
+    "source": "jarvaniv",
+    "target": "shyvana",
+    "type": "ally",
+    "label": "生死之交",
+    "description": "兩人曾並肩討伐狂暴巨龍，嘉文四世頂住王國偏見接納半龍少女成為親衛。"
+  },
+  {
+    "source": "jarvaniv",
+    "target": "xinzhao",
+    "type": "mentor",
+    "label": "王室總管",
+    "description": "趙信效忠光盾王朝兩代君王，是嘉文四世最敬重的長輩、護衛與槍術導師。"
+  },
+  {
+    "source": "kayle",
+    "target": "morgana",
+    "type": "family",
+    "label": "雙生姊妹／決裂",
+    "description": "同為德瑪西亞古老守護星靈的雙胞胎姊妹，卻因「絕對律法」與「慈悲救贖」徹底反目。"
+  },
+  {
+    "source": "lucian",
+    "target": "vayne",
+    "type": "ally",
+    "label": "光明哨兵戰友",
+    "description": "兩位出身德瑪西亞的頂尖獵手曾在殞落之王危機中並肩作戰，共同對抗黑霧勢力。"
+  },
+  {
+    "source": "fiora",
+    "target": "garen",
+    "type": "ally",
+    "label": "貴族同袍",
+    "description": "同屬德瑪西亞顯赫名門的頂尖戰士，雖偶有家族立場摩擦，關鍵時刻皆以王國榮耀為先。"
+  },
+  {
+    "source": "quinn",
+    "target": "jarvaniv",
+    "type": "ally",
+    "label": "邊境之眼",
+    "description": "葵恩與巨鷹威洛替德瑪西亞王室深入敵境偵察，是王國最信賴的前線耳目。"
+  },
+  {
+    "source": "sona",
+    "target": "lux",
+    "type": "ally",
+    "label": "法師共鳴",
+    "description": "同在禁魔的德瑪西亞中隱藏魔法天賦，兩人皆以溫柔方式守護受壓迫的無辜生命。"
+  },
+  {
+    "source": "locke",
+    "target": "vayne",
+    "type": "rival",
+    "label": "驅魔與獵魔",
+    "description": "同樣直面德瑪西亞暗處的惡魔威脅，洛克以禁忌儀式淨化人心黑暗，與極端排斥魔法的汎形成鮮明對照。"
+  },
+  {
+    "source": "yasuo",
+    "target": "yone",
+    "type": "family",
+    "label": "親兄弟／和解",
+    "description": "亞索曾被迫斬殺追捕自己的親哥哥永恩；永恩死而復生後，兩人在靈界與現實之間達成沉重和解。"
+  },
+  {
+    "source": "shen",
+    "target": "zed",
+    "type": "rival",
+    "label": "昔日師兄弟",
+    "description": "同出均衡教派卻因對抗諾克薩斯的理念徹底決裂，劫創立影流教派後成為慎最深的傷痛與宿敵。"
+  },
+  {
+    "source": "shen",
+    "target": "akali",
+    "type": "mentor",
+    "label": "昔日師徒",
+    "description": "阿卡莉曾師承慎，因不滿均衡教派的克制中立而選擇離派獨自守護愛歐尼亞。"
+  },
+  {
+    "source": "shen",
+    "target": "kennen",
+    "type": "ally",
+    "label": "均衡教派戰友",
+    "description": "兩人並肩維繫愛歐尼亞物質界與靈界的平衡長達數百年。"
+  },
+  {
+    "source": "zed",
+    "target": "kayn",
+    "type": "mentor",
+    "label": "影流師徒",
+    "description": "劫收留並培育了諾克薩斯孤兒慨影，將其訓練成影流最具天賦的暗影刺客。"
+  },
+  {
+    "source": "jhin",
+    "target": "shen",
+    "type": "rival",
+    "label": "連環殺手宿敵",
+    "description": "慎曾與劫聯手追捕並囚禁燼，卻也因這場追獵埋下均衡與影流分裂的導火線。"
+  },
+  {
+    "source": "jhin",
+    "target": "hwei",
+    "type": "rival",
+    "label": "扭曲藝術宿怨",
+    "description": "燼親手摧毀赫威的高遠神廟，卻也激發出赫威內心最深沉的藝術黑暗與執念。"
+  },
+  {
+    "source": "xayah",
+    "target": "rakan",
+    "type": "ally",
+    "label": "梵斯塔雅戀人",
+    "description": "形影不離的戰場情侶，為了讓梵斯塔雅重獲魔法自由而並肩抗衡影流與人類勢力。"
+  },
+  {
+    "source": "irelia",
+    "target": "karma",
+    "type": "ally",
+    "label": "愛歐尼亞領袖",
+    "description": "在諾克薩斯入侵後共同扛起保衛初生之土與撫平戰後創傷的重任。"
+  },
+  {
+    "source": "irelia",
+    "target": "swain",
+    "type": "rival",
+    "label": "斷臂宿敵",
+    "description": "普雷希典戰役中伊瑞莉雅親手斬斷斯溫左臂，改寫了諾克薩斯與愛歐尼亞的歷史。"
+  },
+  {
+    "source": "masteryi",
+    "target": "monkeyking",
+    "type": "mentor",
+    "label": "無極師徒",
+    "description": "易大師收悟空為徒，將瀕臨失傳的無極劍道心法傳承給這位石猴戰士。"
+  },
+  {
+    "source": "leesin",
+    "target": "udyr",
+    "type": "ally",
+    "label": "跨界摯友",
+    "description": "兩人曾在愛歐尼亞共同修行以駕馭體內狂暴靈魂，結下跨越國界的深厚友誼。"
+  },
+  {
+    "source": "ahri",
+    "target": "yasuo",
+    "type": "ally",
+    "label": "破敗遠征夥伴",
+    "description": "兩人曾一同乘船前往比爾吉沃特與闇影島，各自面對過去的心魔並並肩作戰。"
+  },
+  {
+    "source": "yunara",
+    "target": "shen",
+    "type": "ally",
+    "label": "均衡與靈界淵源",
+    "description": "尤娜拉與均衡教派及愛歐尼亞古老靈界信仰有著深厚歷史連結。"
+  },
+  {
+    "source": "ashe",
+    "target": "tryndamere",
+    "type": "family",
+    "label": "夫妻盟友",
+    "description": "從政治聯姻發展成彼此最堅實的伴侶，攜手帶領阿瓦羅薩邁向和平統一。"
+  },
+  {
+    "source": "ashe",
+    "target": "sejuani",
+    "type": "rival",
+    "label": "決裂舊友",
+    "description": "年少時情同姊妹，如今卻因和平統一與鐵血掠奪兩條截然相反的道路兵戎相見。"
+  },
+  {
+    "source": "ashe",
+    "target": "braum",
+    "type": "ally",
+    "label": "阿瓦羅薩戰友",
+    "description": "布郎姆認同艾希的團結理想，以不可摧毀的巨門盾牌守護弱小部族。"
+  },
+  {
+    "source": "ornn",
+    "target": "volibear",
+    "type": "family",
+    "label": "半神兄弟／反目",
+    "description": "理念徹底對立的鍛造之神與雷霆熊神，兩人的半神大戰曾撼動整片冰原。"
+  },
+  {
+    "source": "ornn",
+    "target": "anivia",
+    "type": "family",
+    "label": "古老半神兄妹",
+    "description": "同為守護弗雷爾卓德萬年的古老半神，對文明與凡人的態度較弗力貝爾溫和許多。"
+  },
+  {
+    "source": "ornn",
+    "target": "aurora",
+    "type": "ally",
+    "label": "靈界知音",
+    "description": "孤僻的鍛造半神鄂爾難得向好奇的跨界靈巫歐羅拉敞開心扉並給予指引。"
+  },
+  {
+    "source": "lissandra",
+    "target": "trundle",
+    "type": "ally",
+    "label": "冰霜交易",
+    "description": "麗珊卓賜予特朗德臻冰巨棒，換取冰原巨魔軍團在北境牽制其他部族。"
+  },
+  {
+    "source": "sejuani",
+    "target": "olaf",
+    "type": "ally",
+    "label": "冬之爪戰友",
+    "description": "狂戰士歐拉夫追隨史瓦妮四處征戰，只為尋找配得上他光榮戰死的強敵。"
+  },
+  {
+    "source": "sejuani",
+    "target": "udyr",
+    "type": "mentor",
+    "label": "精神導師",
+    "description": "烏迪爾回歸冬之爪後成為史瓦妮重要的引路人與守護者。"
+  },
+  {
+    "source": "tryndamere",
+    "target": "aatrox",
+    "type": "rival",
+    "label": "滅族血仇",
+    "description": "冥血劍魔厄薩斯親手屠戮泰達米爾的部族，點燃了他永不熄滅的不死怒火。"
+  },
+  {
+    "source": "azir",
+    "target": "xerath",
+    "type": "rival",
+    "label": "摯友反目",
+    "description": "曾情同手足的皇帝與魔導師，因飛升背叛導致古代蘇瑞瑪瞬間覆滅。"
+  },
+  {
+    "source": "azir",
+    "target": "sivir",
+    "type": "family",
+    "label": "先祖與後裔",
+    "description": "希維爾流淌著蘇瑞瑪王室血脈，她的鮮血意外喚醒了沉睡千年的砂皇阿祈爾。"
+  },
+  {
+    "source": "nasus",
+    "target": "renekton",
+    "type": "family",
+    "label": "親兄弟／宿命",
+    "description": "納瑟斯曾忍痛將弟弟與齊勒斯一同封印；數千年後陷入瘋狂的雷尼克頓誓言追殺兄長。"
+  },
+  {
+    "source": "renekton",
+    "target": "xerath",
+    "type": "rival",
+    "label": "古墓蠱惑",
+    "description": "齊勒斯在數千年黑暗封印中不斷以毒言扭曲雷尼克頓的心智。"
+  },
+  {
+    "source": "taliyah",
+    "target": "yasuo",
+    "type": "mentor",
+    "label": "御風師徒",
+    "description": "流落愛歐尼亞的塔莉雅拜亞索為師，學會以平靜之心駕馭狂野的大地元素。"
+  },
+  {
+    "source": "kaisa",
+    "target": "kassadin",
+    "type": "family",
+    "label": "失散父女",
+    "description": "兩人因虛空災難生離死別，至今各自在虛空邊境奮戰而尚未正式相認。"
+  },
+  {
+    "source": "kassadin",
+    "target": "malzahar",
+    "type": "rival",
+    "label": "滅門宿敵",
+    "description": "馬爾札哈引爆的虛空災難奪走了卡薩丁的家人，使他誓言斬殺這位虛空先知。"
+  },
+  {
+    "source": "kaisa",
+    "target": "belveth",
+    "type": "rival",
+    "label": "虛空對峙",
+    "description": "虛空女皇貝爾薇斯主動向凱莎提出危險交易，兩人理念與立場徹底對立。"
+  },
+  {
+    "source": "khazix",
+    "target": "rengar",
+    "type": "rival",
+    "label": "終極狩獵宿敵",
+    "description": "叢林血戰奪去雷葛爾左眼後，兩人將彼此視為一生中最渴望狩獵的終極獵物。"
+  },
+  {
+    "source": "missfortune",
+    "target": "gangplank",
+    "type": "rival",
+    "label": "殺親血仇",
+    "description": "好運姊策劃炸沉剛普朗克旗艦報滅門之仇，捲土重來的船長誓言奪回王座。"
+  },
+  {
+    "source": "gangplank",
+    "target": "illaoi",
+    "type": "ally",
+    "label": "舊愛與試煉",
+    "description": "伊羅旖曾是剛普朗克的初戀，在她施予的海神試煉下，落魄船長重新找回鬥志。"
+  },
+  {
+    "source": "graves",
+    "target": "twistedfate",
+    "type": "ally",
+    "label": "法外黃金搭檔",
+    "description": "歷經牢獄誤會與生死和解後，兩人再度攜手成為比爾吉沃特最知名的法外雙人組。"
+  },
+  {
+    "source": "viego",
+    "target": "gwen",
+    "type": "rival",
+    "label": "亡妻造物對決",
+    "description": "關承載著伊蘇爾德純淨靈魂的祝福，站在最前線阻止瘋狂的維爾戈毀滅世界。"
+  },
+  {
+    "source": "viego",
+    "target": "kalista",
+    "type": "family",
+    "label": "叔姪／破敗悲劇",
+    "description": "忠誠將軍克黎思妲試圖勸阻叔父維爾戈卻遭背叛身亡，化作無盡復仇之靈。"
+  },
+  {
+    "source": "kalista",
+    "target": "hecarim",
+    "type": "rival",
+    "label": "背刺死敵",
+    "description": "赫克林在福光島從背後刺殺克黎思妲，成為她永世追殺的背叛者之一。"
+  },
+  {
+    "source": "thresh",
+    "target": "lucian",
+    "type": "rival",
+    "label": "奪妻宿敵",
+    "description": "瑟雷西長年將姍娜靈魂囚禁於魂燈之中，與路西恩結下不共戴天之仇。"
+  },
+  {
+    "source": "lucian",
+    "target": "senna",
+    "type": "family",
+    "label": "光明哨兵夫妻",
+    "description": "跨越生死與魂燈囚禁重逢的夫妻檔，攜手帶領光明哨兵淨化黑霧。"
+  },
+  {
+    "source": "yorick",
+    "target": "maokai",
+    "type": "ally",
+    "label": "福光島守護者",
+    "description": "兩位保存最後生命之水的孤獨守護者，誓言親手驅逐闇影島黑霧。"
+  },
+  {
+    "source": "leona",
+    "target": "diana",
+    "type": "rival",
+    "label": "日月宿命",
+    "description": "昔日摯友分別成為太陽與月亮星靈化身，在信仰衝突與深厚情感間難以割捨。"
+  },
+  {
+    "source": "diana",
+    "target": "nami",
+    "type": "ally",
+    "label": "月石之約",
+    "description": "娜米為了拯救深海瑪萊族登上陸地，踏上尋找月之星靈黛安娜換取月石的旅程。"
+  },
+  {
+    "source": "pantheon",
+    "target": "aatrox",
+    "type": "rival",
+    "label": "凡人與冥血死敵",
+    "description": "厄薩斯斬滅戰爭星靈後，以凡人意志重生的阿特瑞斯成為他最痛恨卻打不倒的對手。"
+  },
+  {
+    "source": "aurelionsol",
+    "target": "zoe",
+    "type": "rival",
+    "label": "星靈與龍王",
+    "description": "威嚴的鑄星龍王遭巨神峰星靈奴役，卻被古靈精怪的暮光星靈柔依當成「太空狗狗」。"
+  },
+  {
+    "source": "neeko",
+    "target": "nidalee",
+    "type": "ally",
+    "label": "叢林摯友",
+    "description": "妮可與奈德麗曾在伊克斯塔爾叢林長期相伴，建立起深厚而溫柔的信任。"
+  },
+  {
+    "source": "tristana",
+    "target": "rumble",
+    "type": "ally",
+    "label": "暗戀與同袍",
+    "description": "熱血工匠藍寶暗戀砲手崔絲塔娜，甚至把自己的戰鬥機甲命名為「崔斯蒂」。"
+  },
+  {
+    "source": "tristana",
+    "target": "teemo",
+    "type": "ally",
+    "label": "班德爾戰友",
+    "description": "同為守護班德爾城與熱愛冒險的約德爾好夥伴。"
+  },
+  {
+    "source": "veigar",
+    "target": "mordekaiser",
+    "type": "rival",
+    "label": "囚禁陰影",
+    "description": "維迦曾遭魔鬥凱薩囚禁折磨數百年，這段創傷讓他立志成為世上最邪惡的法師。"
+  },
+  {
+    "source": "ryze",
+    "target": "brand",
+    "type": "mentor",
+    "label": "師徒反目",
+    "description": "布蘭德曾是雷茲的愛徒，因私心奪取世界符文而背叛師門化作復仇業火。"
+  },
+  {
+    "source": "evelynn",
+    "target": "vayne",
+    "type": "rival",
+    "label": "殺親惡魔",
+    "description": "伊芙琳殘殺汎的雙親，直接造就了冷酷無情的德瑪西亞暗夜獵人。"
+  },
+  {
+    "source": "jax",
+    "target": "zilean",
+    "type": "ally",
+    "label": "艾卡西亞遺民",
+    "description": "同為失落古國艾卡西亞的最後倖存者，各自以武藝與時間魔法尋求拯救之道。"
+  },
+  {
+    "source": "zaahen",
+    "target": "aatrox",
+    "type": "rival",
+    "label": "冥血獵殺者",
+    "description": "自願封印瘋狂的第五位冥血薩亨重獲自由後，誓言冷酷獵殺厄薩斯等墮落冥血同族。"
+  },
+  {
+    "source": "naafiri",
+    "target": "varus",
+    "type": "ally",
+    "label": "冥血同族",
+    "description": "同為散落符文大地的遠古冥血族，娜菲芮正試圖喚醒並集結所有冥血同胞。"
+  }
+]

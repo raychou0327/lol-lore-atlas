@@ -1,0 +1,20 @@
+{
+  "name": "lol-lore-atlas",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "fetch-ddragon": "node scripts/fetch-ddragon.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.1.0",
+    "cytoscape": "^3.30.4",
+    "three": "^0.171.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.171.0"
+  }
+}

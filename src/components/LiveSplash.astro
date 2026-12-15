@@ -1,0 +1,408 @@
+---
+interface Props {
+  name: string;
+  title: string;
+  splashUrl: string;
+  depthMapUrl?: string;
+  cutoutUrl?: string;
+  accentColor?: string;
+  fullscreen?: boolean;
+}
+
+const {
+  name,
+  title,
+  splashUrl,
+  depthMapUrl = '',
+  cutoutUrl = '',
+  accentColor = '#0ac8b9',
+  fullscreen = false,
+} = Astro.props;
+
+const modeLabel = cutoutUrl
+  ? '3D 去背立體層次模式'
+  : depthMapUrl
+    ? '2.5D 深度圖立體模式'
+    : '3D 雙層景深高對比模式';
+---
+
+<section
+  class={`live-splash ${fullscreen ? 'live-splash--fullscreen' : ''} ${cutoutUrl ? 'has-cutout' : ''}`}
+  data-splash-url={splashUrl}
+  data-depth-url={depthMapUrl}
+  data-cutout-url={cutoutUrl}
+  data-accent={accentColor}
+  style={`--accent: ${accentColor};`}
+>
+  <div class="live-splash__stage">
+    <!-- 背景景深層（暗化、微模糊、反向微移，拉出強烈前後景對比） -->
+    <div class="live-splash__bg-layer">
+      <img
+        src={splashUrl}
+        alt=""
+        class="live-splash__bg-img"
+        loading="eager"
+        crossorigin="anonymous"
+      />
+      <canvas class="live-splash__webgl" aria-hidden="true"></canvas>
+    </div>
+
+    <!-- 角色主體層（高對比立體突出＋投射陰影＋獨立浮動視差） -->
+    <div class="live-splash__fg-layer">
+      <img
+        src={cutoutUrl || splashUrl}
+        alt={`${name}（${title}）立體動態立繪`}
+        class={`live-splash__fg-img ${cutoutUrl ? 'is-real-cutout' : 'is-masked-subject'}`}
+        loading="eager"
+        crossorigin="anonymous"
+      />
+      <div class="live-splash__sheen" aria-hidden="true"></div>
+    </div>
+
+    <canvas class="live-splash__particles" aria-hidden="true"></canvas>
+    <div class="live-splash__vignette" aria-hidden="true"></div>
+  </div>
+
+  <div class="live-splash__controls">
+    <span class="live-splash__mode-badge">{modeLabel}</span>
+    <button type="button" class="btn live-splash__toggle" aria-pressed="false">
+      關閉動態效果
+    </button>
+  </div>
+</section>
+
+<style>
+  .live-splash {
+    position: relative;
+    width: 100%;
+    height: min(64vh, 540px);
+    min-height: 360px;
+    overflow: hidden;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-gold);
+    background: #050b14;
+    perspective: 1200px;
+  }
+
+  .live-splash--fullscreen {
+    height: calc(100svh - 60px);
+    min-height: 560px;
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid var(--border-gold);
+  }
+
+  .live-splash__stage {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+  }
+
+  /* 後景：降低亮度並明顯模糊，營造景深與強對比 */
+  .live-splash__bg-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    will-change: transform;
+    transition: transform 0.16s ease-out;
+  }
+
+  .live-splash__bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 18%;
+    transform: scale(1.06);
+    filter: brightness(0.45) contrast(1.08) saturate(0.85) blur(6px);
+    display: block;
+    user-select: none;
+  }
+
+  .live-splash__webgl {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    pointer-events: none;
+  }
+
+  /* 前景角色主體層：與背景同尺寸、同對齊位置，放大立體突出 */
+  .live-splash__fg-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    will-change: transform;
+    transform-style: preserve-3d;
+    transition: transform 0.12s ease-out;
+    pointer-events: none;
+  }
+
+  .live-splash__fg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 18%;
+    display: block;
+    user-select: none;
+    transform: scale(1.04);
+    filter: contrast(1.22) saturate(1.16) brightness(1.06)
+      drop-shadow(0 24px 36px rgba(0, 0, 0, 0.9))
+      drop-shadow(0 0 22px color-mix(in srgb, var(--accent) 34%, transparent));
+  }
+
+  /* 尚未放入 AI 去背 PNG 時，用焦點遮罩把畫面主體人物立體抽離 */
+  .live-splash__fg-img.is-masked-subject {
+    -webkit-mask-image: radial-gradient(ellipse 46% 74% at 58% 45%, #000 44%, rgba(0, 0, 0, 0.72) 64%, transparent 88%);
+    mask-image: radial-gradient(ellipse 46% 74% at 58% 45%, #000 44%, rgba(0, 0, 0, 0.72) 64%, transparent 88%);
+  }
+
+  /* 真實去背圖維持與背景原畫相同的 cover 對齊與滿版比例，並放大做出 3D 浮出感 */
+  .live-splash__fg-img.is-real-cutout {
+    object-fit: cover;
+    object-position: center 18%;
+    transform: scale(1.08);
+  }
+
+  .live-splash__sheen {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(
+      circle at var(--mx, 58%) var(--my, 42%),
+      color-mix(in srgb, var(--accent) 30%, transparent) 0%,
+      transparent 52%
+    );
+    mix-blend-mode: screen;
+    opacity: 0.8;
+  }
+
+  .live-splash__particles {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .live-splash__vignette {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, rgba(6, 13, 24, 0.84) 0%, rgba(6, 13, 24, 0.28) 42%, rgba(6, 13, 24, 0.06) 100%),
+      linear-gradient(180deg, rgba(6, 13, 24, 0.14) 0%, rgba(6, 13, 24, 0.04) 58%, rgba(6, 13, 24, 0.96) 100%);
+  }
+
+  .live-splash__controls {
+    position: absolute;
+    top: 1.15rem;
+    right: 1.5rem;
+    z-index: 6;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+  }
+
+  .live-splash__mode-badge {
+    font-size: 0.78rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: rgba(6, 13, 24, 0.76);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-muted);
+    backdrop-filter: blur(8px);
+  }
+
+  .live-splash.is-static .live-splash__bg-layer,
+  .live-splash.is-static .live-splash__fg-layer {
+    transform: none !important;
+  }
+
+  .live-splash.is-static .live-splash__sheen,
+  .live-splash.is-static .live-splash__particles {
+    opacity: 0;
+  }
+</style>
+
+<script>
+  import * as THREE from 'three';
+
+  function initLiveSplash(root: HTMLElement) {
+    const bgLayer = root.querySelector<HTMLElement>('.live-splash__bg-layer');
+    const fgLayer = root.querySelector<HTMLElement>('.live-splash__fg-layer');
+    const particleCanvas = root.querySelector<HTMLCanvasElement>('.live-splash__particles');
+    const webglCanvas = root.querySelector<HTMLCanvasElement>('.live-splash__webgl');
+    const bgImgEl = root.querySelector<HTMLImageElement>('.live-splash__bg-img');
+    const toggleBtn = root.querySelector<HTMLButtonElement>('.live-splash__toggle');
+    if (!bgLayer || !fgLayer || !particleCanvas || !toggleBtn) return;
+
+    const accent = root.dataset.accent || '#0ac8b9';
+    const splashUrl = root.dataset.splashUrl || '';
+    const depthUrl = root.dataset.depthUrl || '';
+
+    let motionEnabled = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let targetX = 0;
+    let targetY = 0;
+    let currentX = 0;
+    let currentY = 0;
+    let phase = 0;
+
+    function syncMotionUI() {
+      root.classList.toggle('is-static', !motionEnabled);
+      toggleBtn!.setAttribute('aria-pressed', String(!motionEnabled));
+      toggleBtn!.textContent = motionEnabled ? '關閉動態效果' : '開啟動態效果';
+    }
+    syncMotionUI();
+
+    toggleBtn.addEventListener('click', () => {
+      motionEnabled = !motionEnabled;
+      syncMotionUI();
+    });
+
+    root.addEventListener('pointermove', (e) => {
+      if (!motionEnabled) return;
+      const rect = root.getBoundingClientRect();
+      const nx = (e.clientX - rect.left) / rect.width - 0.5;
+      const ny = (e.clientY - rect.top) / rect.height - 0.5;
+      targetX = nx;
+      targetY = ny;
+      root.style.setProperty('--mx', `${(nx + 0.5) * 100}%`);
+      root.style.setProperty('--my', `${(ny + 0.5) * 100}%`);
+    });
+
+    root.addEventListener('pointerleave', () => {
+      targetX = 0;
+      targetY = 0;
+    });
+
+    let threeUniforms: { uMouse: { value: THREE.Vector2 } } | null = null;
+    let threeRender: (() => void) | null = null;
+
+    if (depthUrl && webglCanvas && bgImgEl) {
+      try {
+        const renderer = new THREE.WebGLRenderer({ canvas: webglCanvas, alpha: true, antialias: true });
+        const scene = new THREE.Scene();
+        const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+        const loader = new THREE.TextureLoader();
+        loader.setCrossOrigin('anonymous');
+
+        Promise.all([loader.loadAsync(splashUrl), loader.loadAsync(depthUrl)])
+          .then(([colorTex, depthTex]) => {
+            const uniforms = {
+              uImage: { value: colorTex },
+              uDepth: { value: depthTex },
+              uMouse: { value: new THREE.Vector2(0, 0) },
+              uStrength: { value: 0.036 },
+            };
+            const material = new THREE.ShaderMaterial({
+              uniforms,
+              vertexShader: `
+                varying vec2 vUv;
+                void main() {
+                  vUv = uv;
+                  gl_Position = vec4(position, 1.0);
+                }
+              `,
+              fragmentShader: `
+                uniform sampler2D uImage;
+                uniform sampler2D uDepth;
+                uniform vec2 uMouse;
+                uniform float uStrength;
+                varying vec2 vUv;
+                void main() {
+                  float depth = texture2D(uDepth, vUv).r;
+                  vec2 offset = uMouse * (depth - 0.5) * uStrength;
+                  vec2 uv = clamp(vUv + offset, 0.002, 0.998);
+                  gl_FragColor = texture2D(uImage, uv);
+                }
+              `,
+            });
+            const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), material);
+            scene.add(quad);
+
+            const resizeWebGL = () => {
+              const { width, height } = root.getBoundingClientRect();
+              renderer.setSize(width, height, false);
+            };
+            resizeWebGL();
+            window.addEventListener('resize', resizeWebGL);
+
+            webglCanvas.style.display = 'block';
+            bgImgEl.style.opacity = '0';
+            threeUniforms = uniforms;
+            threeRender = () => renderer.render(scene, camera);
+          })
+          .catch(() => {});
+      } catch {}
+    }
+
+    const ctx = particleCanvas.getContext('2d');
+    const particles = Array.from({ length: 42 }, () => ({
+      x: Math.random(),
+      y: Math.random(),
+      r: Math.random() * 2.3 + 0.8,
+      vy: -(Math.random() * 0.00055 + 0.0002),
+      vx: (Math.random() - 0.5) * 0.00035,
+      alpha: Math.random() * 0.65 + 0.2,
+    }));
+
+    const resizeParticles = () => {
+      const rect = root.getBoundingClientRect();
+      particleCanvas.width = rect.width;
+      particleCanvas.height = rect.height;
+    };
+    resizeParticles();
+    window.addEventListener('resize', resizeParticles);
+
+    const tick = () => {
+      if (motionEnabled) {
+        phase += 0.018;
+        const breatheY = Math.sin(phase) * 3.5;
+
+        currentX += (targetX - currentX) * 0.08;
+        currentY += (targetY - currentY) * 0.08;
+
+        // 後景反向慢移，前景正向快移＋3D傾斜，製造強烈立體分離感
+        bgLayer.style.transform = `translate3d(${currentX * 14}px, ${currentY * 10}px, -30px) scale(1.03)`;
+        fgLayer.style.transform = `rotateX(${-currentY * 7}deg) rotateY(${currentX * 9}deg) translate3d(${-currentX * 22}px, ${-currentY * 14 + breatheY}px, 45px)`;
+
+        if (threeUniforms && threeRender) {
+          threeUniforms.uMouse.value.set(currentX * 2, -currentY * 2);
+          threeRender();
+        }
+
+        if (ctx) {
+          const w = particleCanvas.width;
+          const h = particleCanvas.height;
+          ctx.clearRect(0, 0, w, h);
+          for (const p of particles) {
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.y < -0.05) {
+              p.y = 1.05;
+              p.x = Math.random();
+            }
+            if (p.x < -0.05) p.x = 1.05;
+            if (p.x > 1.05) p.x = -0.05;
+
+            ctx.beginPath();
+            ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = accent;
+            ctx.globalAlpha = p.alpha;
+            ctx.fill();
+          }
+          ctx.globalAlpha = 1;
+        }
+      }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  document.querySelectorAll<HTMLElement>('.live-splash').forEach(initLiveSplash);
+</script>

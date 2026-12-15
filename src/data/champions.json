@@ -1,0 +1,4355 @@
+[
+  {
+    "id": "vi",
+    "ddragonKey": "Vi",
+    "name": "菲艾",
+    "title": "皮爾托福執法者",
+    "englishName": "Vi",
+    "aliases": [
+      "蔚",
+      "拳姐",
+      "Vi"
+    ],
+    "region": "皮爾托福",
+    "role": "鬥士",
+    "accentColor": "#e05a7a",
+    "depthMapPath": "",
+    "quote": "先出拳，邊打邊問問題。",
+    "bio": "曾是佐恩底城街頭桀驁不馴的幫派份子，菲艾如今是皮爾托福最衝動卻也最值得信賴的執法者之一。她戴著一對由海克斯科技驅動的巨大重型拳套，靠著敏銳的街頭直覺與強大破壞力，與凱特琳聯手維護雙城秩序，同時也一直在尋找挽回妹妹吉茵珂絲的方法。",
+    "highlights": [
+      "出身佐恩底城，對地下幫派與黑市運作瞭若指掌",
+      "使用海克斯科技重型拳套，以近身壓制聞名",
+      "與凱特琳是皮爾托福最具默契的執法搭檔"
+    ],
+    "cutoutPath": "cutouts/vi.webp",
+    "cardCutoutPath": "cutouts-card/vi.webp"
+  },
+  {
+    "id": "caitlyn",
+    "ddragonKey": "Caitlyn",
+    "name": "凱特琳",
+    "title": "皮爾托福警長",
+    "englishName": "Caitlyn",
+    "aliases": [
+      "女警",
+      "凱特",
+      "Caitlyn"
+    ],
+    "region": "皮爾托福",
+    "role": "射手",
+    "accentColor": "#5b8def",
+    "depthMapPath": "",
+    "quote": "想逃？你儘管試試看。",
+    "bio": "身為皮爾托福頂尖的治安維持者與神射手，凱特琳出身名門卻選擇親自走進街頭追查真相。她手持精密的海克斯科技狙擊步槍，憑藉冷靜的推理能力與精密陷阱佈局，與性格截然相反的菲艾互補合作，對抗雙城暗處滋生的犯罪網路。",
+    "highlights": [
+      "皮爾托福最出色的神射手與偵探型警長",
+      "與杰西自幼相識，同屬皮爾托福上城家族圈",
+      "與菲艾合作追捕吉茵珂絲並揭發雙城黑幕"
+    ],
+    "cutoutPath": "cutouts/caitlyn.webp",
+    "cardCutoutPath": "cutouts-card/caitlyn.webp"
+  },
+  {
+    "id": "jayce",
+    "ddragonKey": "Jayce",
+    "name": "杰西",
+    "title": "明日守護者",
+    "englishName": "Jayce",
+    "aliases": [
+      "傑斯",
+      "未來守護者",
+      "Jayce"
+    ],
+    "region": "皮爾托福",
+    "role": "鬥士",
+    "accentColor": "#f0b232",
+    "depthMapPath": "",
+    "quote": "我為更光明的明天而戰。",
+    "bio": "皮爾托福最受矚目的發明家與政治新星，杰西一生致力於推動「海克斯科技」的發展，期望透過魔法與科學的結合讓城市邁向進步。他揮舞著能自由切換戰錘與加農砲型態的墨丘利之錘，但在理想、政治角力與昔日夥伴維克特的理念分歧之間，也承受著沉重的代價。",
+    "highlights": [
+      "海克斯科技核心推動者，被譽為皮爾托福的「明日守護者」",
+      "曾與維克特並肩研究，後因科技倫理與進化理念決裂",
+      "與凱特琳家族交好，亦協助打造雙城執法裝備"
+    ],
+    "cutoutPath": "cutouts/jayce.webp",
+    "cardCutoutPath": "cutouts-card/jayce.webp"
+  },
+  {
+    "id": "camille",
+    "ddragonKey": "Camille",
+    "name": "卡蜜兒",
+    "title": "鋼鐵殘影",
+    "englishName": "Camille",
+    "aliases": [
+      "青鋼影",
+      "卡蜜爾",
+      "Camille"
+    ],
+    "region": "皮爾托福",
+    "role": "鬥士",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "quote": "精準，是外科醫師與屠夫之間唯一的差別。",
+    "bio": "為了守護菲羅斯家族與皮爾托福的權力平衡，卡蜜兒將自己的身軀改造成致命的海克斯科技兵器。她作為家族的首席密探在法外行事，以無情、精準且優雅的鋼刃清除一切威脅上城秩序的變數。",
+    "highlights": [
+      "菲羅斯家族首席情報官，全身經過高度海克斯義體改造",
+      "擁有極致精準的雙腿鋼刃與立體鉤索機動能力",
+      "在暗中維繫皮爾托福與佐恩之間微妙的政治平衡"
+    ],
+    "cutoutPath": "cutouts/camille.webp",
+    "cardCutoutPath": "cutouts-card/camille.webp"
+  },
+  {
+    "id": "ezreal",
+    "ddragonKey": "Ezreal",
+    "name": "伊澤瑞爾",
+    "title": "探險家",
+    "englishName": "Ezreal",
+    "aliases": [
+      "EZ",
+      "伊澤",
+      "Ezreal"
+    ],
+    "region": "皮爾托福",
+    "role": "射手",
+    "accentColor": "#eab308",
+    "depthMapPath": "",
+    "quote": "不需要地圖，這一切都在我腦子裡！",
+    "bio": "出身皮爾托福卻坐不住書桌的瀟灑冒險家，伊澤瑞爾在蘇瑞瑪古墓中發掘了強大的奧術護手「尼祖克護手」。他憑藉與生俱來的魔法天賦與滿腔自信，穿梭於符文大地各大失落遺跡，總是在惹出麻煩的瞬間帥氣脫身。",
+    "highlights": [
+      "持有古代蘇瑞瑪神器護手，能施放高機動奧術彈幕",
+      "熱衷探索符文大地古文明遺跡，經常與皮爾托福學院唱反調",
+      "性格張揚自信，實際上渴望證明自己並找回失蹤的雙親"
+    ],
+    "cutoutPath": "cutouts/ezreal.webp",
+    "cardCutoutPath": "cutouts-card/ezreal.webp"
+  },
+  {
+    "id": "heimerdinger",
+    "ddragonKey": "Heimerdinger",
+    "name": "漢默丁格",
+    "title": "大發明家",
+    "englishName": "Heimerdinger",
+    "aliases": [
+      "泡麵頭",
+      "大頭",
+      "Heimerdinger"
+    ],
+    "region": "皮爾托福",
+    "role": "法師",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "quote": "科學的進步，需要一點點爆炸與大量的耐心！",
+    "bio": "聰慧卻略顯古怪的約德爾科學家，漢默丁格教授是皮爾托福最具威望的創始學者與導師之一。他一生醉心於機械發明與宇宙奧秘，雖曾因擔憂魔法失控而與杰西產生分歧，但在走入佐恩後也學會以更貼近人心的方式運用科技。",
+    "highlights": [
+      "皮爾托福建城元老級的約德爾學者與議會前任成員",
+      "擅長佈署自動化海克斯砲台與精密微型飛彈",
+      "曾指導杰西、維克特，後來也與艾克在佐恩並肩研究"
+    ],
+    "cutoutPath": "cutouts/heimerdinger.webp",
+    "cardCutoutPath": "cutouts-card/heimerdinger.webp"
+  },
+  {
+    "id": "orianna",
+    "ddragonKey": "Orianna",
+    "name": "奧莉安娜",
+    "title": "發條魔靈",
+    "englishName": "Orianna",
+    "aliases": [
+      "球女",
+      "發條",
+      "Orianna"
+    ],
+    "region": "皮爾托福",
+    "role": "法師",
+    "accentColor": "#94a3b8",
+    "depthMapPath": "",
+    "quote": "我們會一起起舞，直到發條停止轉動。",
+    "bio": "曾是對世界充滿好奇的皮爾托福少女，奧莉安娜因佐恩毒氣災害罹患不治之症，只能一步步將身體替換成精巧的發條機械。如今她已化作完全的機械舞者，與守護她的黃銅球體相伴，在雙城之間探索何謂「人性」。",
+    "highlights": [
+      "由皮爾托福巧匠科林・雷維克親手改造的發條人偶少女",
+      "能精準操控魔偶球體進行空間控制與震盪波攻擊",
+      "失去血肉之軀後仍保留對善意與世界的純粹好奇"
+    ],
+    "cutoutPath": "cutouts/orianna.webp",
+    "cardCutoutPath": "cutouts-card/orianna.webp"
+  },
+  {
+    "id": "seraphine",
+    "ddragonKey": "Seraphine",
+    "name": "瑟菈紛",
+    "title": "燦眸歌姬",
+    "englishName": "Seraphine",
+    "aliases": [
+      "星籟歌姬",
+      "瑟拉芬",
+      "Seraphine"
+    ],
+    "region": "皮爾托福",
+    "role": "法師",
+    "accentColor": "#f472b6",
+    "depthMapPath": "",
+    "quote": "只要我們願意傾聽，每個靈魂都能唱出和聲。",
+    "bio": "雙親來自佐恩、成長於皮爾托福的瑟菈紛天生能聽見他人靈魂的歌聲。透過海克斯科技打造的共鳴舞台，她將內心的共鳴轉化為治癒人心的旋律，期盼用音樂化解皮爾托福與佐恩之間長年的隔閡。",
+    "highlights": [
+      "擁有傾聽他人靈魂旋律的特殊共感天賦",
+      "同時連結皮爾托福與佐恩兩座城市的雙城人氣偶像",
+      "透過共鳴音波強化隊友並凝聚群眾情感"
+    ],
+    "cutoutPath": "cutouts/seraphine.webp",
+    "cardCutoutPath": "cutouts-card/seraphine.webp"
+  },
+  {
+    "id": "jinx",
+    "ddragonKey": "Jinx",
+    "name": "吉茵珂絲",
+    "title": "暴走重砲",
+    "englishName": "Jinx",
+    "aliases": [
+      "爆爆",
+      "金克絲",
+      "瘋女",
+      "Powder",
+      "Jinx"
+    ],
+    "region": "佐恩",
+    "role": "射手",
+    "accentColor": "#ff4d94",
+    "depthMapPath": "",
+    "quote": "規則是用來打破的，就像大樓——或是人一樣！",
+    "bio": "來自佐恩的躁動犯罪者，吉茵珂絲活著就是為了製造無盡的混亂而不計後果。她帶著滿身致命的軍火與自製爆裂物，在皮爾托福與佐恩之間掀起一場又一場炫目卻危險的災難。雖然她看似瘋狂而不可預測，內心深處卻始終被過去的陰影與對姊姊菲艾的複雜執念牽引。",
+    "highlights": [
+      "擅長改造海克斯科技與煉金武器（如「砰砰」、「魚骨頭」）",
+      "皮爾托福執法者眼中最棘手的頭號通緝犯",
+      "與菲艾、艾克同為佐恩底城長大的舊識"
+    ],
+    "cutoutPath": "cutouts/jinx.webp",
+    "cardCutoutPath": "cutouts-card/jinx.webp"
+  },
+  {
+    "id": "ekko",
+    "ddragonKey": "Ekko",
+    "name": "艾克",
+    "title": "時間刺客",
+    "englishName": "Ekko",
+    "aliases": [
+      "時間少年",
+      "Ekko"
+    ],
+    "region": "佐恩",
+    "role": "刺客",
+    "accentColor": "#0ac8b9",
+    "depthMapPath": "",
+    "quote": "重點不在於你有多少時間，而是你怎麼運用它。",
+    "bio": "來自佐恩險惡街頭的天才發明家，艾克打造出能操縱時間的「驅動裝置（Z-Drive）」，讓自己能在危急時刻倒轉數秒、修正每一次失誤。儘管佐恩充滿壓迫與混亂，艾克始終深愛這座城市與他的夥伴，並努力為底城的孩子開創另一種未來。",
+    "highlights": [
+      "自製時間回溯裝置 Z-Drive，能反覆嘗試直到找到最佳解",
+      "與菲艾、吉茵珂絲皆有年少時期的深厚淵源",
+      "堅持守護佐恩底城社群，拒絕向混亂或上城妥協"
+    ],
+    "cutoutPath": "cutouts/ekko.webp",
+    "cardCutoutPath": "cutouts-card/ekko.webp"
+  },
+  {
+    "id": "viktor",
+    "ddragonKey": "Viktor",
+    "name": "維克特",
+    "title": "奧術先驅",
+    "englishName": "Viktor",
+    "aliases": [
+      "機械先驅",
+      "維克托",
+      "Viktor"
+    ],
+    "region": "佐恩",
+    "role": "法師",
+    "accentColor": "#a855f7",
+    "depthMapPath": "",
+    "quote": "加入光榮的進化吧。",
+    "bio": "出身佐恩的天才科學家，維克特畢生追求以海克斯科技與進化克服人類肉體的脆弱與病痛。他曾與杰西在皮爾托福攜手開創海克斯紀元，卻因彼此對人性、自由意志與科技極限的看法南轅北轍而分道揚鑣，最終走上令人敬畏又不安的「光榮進化」之路。",
+    "highlights": [
+      "源自佐恩底城的天才研究者，渴望消除人類苦難與缺陷",
+      "與杰西是亦友亦敵的昔日科研搭檔",
+      "在佐恩地下推動機械與奧術融合的進化理念"
+    ],
+    "cutoutPath": "cutouts/viktor.webp",
+    "cardCutoutPath": "cutouts-card/viktor.webp"
+  },
+  {
+    "id": "blitzcrank",
+    "ddragonKey": "Blitzcrank",
+    "name": "布里茨",
+    "title": "蒸汽巨神兵",
+    "englishName": "Blitzcrank",
+    "aliases": [
+      "機器人",
+      "布里茲",
+      "Blitzcrank"
+    ],
+    "region": "佐恩",
+    "role": "坦克",
+    "accentColor": "#facc15",
+    "depthMapPath": "",
+    "quote": "只要鋼鐵仍在運轉，佐恩就不會倒下。",
+    "bio": "原本是為了清理佐恩有毒廢棄物而打造的大型蒸汽魔像，布里茨在海克斯核心的驅動下誕生了自我意識。如今他將原本的任務昇華為守護弱小，在底城危險的巷弄間無私協助每一個需要幫助的居民。",
+    "highlights": [
+      "由維克特最初構思打造，後來發展出獨立善良的意識",
+      "標誌性的火箭抓取手臂能瞬間拉近距離或救援受困者",
+      "佐恩底城居民心中最可靠的鋼鐵守護者"
+    ],
+    "cutoutPath": "cutouts/blitzcrank.webp",
+    "cardCutoutPath": "cutouts-card/blitzcrank.webp"
+  },
+  {
+    "id": "drmundo",
+    "ddragonKey": "DrMundo",
+    "name": "蒙多醫生",
+    "title": "佐恩狂人",
+    "englishName": "Dr. Mundo",
+    "aliases": [
+      "蒙多",
+      "DrMundo",
+      "Mundo"
+    ],
+    "region": "佐恩",
+    "role": "鬥士",
+    "accentColor": "#c084fc",
+    "depthMapPath": "",
+    "quote": "蒙多想去哪，就去哪！",
+    "bio": "曾經是佐恩某位煉金男爵的打手，在遭到殘酷人體實驗後徹底喪失理智並獲得驚人的自癒體質。如今紫色皮膚的蒙多深信自己是一名「仁心醫者」，提著骨鋸在佐恩街頭四處尋找他眼中需要「治療」的倒楣病人。",
+    "highlights": [
+      "經過極端煉金實驗改造，擁有近乎不死的再生能力",
+      "完全分不清痛苦與治療的差別，行為荒誕卻極具破壞力",
+      "成為佐恩街頭人人避之唯恐不及的都市傳說"
+    ],
+    "cutoutPath": "cutouts/drmundo.webp",
+    "cardCutoutPath": "cutouts-card/drmundo.webp"
+  },
+  {
+    "id": "janna",
+    "ddragonKey": "Janna",
+    "name": "珍娜",
+    "title": "風暴女神",
+    "englishName": "Janna",
+    "aliases": [
+      "風女",
+      "迦娜",
+      "Janna"
+    ],
+    "region": "佐恩",
+    "role": "輔助",
+    "accentColor": "#67e8f9",
+    "depthMapPath": "",
+    "quote": "微風將吹散灰霾，守護迷途的旅人。",
+    "bio": "誕生於古老水手祈禱的風之精靈，珍娜在佐恩陷入工業灰霾與苦難時回應了底城居民的呼喚。只要人們心懷希望並向風祈禱，她就會化作青鳥或純淨颶風現身，驅散毒氣並庇護受困的生命。",
+    "highlights": [
+      "以信仰為力量來源的古老風靈，守護佐恩與航海者",
+      "能召喚清風與季風驅散佐恩底城的致命毒霧",
+      "在戰場上以護盾、擊退與治療保護隊友"
+    ],
+    "cutoutPath": "cutouts/janna.webp",
+    "cardCutoutPath": "cutouts-card/janna.webp"
+  },
+  {
+    "id": "renata",
+    "ddragonKey": "Renata",
+    "name": "睿娜妲・格萊斯克",
+    "title": "煉金女爵",
+    "englishName": "Renata Glasc",
+    "aliases": [
+      "睿娜妲",
+      "烈娜塔",
+      "女爵",
+      "Renata"
+    ],
+    "region": "佐恩",
+    "role": "輔助",
+    "accentColor": "#d946ef",
+    "depthMapPath": "",
+    "quote": "每個人都有價碼，差別只在於誰先付清。",
+    "bio": "從佐恩貧困的煉金藥師家庭白手起家，睿娜妲憑藉冷酷的商業手腕建立起龐大的格萊斯克企業。她表面上慷慨資助底城與皮爾托福名流，暗中卻透過煉金藥劑掌控整座城市的命脈，靜待向仇敵與上城全面復仇的時刻。",
+    "highlights": [
+      "格萊斯克企業創辦人，佐恩最具權勢的煉金女爵",
+      "善用煉金藥劑操控敵人自相殘殺或強行延續友軍生命",
+      "對奪走她雙親性命的皮爾托福權貴懷抱深沉恨意"
+    ],
+    "cutoutPath": "cutouts/renata.webp",
+    "cardCutoutPath": "cutouts-card/renata.webp"
+  },
+  {
+    "id": "singed",
+    "ddragonKey": "Singed",
+    "name": "辛吉德",
+    "title": "瘋狂煉金師",
+    "englishName": "Singed",
+    "aliases": [
+      "煉金",
+      "辛吉德",
+      "Singed"
+    ],
+    "region": "佐恩",
+    "role": "坦克",
+    "accentColor": "#84cc16",
+    "depthMapPath": "",
+    "quote": "道德只是阻礙知識前進的雜質。",
+    "bio": "智商超群卻毫無道德底線的佐恩煉金術士，辛吉德為了突破生命與死亡的界限不惜進行最駭人聽聞的實驗。他的生化毒劑曾被諾克薩斯用於入侵愛歐尼亞，而沃維克的誕生也出自他冷酷的實驗室。",
+    "highlights": [
+      "佐恩煉金科技最黑暗的代表人物，痴迷於超越死亡",
+      "曾為諾克薩斯研製毀滅性生化武器，也是沃維克的改造者",
+      "在戰場上以劇毒蹤跡與強效藥劑讓追擊者付出代價"
+    ],
+    "cutoutPath": "cutouts/singed.webp",
+    "cardCutoutPath": "cutouts-card/singed.webp"
+  },
+  {
+    "id": "twitch",
+    "ddragonKey": "Twitch",
+    "name": "圖奇",
+    "title": "瘟疫之源",
+    "englishName": "Twitch",
+    "aliases": [
+      "老鼠",
+      "瘟疫老鼠",
+      "Twitch"
+    ],
+    "region": "佐恩",
+    "role": "射手",
+    "accentColor": "#4ade80",
+    "depthMapPath": "",
+    "quote": "我躲在陰影裡，剛好聞到垃圾的味道！",
+    "bio": "在佐恩深處有毒下水道中突變而成的巨型瘟疫鼠，圖奇對人類的傲慢與虛偽充滿嘲諷。他手持沾滿劇毒的十字弓潛伏於暗處，樂於在污穢與垃圾之間蒐集他眼中的「珍寶」，並伺機給地表居民一點顏色瞧瞧。",
+    "highlights": [
+      "佐恩下水道輻射與煉金廢水孕育出的突變鼠人",
+      "擅長潛行伏擊與大範圍劇毒穿透射擊",
+      "對皮爾托福的光鮮表面抱持極度厭惡與戲謔"
+    ],
+    "cutoutPath": "cutouts/twitch.webp",
+    "cardCutoutPath": "cutouts-card/twitch.webp"
+  },
+  {
+    "id": "urgot",
+    "ddragonKey": "Urgot",
+    "name": "烏爾加特",
+    "title": "重裝無畏",
+    "englishName": "Urgot",
+    "aliases": [
+      "螃蟹",
+      "厄加特",
+      "Urgot"
+    ],
+    "region": "佐恩",
+    "role": "鬥士",
+    "accentColor": "#22c55e",
+    "depthMapPath": "",
+    "quote": "唯有在苦痛中存活下來的人，才配談論力量。",
+    "bio": "曾是諾克薩斯令人聞風喪膽的劊子手，烏爾加特遭斯溫設計放逐至佐恩最深的毒坑監獄。在絕境中他以煉金機械重塑身軀、推翻監獄統治者，如今以「無畏戰車」之姿在佐恩掀起殘酷的適者生存考驗。",
+    "highlights": [
+      "出身諾克薩斯劊子手，被流放佐恩後成為地下無政府領袖",
+      "六足煉金機甲配載散彈膝砲與處決絞肉鎖鏈",
+      "同時與諾克薩斯（斯溫）及佐恩執法勢力為敵"
+    ],
+    "cutoutPath": "cutouts/urgot.webp",
+    "cardCutoutPath": "cutouts-card/urgot.webp"
+  },
+  {
+    "id": "warwick",
+    "ddragonKey": "Warwick",
+    "name": "沃維克",
+    "title": "佐恩之怒",
+    "englishName": "Warwick",
+    "aliases": [
+      "狼人",
+      "沃里克",
+      "Warwick"
+    ],
+    "region": "佐恩",
+    "role": "鬥士",
+    "accentColor": "#10b981",
+    "depthMapPath": "",
+    "quote": "鮮血的氣味，會指引我找到每一個罪人。",
+    "bio": "曾試圖金盆洗手守護底城的男人，卻落入辛吉德手中被改造成背負煉金幫浦的半狼巨獸。失控的獸性驅使沃維克在佐恩的陰暗街頭獵殺嗜血罪犯，但偶爾閃過的零碎記憶，仍讓他對過去的親人留有一絲悸動。",
+    "highlights": [
+      "遭辛吉德殘酷實驗改造而成的煉金狼獸",
+      "對鮮血氣味極度敏銳，專在佐恩底城追獵暴徒",
+      "殘存的人類記憶深處仍與菲艾、吉茵珂絲有著深刻牽連"
+    ],
+    "cutoutPath": "cutouts/warwick.webp",
+    "cardCutoutPath": "cutouts-card/warwick.webp"
+  },
+  {
+    "id": "zac",
+    "ddragonKey": "Zac",
+    "name": "札克",
+    "title": "生化魔人",
+    "englishName": "Zac",
+    "aliases": [
+      "史萊姆",
+      "扎克",
+      "Zac"
+    ],
+    "region": "佐恩",
+    "role": "坦克",
+    "accentColor": "#2dd4bf",
+    "depthMapPath": "",
+    "quote": "我本來就是為了保護大家而生的！",
+    "bio": "原為煉金男爵實驗室誕生的液態生化武器，札克被一對善良的佐恩科學家夫婦救出並如親生兒子般撫養長大。他擁有任意伸縮變形的彈性身軀，卻選擇用這份力量在暗中保護底城的無辜百姓。",
+    "highlights": [
+      "由煉金有機物構成的彈性生命體，能吸收他人情緒",
+      "在養父母的愛中成長，成為佐恩最溫柔的地下英雄",
+      "能遠距離彈跳開戰並分裂細胞重組復活"
+    ],
+    "cutoutPath": "cutouts/zac.webp",
+    "cardCutoutPath": "cutouts-card/zac.webp"
+  },
+  {
+    "id": "zeri",
+    "ddragonKey": "Zeri",
+    "name": "婕莉",
+    "title": "佐恩電光",
+    "englishName": "Zeri",
+    "aliases": [
+      "電妹",
+      "澤麗",
+      "Zeri"
+    ],
+    "region": "佐恩",
+    "role": "射手",
+    "accentColor": "#a3e635",
+    "depthMapPath": "",
+    "quote": "只要大家站在一起，一點火花就能照亮整座底城！",
+    "bio": "出生於佐恩工人家庭的熱血少女，婕莉天生擁有與情緒共鳴的電系魔法。看著鄰里長年遭煉金男爵壓榨，她拿起家人替她打造的導電步槍挺身而出，與艾克一樣致力於守護底城普通居民的日常。",
+    "highlights": [
+      "天生能引導雷電魔法，與佐恩底城社群感情深厚",
+      "以高速翻牆位移與連續電光射擊聞名",
+      "反抗煉金男爵剝削，與艾克志同道合"
+    ],
+    "cutoutPath": "cutouts/zeri.webp",
+    "cardCutoutPath": "cutouts-card/zeri.webp"
+  },
+  {
+    "id": "ziggs",
+    "ddragonKey": "Ziggs",
+    "name": "希格斯",
+    "title": "海克斯爆破專家",
+    "englishName": "Ziggs",
+    "aliases": [
+      "炸彈人",
+      "吉格斯",
+      "Ziggs"
+    ],
+    "region": "佐恩",
+    "role": "法師",
+    "accentColor": "#fb923c",
+    "depthMapPath": "",
+    "quote": "這顆炸彈保證比上一顆更響、更亮！",
+    "bio": "熱愛炸藥與巨響的約德爾發明家，希格斯原本在皮爾托福擔任發明家助手，卻因生活太過沉悶而搬進混亂奔放的佐恩。他在底城與吉茵珂絲結為臭味相投的爆破好友，盡情測試各種威力驚人的海克斯炸彈。",
+    "highlights": [
+      "痴迷於爆破工程的約德爾專家，連防禦塔都能一舉炸毀",
+      "與漢默丁格有同族淵源，後移居佐恩釋放創作熱情",
+      "曾與吉茵珂絲在雙城展開瘋狂的爆破冒險"
+    ],
+    "cutoutPath": "cutouts/ziggs.webp",
+    "cardCutoutPath": "cutouts-card/ziggs.webp"
+  },
+  {
+    "id": "darius",
+    "ddragonKey": "Darius",
+    "name": "達瑞斯",
+    "title": "諾克薩斯之力",
+    "englishName": "Darius",
+    "aliases": [
+      "諾手",
+      "達叔",
+      "德萊厄斯",
+      "Darius"
+    ],
+    "region": "諾克薩斯",
+    "role": "鬥士",
+    "accentColor": "#dc2626",
+    "depthMapPath": "",
+    "quote": "唯有強者能生存，諾克薩斯永不退縮。",
+    "bio": "從底層孤兒一步步憑藉戰功爬上巔峰的傳奇將軍，達瑞斯是諾克薩斯「力量」支柱的象徵與崔法利軍團統帥。他揮舞沉重戰斧身先士卒，雖然對敵人與懦夫毫不留情，內心卻始終忠於帝國理想與弟弟達瑞文。",
+    "highlights": [
+      "諾克薩斯最高統治機構「崔法利議會」的力量代表",
+      "達瑞文的親哥哥，兩人從孤兒院一路並肩闖蕩",
+      "以殘酷斷頭台處決與無畏衝鋒震懾四方"
+    ],
+    "cutoutPath": "cutouts/darius.webp",
+    "cardCutoutPath": "cutouts-card/darius.webp"
+  },
+  {
+    "id": "draven",
+    "ddragonKey": "Draven",
+    "name": "達瑞文",
+    "title": "處刑娛樂大師",
+    "englishName": "Draven",
+    "aliases": [
+      "德萊文",
+      "飛斧哥",
+      "Draven"
+    ],
+    "region": "諾克薩斯",
+    "role": "射手",
+    "accentColor": "#ef4444",
+    "depthMapPath": "",
+    "quote": "歡迎來到——達瑞文聯盟！",
+    "bio": "達瑞斯的親弟弟，達瑞文對枯燥的軍旅紀律毫無興趣，反而將諾克薩斯的處刑競技場改造成萬人空巷的華麗表演秀。他手舞旋轉飛斧在歡呼聲中收割掌聲與人頭，享受成為整個帝國焦點的快感。",
+    "highlights": [
+      "諾克薩斯最受矚目的競技場明星與處刑表演者",
+      "達瑞斯的親弟弟，性格與嚴肅的哥哥形成強烈反差",
+      "接住彈回的旋轉飛斧能持續維持毀滅性火力"
+    ],
+    "cutoutPath": "cutouts/draven.webp",
+    "cardCutoutPath": "cutouts-card/draven.webp"
+  },
+  {
+    "id": "swain",
+    "ddragonKey": "Swain",
+    "name": "斯溫",
+    "title": "諾克薩斯大將軍",
+    "englishName": "Swain",
+    "aliases": [
+      "烏鴉",
+      "策士統領",
+      "Swain"
+    ],
+    "region": "諾克薩斯",
+    "role": "法師",
+    "accentColor": "#b91c1c",
+    "depthMapPath": "",
+    "quote": "我看見了眾人的秘密，也看見了即將降臨的風暴。",
+    "bio": "在愛歐尼亞戰場失去左臂後，斯溫與古老的秘密惡魔「拉姆」締結契約，獲得洞悉亡者記憶與未來陰影的力量。他發動政變推翻暴君達克威爾並建立崔法利議會，以「遠見」帶領諾克薩斯應對未知的世界危機。",
+    "highlights": [
+      "崔法利議會「遠見」代表，諾克薩斯實際最高統帥",
+      "與秘密惡魔拉姆共生，透過渡鴉窺探整個符文大地的情報",
+      "與勒布朗及黑色玫瑰展開長年的暗影權力博弈"
+    ],
+    "cutoutPath": "cutouts/swain.webp",
+    "cardCutoutPath": "cutouts-card/swain.webp"
+  },
+  {
+    "id": "leblanc",
+    "ddragonKey": "Leblanc",
+    "name": "勒布朗",
+    "title": "詐欺師",
+    "englishName": "LeBlanc",
+    "aliases": [
+      "妖姬",
+      "樂芙蘭",
+      "LB",
+      "LeBlanc"
+    ],
+    "region": "諾克薩斯",
+    "role": "刺客",
+    "accentColor": "#9333ea",
+    "depthMapPath": "",
+    "quote": "真相往往只是一層更精緻的幻象。",
+    "bio": "神秘結社「黑色玫瑰」的幕後首腦，勒布朗自諾克薩斯建國之初便藏身歷史陰影中操控局勢。她擅長幻術與分身，沒有人知道她的真實面貌與最終目的，只知道她曾參與封印魔鬥凱薩，並至今與斯溫暗中角力。",
+    "highlights": [
+      "秘密結社「黑色玫瑰」領袖，跨越數百年的陰謀家",
+      "曾經背叛並封印鐵鎧冥魂魔鬥凱薩",
+      "與弗拉迪米爾合作，並將銳兒、布蕾爾捲入秘密實驗"
+    ],
+    "cutoutPath": "cutouts/leblanc.webp",
+    "cardCutoutPath": "cutouts-card/leblanc.webp"
+  },
+  {
+    "id": "katarina",
+    "ddragonKey": "Katarina",
+    "name": "卡特蓮娜",
+    "title": "不祥之刃",
+    "englishName": "Katarina",
+    "aliases": [
+      "卡特",
+      "卡特琳娜",
+      "Katarina"
+    ],
+    "region": "諾克薩斯",
+    "role": "刺客",
+    "accentColor": "#e11d48",
+    "depthMapPath": "",
+    "quote": "絕不猶豫，否則刀鋒就會慢半拍。",
+    "bio": "諾克薩斯頂尖刺客世家杜・克卡奧家族的長女，卡特蓮娜以閃電般的瞬步與致命匕首聞名於世。她為了家族榮耀與帝國任務屢次深入敵境，與父親的理念裂痕及戰場上宿命般的敵人蓋倫，構成她內心最複雜的試煉。",
+    "highlights": [
+      "杜・克卡奧家族長女，卡莎碧雅的姊姊、塔隆的義姊",
+      "斯溫暗中倚重的頂尖刺客，曾奉命執行關鍵暗殺任務",
+      "與德瑪西亞的蓋倫在戰場上互敬互敵、情愫微妙"
+    ],
+    "cutoutPath": "cutouts/katarina.webp",
+    "cardCutoutPath": "cutouts-card/katarina.webp"
+  },
+  {
+    "id": "talon",
+    "ddragonKey": "Talon",
+    "name": "塔隆",
+    "title": "神影刺客",
+    "englishName": "Talon",
+    "aliases": [
+      "男刀",
+      "泰隆",
+      "Talon"
+    ],
+    "region": "諾克薩斯",
+    "role": "刺客",
+    "accentColor": "#64748b",
+    "depthMapPath": "",
+    "quote": "待在陰影裡，能看清誰才值得效忠。",
+    "bio": "在諾克薩斯殘酷街頭求生的小偷，唯一擊敗他並收留他的人是杜・克卡奧將軍。塔隆自此將絕對忠誠獻給家族，化作穿梭屋簷與暗巷的無聲利刃，在將軍失蹤後仍暗中調查真相並注視著卡特蓮娜的動向。",
+    "highlights": [
+      "杜・克卡奧將軍收養的頂尖暗殺者",
+      "與卡特蓮娜、卡莎碧雅同屬杜・克卡奧家族",
+      "擅長翻越牆體的極速伏擊與無聲斬殺"
+    ],
+    "cutoutPath": "cutouts/talon.webp",
+    "cardCutoutPath": "cutouts-card/talon.webp"
+  },
+  {
+    "id": "cassiopeia",
+    "ddragonKey": "Cassiopeia",
+    "name": "卡莎碧雅",
+    "title": "蛇之擁抱",
+    "englishName": "Cassiopeia",
+    "aliases": [
+      "蛇女",
+      "卡西奧佩婭",
+      "Cassiopeia"
+    ],
+    "region": "諾克薩斯",
+    "role": "法師",
+    "accentColor": "#16a34a",
+    "depthMapPath": "",
+    "quote": "美貌只是誘餌，劇毒才是本質。",
+    "bio": "杜・克卡奧家族最具野心的小女兒，卡莎碧雅曾在蘇瑞瑪古墓探險中背叛嚮導希維爾，因而遭受古墓守護者詛咒化作半人半蛇的怪物。如今她隱匿於諾克薩斯陰影中，將這份致命詛咒化作實現政治野心的武器。",
+    "highlights": [
+      "卡特蓮娜的親妹妹，出身諾克薩斯權貴世家",
+      "受蘇瑞瑪古墓詛咒化為蛇女，擁有石化凝視與劇毒魔法",
+      "與母親及黑色玫瑰勢力皆有深層牽連"
+    ],
+    "cutoutPath": "cutouts/cassiopeia.webp",
+    "cardCutoutPath": "cutouts-card/cassiopeia.webp"
+  },
+  {
+    "id": "vladimir",
+    "ddragonKey": "Vladimir",
+    "name": "弗拉迪米爾",
+    "title": "血色收割者",
+    "englishName": "Vladimir",
+    "aliases": [
+      "吸血鬼",
+      "弗拉基米爾",
+      "Vladimir"
+    ],
+    "region": "諾克薩斯",
+    "role": "法師",
+    "accentColor": "#991b1b",
+    "depthMapPath": "",
+    "quote": "鮮血會流逝，但優雅將永存。",
+    "bio": "活過千年的鮮血法師，弗拉迪米爾早年在暗裔門下習得禁忌血魔法，並成為黑色玫瑰最早的締造者之一。他以優雅貴族姿態主導諾克薩斯上流社會的「赤紅血圈」，在漫長歲月中以人命與政治陰謀排遣永生的孤寂。",
+    "highlights": [
+      "精通古老暗裔傳授的血魔法，能化作血池並汲取生命",
+      "與勒布朗同為黑色玫瑰核心元老",
+      "布蕾爾即是黑色玫瑰以其血魔法技術所造的失控實驗體"
+    ],
+    "cutoutPath": "cutouts/vladimir.webp",
+    "cardCutoutPath": "cutouts-card/vladimir.webp"
+  },
+  {
+    "id": "sion",
+    "ddragonKey": "Sion",
+    "name": "賽恩",
+    "title": "亡靈勇士",
+    "englishName": "Sion",
+    "aliases": [
+      "老司機",
+      "塞恩",
+      "Sion"
+    ],
+    "region": "諾克薩斯",
+    "role": "坦克",
+    "accentColor": "#7f1d1d",
+    "depthMapPath": "",
+    "quote": "戰爭……還沒結束！",
+    "bio": "昔日親手斬殺德瑪西亞國王嘉文一世的諾克薩斯英雄，賽恩在戰死數百年後遭黑色玫瑰以禁忌血魔法強行復活。如今他淪為只懂殺戮的亡靈攻城兵器，唯有在鮮血與戰火之中才能短暫想起生前的榮耀。",
+    "highlights": [
+      "諾克薩斯古代傳奇戰神，生前曾斬殺嘉文一世",
+      "遭弗拉迪米爾與黑色玫瑰以死靈血魔法復活為不死戰車",
+      "衝鋒時無人能擋，連死亡後仍會短暫狂暴復甦"
+    ],
+    "cutoutPath": "cutouts/sion.webp",
+    "cardCutoutPath": "cutouts-card/sion.webp"
+  },
+  {
+    "id": "mordekaiser",
+    "ddragonKey": "Mordekaiser",
+    "name": "魔鬥凱薩",
+    "title": "鐵鎧冥魂",
+    "englishName": "Mordekaiser",
+    "aliases": [
+      "鐵男",
+      "莫德凱撒",
+      "Mordekaiser"
+    ],
+    "region": "諾克薩斯",
+    "role": "鬥士",
+    "accentColor": "#059669",
+    "depthMapPath": "",
+    "quote": "命運、統治、欺瞞——萬物終將臣服於鐵鎧之下。",
+    "bio": "在諾克薩斯誕生之前便以鐵血統治大陸的遠古暴君，死後發現彼岸空無一物，遂以無上意志將亡者靈魂鍛造成自己的「死亡領域」。雖然他曾被勒布朗設計封印，他的靈魂仍在不朽堡壘深處醞釀捲土重來。",
+    "highlights": [
+      "不朽堡壘的原始建造者，諾克薩斯歷史上最可怕的古代暴君",
+      "能將敵人強行拖入一對一的「死亡領域」決鬥",
+      "勒布朗與黑色玫瑰長年布局防範的終極威脅"
+    ],
+    "cutoutPath": "cutouts/mordekaiser.webp",
+    "cardCutoutPath": "cutouts-card/mordekaiser.webp"
+  },
+  {
+    "id": "riven",
+    "ddragonKey": "Riven",
+    "name": "雷玟",
+    "title": "破刃放逐者",
+    "englishName": "Riven",
+    "aliases": [
+      "銳雯",
+      "雷文",
+      "Riven"
+    ],
+    "region": "諾克薩斯",
+    "role": "鬥士",
+    "accentColor": "#14b8a6",
+    "depthMapPath": "",
+    "quote": "斷裂之刃，依然可以重鑄。",
+    "bio": "曾是對諾克薩斯忠心耿耿的劍士長，雷玟在愛歐尼亞戰役親眼目睹辛吉德的生化武器無差別屠殺敵我雙方後信仰崩塌。她親手折斷符文巨劍自我放逐，踏上贖罪與尋找歸屬的漫長旅途。",
+    "highlights": [
+      "原諾克薩斯精銳女戰士，因愛歐尼亞毒氣慘劇憤而脫離帝國",
+      "手持斷裂卻能以符文之力重聚的巨劍",
+      "故事橫跨諾克薩斯與愛歐尼亞，最終被迫重返帝國競技場"
+    ],
+    "cutoutPath": "cutouts/riven.webp",
+    "cardCutoutPath": "cutouts-card/riven.webp"
+  },
+  {
+    "id": "kled",
+    "ddragonKey": "Kled",
+    "name": "克雷德",
+    "title": "暴躁騎士",
+    "englishName": "Kled",
+    "aliases": [
+      "克烈",
+      "蜥蜴騎士",
+      "Kled"
+    ],
+    "region": "諾克薩斯",
+    "role": "鬥士",
+    "accentColor": "#ea580c",
+    "depthMapPath": "",
+    "quote": "滾出我的領地——沒錯，整片諾克薩斯都是我的！",
+    "bio": "脾氣暴躁又極度偏執的約德爾老兵，克雷德自稱參加過諾克薩斯建國以來的每一場戰役，並堅信整片帝國的土地全都是他的私人財產。只要騎上時常落跑的不死蜥蜴「史嘎爾」，誰都別想從他面前平安離開。",
+    "highlights": [
+      "諾克薩斯軍隊間流傳百年的狂暴約德爾傳說",
+      "與坐騎史嘎爾形影不離，愈危險愈亢奮的衝鋒狂人",
+      "管你是敵人還是諾克薩斯高官，踏進他的領地一律開打"
+    ],
+    "cutoutPath": "cutouts/kled.webp",
+    "cardCutoutPath": "cutouts-card/kled.webp"
+  },
+  {
+    "id": "samira",
+    "ddragonKey": "Samira",
+    "name": "煞蜜拉",
+    "title": "沙漠薔薇",
+    "englishName": "Samira",
+    "aliases": [
+      "莎彌拉",
+      "Samira"
+    ],
+    "region": "諾克薩斯",
+    "role": "射手",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "quote": "如果任務沒有致命風險，那還有什麼樂趣？",
+    "bio": "原籍蘇瑞瑪、在戰亂後移居諾克薩斯的狂放傭兵，煞蜜拉以槍劍並用的華麗連招專門承接無人敢接的高危委託。對她而言，在刀尖上起舞不只是賺錢的手段，更是唯一能讓心跳沸騰的生活方式。",
+    "highlights": [
+      "槍劍雙修的頂尖冒險家與高階傭兵，追求極致華麗評價",
+      "與黑色玫瑰及諾克薩斯軍方皆有利益合作關係",
+      "曾奉命追捕從黑色玫瑰學院逃脫的銳兒"
+    ],
+    "cutoutPath": "cutouts/samira.webp",
+    "cardCutoutPath": "cutouts-card/samira.webp"
+  },
+  {
+    "id": "rell",
+    "ddragonKey": "Rell",
+    "name": "銳兒",
+    "title": "鐵娘子",
+    "englishName": "Rell",
+    "aliases": [
+      "鐵女",
+      "芮爾",
+      "Rell"
+    ],
+    "region": "諾克薩斯",
+    "role": "坦克",
+    "accentColor": "#fbbf24",
+    "depthMapPath": "",
+    "quote": "他們想把我鍛造成兵器，那我就用這身鐵甲砸碎他們。",
+    "bio": "擁有罕見金屬操控魔法的少女，銳兒自幼被黑色玫瑰送入殘酷學院，被迫吸收同儕魔力成為對抗魔鬥凱薩的活體兵器。揭穿學院黑幕後她以毀滅性的鐵騎衝出牢籠，誓言解放所有受害者並摧毀諾克薩斯的腐敗高層。",
+    "highlights": [
+      "黑色玫瑰為對抗魔鬥凱薩而秘密培育的控金術士",
+      "能將沉重戰馬瞬間融合成覆蓋全身的鋼鐵重甲",
+      "憤怒叛逃後成為諾克薩斯與黑色玫瑰的頭號追捕目標"
+    ],
+    "cutoutPath": "cutouts/rell.webp",
+    "cardCutoutPath": "cutouts-card/rell.webp"
+  },
+  {
+    "id": "briar",
+    "ddragonKey": "Briar",
+    "name": "布蕾爾",
+    "title": "饑餓枷鎖",
+    "englishName": "Briar",
+    "aliases": [
+      "貝蕾亞",
+      "血妹",
+      "Briar"
+    ],
+    "region": "諾克薩斯",
+    "role": "鬥士",
+    "accentColor": "#f43f5e",
+    "depthMapPath": "",
+    "quote": "只要先把枷鎖打開一點點……咦，大家怎麼都在跑？",
+    "bio": "黑色玫瑰以禁忌血魔法打造的活體兵器，布蕾爾天生受無法遏止的嗜血狂怒折磨，只能靠特製枷鎖保持清醒。逃出地牢後，天真好奇的她一邊努力克制食慾、探索外面的世界，一邊尋找真正屬於自己的朋友。",
+    "highlights": [
+      "黑色玫瑰血魔法實驗的失敗作，卻意外誕生純真活潑的個性",
+      "解開枷鎖後會陷入失控血狂狀態，以極致吸血換取戰力",
+      "對外面的世界充滿好奇，努力學習如何控制自己的本能"
+    ],
+    "cutoutPath": "cutouts/briar.webp",
+    "cardCutoutPath": "cutouts-card/briar.webp"
+  },
+  {
+    "id": "ambessa",
+    "ddragonKey": "Ambessa",
+    "name": "安比薩",
+    "title": "戰爭女豪",
+    "englishName": "Ambessa",
+    "aliases": [
+      "安貝薩",
+      "梅爾母親",
+      "Ambessa"
+    ],
+    "region": "諾克薩斯",
+    "role": "鬥士",
+    "accentColor": "#b45309",
+    "depthMapPath": "",
+    "quote": "家族、犧牲、狼性——這就是梅德拉達的生存之道。",
+    "bio": "諾克薩斯赫赫有名的戰爭領主與梅德拉達家族掌權者，安比薩崇尚赤裸的實力與毫不手軟的鐵血決斷。為了在與黑色玫瑰的致命爭鬥中保全家族，她率領精銳遠赴皮爾托福介入海克斯科技爭奪，甚至不惜與女兒梅爾正面衝突。",
+    "highlights": [
+      "梅德拉達家族鐵血統帥，梅爾的母親",
+      "手揮雙鏈刃「龍犬」，以高機動衝陣與近戰壓迫聞名",
+      "與黑色玫瑰結下深仇，是連結諾克薩斯與皮爾托福衝突的關鍵人物"
+    ],
+    "cutoutPath": "cutouts/ambessa.webp",
+    "cardCutoutPath": "cutouts-card/ambessa.webp"
+  },
+  {
+    "id": "mel",
+    "ddragonKey": "Mel",
+    "name": "梅爾",
+    "title": "流光鏡影",
+    "englishName": "Mel",
+    "aliases": [
+      "梅爾梅德拉達",
+      "三體人",
+      "Mel"
+    ],
+    "region": "諾克薩斯",
+    "role": "法師",
+    "accentColor": "#d97706",
+    "depthMapPath": "",
+    "quote": "真正的力量，不必靠暴行也能讓對手退卻。",
+    "bio": "梅德拉達家族的繼承人，梅爾早年因拒絕母親安比薩的殘酷作風而被流放至皮爾托福，卻憑藉過人的政治手腕躍升為上城最具影響力的議員。在雙城危機與黑色玫瑰的試煉中，她覺醒體內罕見的金色共鳴魔法，選擇以自己的方式重返諾克薩斯改寫家族命運。",
+    "highlights": [
+      "安比薩的女兒，曾是皮爾托福議會的核心推手與杰西的盟友",
+      "覺醒稀有的金色流光魔法，能反彈敵方投射物並精準斬殺",
+      "拒絕母親的鐵血路線，亦與黑色玫瑰展開直接對決"
+    ],
+    "cutoutPath": "cutouts/mel.webp",
+    "cardCutoutPath": "cutouts-card/mel.webp"
+  },
+  {
+    "id": "garen",
+    "ddragonKey": "Garen",
+    "name": "蓋倫",
+    "title": "德瑪西亞之力",
+    "englishName": "Garen",
+    "aliases": [
+      "蒂瑪西亞之力",
+      "草叢倫",
+      "大寶劍",
+      "Garen"
+    ],
+    "region": "德瑪西亞",
+    "role": "鬥士",
+    "accentColor": "#2563eb",
+    "depthMapPath": "",
+    "quote": "我的心與劍，永遠屬於德瑪西亞！",
+    "bio": "出身顯赫的皇冠衛隊家族，蓋倫是德瑪西亞最忠誠且無畏的無畏先鋒軍團領袖。他身披抗魔禁魔石鎧甲、揮舞重劍守護王國邊境，卻也在王國嚴格的禁魔律法與對妹妹拉克絲的深厚親情之間面臨考驗。",
+    "highlights": [
+      "無畏先鋒軍團統帥，嘉文四世最信賴的摯友與護衛",
+      "拉克絲的親哥哥，內心對妹妹隱藏魔力的處境備感煎熬",
+      "與諾克薩斯刺客卡特蓮娜在戰場上多次交鋒"
+    ],
+    "cutoutPath": "cutouts/garen.webp",
+    "cardCutoutPath": "cutouts-card/garen.webp"
+  },
+  {
+    "id": "lux",
+    "ddragonKey": "Lux",
+    "name": "拉克絲",
+    "title": "光之少女",
+    "englishName": "Lux",
+    "aliases": [
+      "光輝女郎",
+      "光女",
+      "蒂瑪西亞",
+      "Lux"
+    ],
+    "region": "德瑪西亞",
+    "role": "法師",
+    "accentColor": "#fde047",
+    "depthMapPath": "",
+    "quote": "光亮所在之處，陰影終會退散。",
+    "bio": "誕生於德瑪西亞名門皇冠衛隊家族，拉克絲卻擁有王國最忌諱的強大光系魔法天賦。她在隱瞞身分的掙扎中曾意外信任並放走賽勒斯，歷經內亂洗禮後，她決定不再恐懼自己的光芒，努力為德瑪西亞的法師與凡人尋找共存之路。",
+    "highlights": [
+      "蓋倫的親妹妹，天生擁有耀眼的光系元素魔法",
+      "曾探視被囚的賽勒斯，無意間引爆德瑪西亞法師叛亂",
+      "與沉睡的巨像加里歐之間有著溫暖的秘密羈絆"
+    ],
+    "cutoutPath": "cutouts/lux.webp",
+    "cardCutoutPath": "cutouts-card/lux.webp"
+  },
+  {
+    "id": "jarvaniv",
+    "ddragonKey": "JarvanIV",
+    "name": "嘉文四世",
+    "title": "德瑪西亞楷模",
+    "englishName": "Jarvan IV",
+    "aliases": [
+      "皇子",
+      "嘉文",
+      "J4",
+      "蒂瑪西亞楷模",
+      "JarvanIV"
+    ],
+    "region": "德瑪西亞",
+    "role": "鬥士",
+    "accentColor": "#ca8a04",
+    "depthMapPath": "",
+    "quote": "德瑪西亞的旗幟，永不倒下！",
+    "bio": "光盾王朝的繼承人與德瑪西亞現任國王，嘉文四世自小被寄予厚望成為王國楷模。在歷經父王遇害與賽勒斯叛亂的沉痛打擊後，他一邊在仇恨與仁政之間掙扎，一邊在蓋倫、趙信與龍女希瓦娜的陪伴下肩負起守護王國的重任。",
+    "highlights": [
+      "德瑪西亞王國現任國王，手持龍牙長槍身先士卒",
+      "蓋倫的總角之交，並對半龍戰士希瓦娜懷有深厚信賴",
+      "在法師叛亂後成為賽勒斯最直接的政治與理念對手"
+    ],
+    "cutoutPath": "cutouts/jarvaniv.webp",
+    "cardCutoutPath": "cutouts-card/jarvaniv.webp"
+  },
+  {
+    "id": "sylas",
+    "ddragonKey": "Sylas",
+    "name": "賽勒斯",
+    "title": "罪鍊術士",
+    "englishName": "Sylas",
+    "aliases": [
+      "塞拉斯",
+      "偷大招",
+      "蒂瑪西亞",
+      "Sylas"
+    ],
+    "region": "德瑪西亞",
+    "role": "法師",
+    "accentColor": "#6366f1",
+    "depthMapPath": "",
+    "quote": "他們用鎖鏈囚禁我，我就用鎖鏈砸碎這座虛偽的王城！",
+    "bio": "天生能感知並竊取他人魔力的德瑪西亞人，賽勒斯早年被搜魔人利用，後因一場意外被囚禁地牢長達十五年。在從拉克絲身上學會引導禁魔石力量並越獄後，他率領受壓迫的法師掀起革命，誓言推翻王國的虛偽秩序。",
+    "highlights": [
+      "雙腕纏繞吸魔禁魔石鎖鏈，能竊取並反用任何敵人的終極魔法",
+      "德瑪西亞法師革命領袖，對王室與搜魔人懷抱刻骨仇恨",
+      "與拉克絲、蓋倫、嘉文四世構成王國內亂的核心衝突"
+    ],
+    "cutoutPath": "cutouts/sylas.webp",
+    "cardCutoutPath": "cutouts-card/sylas.webp"
+  },
+  {
+    "id": "galio",
+    "ddragonKey": "Galio",
+    "name": "加里歐",
+    "title": "御魔巨像",
+    "englishName": "Galio",
+    "aliases": [
+      "正義巨像",
+      "石像鬼",
+      "蒂瑪西亞",
+      "Galio"
+    ],
+    "region": "德瑪西亞",
+    "role": "坦克",
+    "accentColor": "#93c5fd",
+    "depthMapPath": "",
+    "quote": "太棒了，終於有足夠大的魔法讓我醒來活動筋骨了！",
+    "bio": "矗立於德瑪西亞城外的巨大禁魔石雕像，加里歐原本是為抵禦敵方魔法而打造。唯有周遭湧現龐大魔力時他才會甦醒，以開朗豪爽的性格從天而降守護德瑪西亞子民，卻也在魔法消散後再次沉睡數十年。",
+    "highlights": [
+      "由大量禁魔石雕琢而成的百呎守護巨像",
+      "只有在強烈魔力激發下才會甦醒戰鬥，性格豪邁重情",
+      "因為拉克絲強大的光魔法而得以與她成為忘年好友"
+    ],
+    "cutoutPath": "cutouts/galio.webp",
+    "cardCutoutPath": "cutouts-card/galio.webp"
+  },
+  {
+    "id": "fiora",
+    "ddragonKey": "Fiora",
+    "name": "菲歐拉",
+    "title": "孤高劍客",
+    "englishName": "Fiora",
+    "aliases": [
+      "劍姬",
+      "菲奧娜",
+      "無雙劍姬",
+      "Fiora"
+    ],
+    "region": "德瑪西亞",
+    "role": "鬥士",
+    "accentColor": "#ec4899",
+    "depthMapPath": "",
+    "quote": "我渴望的，是一場配得上我劍鋒的決鬥。",
+    "bio": "羅倫特家族最令人生畏的決鬥者，菲歐拉在父親因醜聞令家族蒙羞後，親手在決鬥中奪下家族繼承權以重振名聲。她冷傲孤高、追求劍術極致，在德瑪西亞無人敢輕易接受她的細劍挑戰。",
+    "highlights": [
+      "德瑪西亞最頂尖的西洋劍決鬥大師與羅倫特家族家主",
+      "擅長洞察對手破綻並以精準反擊瓦解攻勢",
+      "以捍衛家族榮譽為畢生準則，連戰場也視為決鬥舞台"
+    ],
+    "cutoutPath": "cutouts/fiora.webp",
+    "cardCutoutPath": "cutouts-card/fiora.webp"
+  },
+  {
+    "id": "xinzhao",
+    "ddragonKey": "XinZhao",
+    "name": "趙信",
+    "title": "德瑪西亞總管",
+    "englishName": "Xin Zhao",
+    "aliases": [
+      "菊花信",
+      "趙子龍",
+      "蒂瑪西亞總管",
+      "XinZhao"
+    ],
+    "region": "德瑪西亞",
+    "role": "鬥士",
+    "accentColor": "#3b82f6",
+    "depthMapPath": "",
+    "quote": "長槍所指，吾身必隨！",
+    "bio": "曾被迫在諾克薩斯殘酷的絞肉競技場連戰連勝，趙信被嘉文三世親手解救並帶回德瑪西亞。感念這份再造之恩，他成為光盾王朝最忠誠的王室總管，在嘉文三世逝世後依然緊握長槍誓死守護嘉文四世。",
+    "highlights": [
+      "曾是諾克薩斯競技場百勝角鬥士，獲嘉文三世解救而歸順德瑪西亞",
+      "光盾王室的忠誠總管與嘉文四世的劍術導師",
+      "以無畏直刺的長槍戰法在萬軍之中開闢道路"
+    ],
+    "cutoutPath": "cutouts/xinzhao.webp",
+    "cardCutoutPath": "cutouts-card/xinzhao.webp"
+  },
+  {
+    "id": "shyvana",
+    "ddragonKey": "Shyvana",
+    "name": "希瓦娜",
+    "title": "半龍少女",
+    "englishName": "Shyvana",
+    "aliases": [
+      "龍女",
+      "希瓦納",
+      "Shyvana"
+    ],
+    "region": "德瑪西亞",
+    "role": "鬥士",
+    "accentColor": "#f97316",
+    "depthMapPath": "",
+    "quote": "龍焰在我血脈中燃燒，但我的選擇屬於自己。",
+    "bio": "體內流淌著元素巨龍血脈的半龍戰士，希瓦娜曾因異類身分飽受排擠，直到與嘉文四世並肩擊敗狂暴母龍才在德瑪西亞找到容身之處。儘管王國對魔法與異族充滿戒心，她依然以龍焰守護著接納她的王儲與土地。",
+    "highlights": [
+      "擁有變身為巨龍型態的能力，戰力極為狂暴",
+      "嘉文四世的貼身護衛與生死之交",
+      "在厭惡魔法的德瑪西亞中，始終面對自我認同與歸屬的掙扎"
+    ],
+    "cutoutPath": "cutouts/shyvana.webp",
+    "cardCutoutPath": "cutouts-card/shyvana.webp"
+  },
+  {
+    "id": "vayne",
+    "ddragonKey": "Vayne",
+    "name": "汎",
+    "title": "暗夜獵人",
+    "englishName": "Vayne",
+    "aliases": [
+      "VN",
+      "薇恩",
+      "汎姐",
+      "Vayne"
+    ],
+    "region": "德瑪西亞",
+    "role": "射手",
+    "accentColor": "#be123c",
+    "depthMapPath": "",
+    "quote": "黑暗之中沒有仁慈，只有銀箭。",
+    "bio": "親眼目睹雙親慘遭惡魔伊芙琳殺害後，出身德瑪西亞富豪家庭的肖娜・汎將餘生徹底奉獻給獵殺黑暗生物。她冷酷果決、不留情面，手持銀箭手弩在夜色中追獵一切使用黑魔法的怪物與惡魔。",
+    "highlights": [
+      "對黑魔法與惡魔懷抱極端執念的冷血獵魔人",
+      "曾加入光明哨兵對抗殞落之王，與路西恩並肩作戰",
+      "以靈活翻滾隱形與銀箭真實傷害聞名"
+    ],
+    "cutoutPath": "cutouts/vayne.webp",
+    "cardCutoutPath": "cutouts-card/vayne.webp"
+  },
+  {
+    "id": "lucian",
+    "ddragonKey": "Lucian",
+    "name": "路西恩",
+    "title": "驅魔聖槍",
+    "englishName": "Lucian",
+    "aliases": [
+      "盧錫安",
+      "聖槍遊俠",
+      "雙槍",
+      "Lucian"
+    ],
+    "region": "德瑪西亞",
+    "role": "射手",
+    "accentColor": "#e2e8f0",
+    "depthMapPath": "",
+    "quote": "只要還有一絲陰影，聖光就不會熄滅。",
+    "bio": "出身德瑪西亞的光明哨兵，路西恩曾為拯救被瑟雷西囚禁於燈籠中的愛妻姍娜而踏遍符文大地。如今與重獲自由的姍娜重聚，他依然雙手持握古老聖石雙槍，誓言徹底淨化闇影島的黑霧與亡靈。",
+    "highlights": [
+      "出身德瑪西亞的資深光明哨兵，對抗闇影島黑霧的主力",
+      "手持雙聖石手槍，連射與位移節奏凌厲",
+      "與妻子姍娜重聚後，持續在各地招募並帶領哨兵作戰"
+    ],
+    "cutoutPath": "cutouts/lucian.webp",
+    "cardCutoutPath": "cutouts-card/lucian.webp"
+  },
+  {
+    "id": "quinn",
+    "ddragonKey": "Quinn",
+    "name": "葵恩",
+    "title": "德瑪西亞之翼",
+    "englishName": "Quinn",
+    "aliases": [
+      "鳥人",
+      "奎因",
+      "蒂瑪西亞之翼",
+      "Quinn"
+    ],
+    "region": "德瑪西亞",
+    "role": "射手",
+    "accentColor": "#0284c7",
+    "depthMapPath": "",
+    "quote": "天空沒有秘密，威洛早已看見一切。",
+    "bio": "德瑪西亞最出色的王國遊俠騎士，葵恩與傳說中的蒼藍巨鷹「威洛」有著超越言語的默契。兩人常年深入敵境執行偵察與突襲任務，往往在敵軍還沒察覺之前就已從高空鎖定目標。",
+    "highlights": [
+      "與蒼藍巨鷹威洛形影不離的頂尖偵察遊俠",
+      "擁有全地圖高速機動支援能力",
+      "在邊境多次化解諾克薩斯滲透危機"
+    ],
+    "cutoutPath": "cutouts/quinn.webp",
+    "cardCutoutPath": "cutouts-card/quinn.webp"
+  },
+  {
+    "id": "poppy",
+    "ddragonKey": "Poppy",
+    "name": "波比",
+    "title": "聖槌守護者",
+    "englishName": "Poppy",
+    "aliases": [
+      "鎚妹",
+      "蒂瑪西亞",
+      "Poppy"
+    ],
+    "region": "德瑪西亞",
+    "role": "坦克",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "quote": "我不是什麼英雄，我只是拿著槌子的約德爾人啦！",
+    "bio": "受德瑪西亞開國元老歐倫託付傳奇戰槌的約德爾騎士，波比數百年來踏遍符文大地，只為尋找真正配得上這把聖槌的「德瑪西亞英雄」。她謙遜堅毅、一次次揮槌擊退巨獸與強敵，卻始終沒發現那個英雄其實就是她自己。",
+    "highlights": [
+      "德瑪西亞建國時期便守護至今的約德爾騎士",
+      "揮舞比自己還高大兩倍的傳奇聖槌，能將強敵一擊轟飛",
+      "全符文大地最謙虛、卻最貨真價實的英雄"
+    ],
+    "cutoutPath": "cutouts/poppy.webp",
+    "cardCutoutPath": "cutouts-card/poppy.webp"
+  },
+  {
+    "id": "sona",
+    "ddragonKey": "Sona",
+    "name": "索娜",
+    "title": "琴仙",
+    "englishName": "Sona",
+    "aliases": [
+      "琴女",
+      "娑娜",
+      "Sona"
+    ],
+    "region": "德瑪西亞",
+    "role": "輔助",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "quote": "唯有知音，能聽見弦音背後真正的心聲。",
+    "bio": "自愛歐尼亞孤兒院被德瑪西亞貴族收養的失語少女，索娜與神秘古琴「叄娜」心意相通。雖然她無法開口說話，卻能以優雅弦音撫慰傷痛、鼓舞人心，甚至讓心懷不軌的搜魔人在狂舞中失去戰力。",
+    "highlights": [
+      "以神秘古琴「叄娜」演奏魔法樂章，兼具治療、加速與群體控制",
+      "身懷魔法卻在德瑪西亞上流社會深受敬愛",
+      "在禁魔高壓的時代暗中幫助無辜法師躲避搜魔人追捕"
+    ],
+    "cutoutPath": "cutouts/sona.webp",
+    "cardCutoutPath": "cutouts-card/sona.webp"
+  },
+  {
+    "id": "kayle",
+    "ddragonKey": "Kayle",
+    "name": "凱爾",
+    "title": "正義天使",
+    "englishName": "Kayle",
+    "aliases": [
+      "天使",
+      "正義天使",
+      "Kayle"
+    ],
+    "region": "德瑪西亞",
+    "role": "鬥士",
+    "accentColor": "#fbbf24",
+    "depthMapPath": "",
+    "quote": "唯有絕對的律法與火焰，才能淨化凡間的罪惡。",
+    "bio": "誕生於符文戰爭末期的巨神峰星靈之女，凱爾曾與雙胞胎妹妹魔甘娜一同守護初生的德瑪西亞。她崇尚毫不妥協的絕對正義，在與妹妹反目並引發慘烈衝突後飛升巨神峰，化作令罪人膽寒的烈焰審判者。",
+    "highlights": [
+      "魔甘娜的雙胞胎姊姊，德瑪西亞古老傳說中的「羽翼守護者」之一",
+      "隨等級蛻變升華，後期擁有毀天滅地的神聖烈焰輸出",
+      "追求純粹無情的律法正義，與妹妹的慈悲救贖理念水火不容"
+    ],
+    "cutoutPath": "cutouts/kayle.webp",
+    "cardCutoutPath": "cutouts-card/kayle.webp"
+  },
+  {
+    "id": "morgana",
+    "ddragonKey": "Morgana",
+    "name": "魔甘娜",
+    "title": "墮落天使",
+    "englishName": "Morgana",
+    "aliases": [
+      "莫甘娜",
+      "墮落天使",
+      "Morgana"
+    ],
+    "region": "德瑪西亞",
+    "role": "法師",
+    "accentColor": "#a855f7",
+    "depthMapPath": "",
+    "quote": "感受我的痛苦，你才會明白何謂真正的寬恕。",
+    "bio": "凱爾的雙胞胎妹妹，魔甘娜不願像姊姊般高高在上地審判凡人，而是親手束縛自己的雙翼選擇與受苦的凡人同行。她在德瑪西亞陰影中默默庇護被排斥的弱者與法師，深信唯有經歷苦痛與悔悟，靈魂才能獲得救贖。",
+    "highlights": [
+      "凱爾的雙胞胎妹妹，拒絕神性傲慢而選擇走入凡間",
+      "以暗影鎖鏈束縛罪人，並以黑暗之盾守護受苦之人",
+      "與德瑪西亞建國歷史及法師命運有著深遠羈絆"
+    ],
+    "cutoutPath": "cutouts/morgana.webp",
+    "cardCutoutPath": "cutouts-card/morgana.webp"
+  },
+  {
+    "id": "locke",
+    "ddragonKey": "Locke",
+    "name": "洛克",
+    "title": "灰燼驅魔師",
+    "englishName": "Locke",
+    "aliases": [
+      "考文洛克",
+      "灰燼驅魔師",
+      "Locke"
+    ],
+    "region": "德瑪西亞",
+    "role": "刺客",
+    "accentColor": "#94a3b8",
+    "depthMapPath": "",
+    "quote": "罪惡感是一種病。讓我來治好你。",
+    "bio": "2026 年登場的德瑪西亞新英雄，考文・洛克是德瑪西亞秘術師的後裔，自幼成長於虛偽與謊言的包圍之中。他精通禁忌驅魔儀式並以驅魔釘作為武器，深信並非惡魔造就了人類的黑暗，而是人類內心的黑暗招來了惡魔，因此踏上揭露並淨化靈魂陰影的孤獨之路。",
+    "highlights": [
+      "德瑪西亞秘術師後裔，2026 年 6 月最新登場的灰燼驅魔師",
+      "運用禁忌儀式與驅魔釘揭露並淨化潛藏於靈魂深處的惡魔與黑暗",
+      "在崇尚光明的德瑪西亞背後，直面人性虛偽與惡魔威脅"
+    ],
+    "cutoutPath": "cutouts/locke.webp",
+    "cardCutoutPath": "cutouts-card/locke.webp"
+  },
+  {
+    "id": "ahri",
+    "ddragonKey": "Ahri",
+    "name": "阿璃",
+    "title": "九尾妖狐",
+    "englishName": "Ahri",
+    "aliases": [
+      "狐狸",
+      "阿狸",
+      "Ahri"
+    ],
+    "region": "愛歐尼亞",
+    "role": "法師",
+    "accentColor": "#f472b6",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/ahri.webp",
+    "quote": "記憶是世上最珍貴也最沉重的寶藏。",
+    "bio": "天生與符文大地靈界魔法相連的梵斯塔雅狐妖，阿璃曾因無法控制吞噬他人生命精魄的本能而深陷愧疚。如今她背負著逝去愛人的回憶踏遍世界，一邊追尋遠古祖先的足跡，一邊學會與自己的靈魂和解。",
+    "highlights": [
+      "梵斯塔雅狐族後裔，能操縱靈魂精魄與魅惑魔法",
+      "曾與亞索、布郎姆等人同行前往比爾吉沃特與闇影島",
+      "以多段靈魄突襲的高機動法師刺客風格聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/ahri.webp"
+  },
+  {
+    "id": "akali",
+    "ddragonKey": "Akali",
+    "name": "阿卡莉",
+    "title": "離群之刺",
+    "englishName": "Akali",
+    "aliases": [
+      "阿卡麗",
+      "女忍",
+      "Akali"
+    ],
+    "region": "愛歐尼亞",
+    "role": "刺客",
+    "accentColor": "#10b981",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/akali.webp",
+    "quote": "我不需師父，也不需教條，只需一把夠利的苦無。",
+    "bio": "曾是均衡教派最年輕的天才忍者，阿卡莉在目睹諾克薩斯入侵造成的慘劇後，認定教派的「中立平衡」過於軟弱。她脫離慎的門下獨自行動，化作愛歐尼亞夜色中最致命的孤狼刺客。",
+    "highlights": [
+      "前均衡教派成員，師承慎與凱能卻選擇獨立守護家園",
+      "擅長煙霧霞陣隱身與高速多段刺殺",
+      "誓言以自己的方式清除一切威脅愛歐尼亞的敵人"
+    ],
+    "cardCutoutPath": "cutouts-card/akali.webp"
+  },
+  {
+    "id": "hwei",
+    "ddragonKey": "Hwei",
+    "name": "赫威",
+    "title": "繪世者",
+    "englishName": "Hwei",
+    "aliases": [
+      "畫師",
+      "水墨法師",
+      "Hwei"
+    ],
+    "region": "愛歐尼亞",
+    "role": "法師",
+    "accentColor": "#6366f1",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/hwei.webp",
+    "quote": "每一筆色彩，都是我無法忘懷的悲傷與狂想。",
+    "bio": "出身愛歐尼亞高遠神廟的天才畫師，赫威能以畫筆將內心情感化為真實的魔法元素。在神廟遭殺手燼血洗並摧毀後，心靈受創的他踏上旅途，試圖在藝術與黑暗的邊緣尋找燼的蹤跡與內心平靜。",
+    "highlights": [
+      "擁有十種技能組合的藝術家法師，涵蓋災厄、寧靜與折磨三種心境",
+      "與殘酷殺手燼有著極為深刻而扭曲的藝術共鳴與宿怨",
+      "以繪畫魔法呈現愛歐尼亞最細膩的情感層次"
+    ],
+    "cardCutoutPath": "cutouts-card/hwei.webp"
+  },
+  {
+    "id": "irelia",
+    "ddragonKey": "Irelia",
+    "name": "伊瑞莉雅",
+    "title": "舞刃先鋒",
+    "englishName": "Irelia",
+    "aliases": [
+      "刀妹",
+      "艾瑞莉婭",
+      "Irelia"
+    ],
+    "region": "愛歐尼亞",
+    "role": "鬥士",
+    "accentColor": "#ec4899",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/irelia.webp",
+    "quote": "我們為初生之土起舞，也為初生之土而戰。",
+    "bio": "原本只是練習家族古老絲舞的少女，在諾克薩斯入侵並屠殺她的親人後，伊瑞莉雅以念力喚醒破碎的家族紋章化作致命飛刃，在普雷希典之戰率領愛歐尼亞義軍擊退敵軍，被推舉為反抗軍領袖。",
+    "highlights": [
+      "普雷希典戰役英雄，在該戰役中斬斷斯溫左臂",
+      "將愛歐尼亞傳統舞蹈轉化為凌厲的御劍戰技",
+      "背負帶領同胞守衛家園的重擔，與卡瑪並肩守護初生之土"
+    ],
+    "cardCutoutPath": "cutouts-card/irelia.webp"
+  },
+  {
+    "id": "ivern",
+    "ddragonKey": "Ivern",
+    "name": "埃爾文",
+    "title": "綠林之父",
+    "englishName": "Ivern",
+    "aliases": [
+      "翠神",
+      "樹人",
+      "Ivern"
+    ],
+    "region": "愛歐尼亞",
+    "role": "輔助",
+    "accentColor": "#22c55e",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/ivern.webp",
+    "quote": "每一片落葉、每一隻野怪，都是森林裡的好朋友！",
+    "bio": "數千年前曾是冷酷殘暴的弗雷爾卓德戰士「無情埃爾文」，在砍倒愛歐尼亞神聖的帝柳後被古老魔力轉化為半人半樹的森林守護者。如今他性情溫和幽默，走遍世界各地培育生機並與巨石夥伴黛西結伴同行。",
+    "highlights": [
+      "唯一不靠殺戮、而是「解放」野怪的獨特打野輔助",
+      "與石像巨怪黛西形影不離，守護符文大地的森林生態",
+      "前身為弗雷爾卓德暴虐軍閥，獲得新生後徹底悔悟"
+    ],
+    "cardCutoutPath": "cutouts-card/ivern.webp"
+  },
+  {
+    "id": "jhin",
+    "ddragonKey": "Jhin",
+    "name": "燼",
+    "title": "炫技大師",
+    "englishName": "Jhin",
+    "aliases": [
+      "戲命師",
+      "四",
+      "Jhin"
+    ],
+    "region": "愛歐尼亞",
+    "role": "射手",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/jhin.webp",
+    "quote": "舞台已經搭好，第四發子彈將帶來最完美的謝幕。",
+    "bio": "將謀殺視為最高藝術的病態殺手，燼曾被慎與劫聯手追捕並囚禁於愛歐尼亞地牢，卻被暗中陰謀勢力釋放成為政治暗殺工具。他痴迷於數字「四」，手持特製海克斯長槍在愛歐尼亞與皮爾托福上演一場場血腥演出。",
+    "highlights": [
+      "慎、劫與赫威共同的宿敵，曾引發均衡教派與影流分裂的導火線",
+      "極度執著於數字四，第四發子彈必定造成致命斬殺",
+      "將槍火與蓮花陷阱結合，把戰場化為華麗而殘酷的劇院"
+    ],
+    "cardCutoutPath": "cutouts-card/jhin.webp"
+  },
+  {
+    "id": "karma",
+    "ddragonKey": "Karma",
+    "name": "卡瑪",
+    "title": "魂之啟者",
+    "englishName": "Karma",
+    "aliases": [
+      "天啟者",
+      "扇子媽",
+      "Karma"
+    ],
+    "region": "愛歐尼亞",
+    "role": "法師",
+    "accentColor": "#14b8a6",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/karma.webp",
+    "quote": "願愛歐尼亞之魂引領我們走向和諧。",
+    "bio": "承載著歷代愛歐尼亞靈魂智慧的「卡瑪」轉世，現任宿主達爾哈在諾克薩斯入侵時打破絕對和平的古老傳統，以毀滅性的靈能烈焰擊沉敵軍戰艦。她在維護傳統靈性平衡與保護人民之間持續尋找中道。",
+    "highlights": [
+      "愛歐尼亞精神領袖，體內匯聚無數前代啟者的記憶與靈力",
+      "以真言強化技能，能自由切換進攻爆破與全隊護盾加速",
+      "與伊瑞莉雅在守護初生之土的理念上彼此扶持"
+    ],
+    "cardCutoutPath": "cutouts-card/karma.webp"
+  },
+  {
+    "id": "kayn",
+    "ddragonKey": "Kayn",
+    "name": "慨影",
+    "title": "闇魂收割者",
+    "englishName": "Kayn",
+    "aliases": [
+      "凱隱",
+      "紅藍凱",
+      "Kayn"
+    ],
+    "region": "愛歐尼亞",
+    "role": "刺客",
+    "accentColor": "#7c3aed",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/kayn.webp",
+    "quote": "不是我駕馭這把鐮刀，就是它吞噬我的靈魂。",
+    "bio": "原是諾克薩斯派往愛歐尼亞的童兵，被影流大師劫收留並培育成最傑出的暗影刺客。慨影奪得了寄宿著遠古冥血族「勒哈斯特」的魔鐮，在戰場上隨時面臨掌控暗影之力或被冥血徹底奪舍的終極拉鋸。",
+    "highlights": [
+      "劫最得意的門徒，精通穿牆潛行的暗影忍術",
+      "遊戲中可依戰局蛻變為「暗影刺客」或冥血族「勒哈斯特」",
+      "同時牽連影流教派與遠古冥血族（厄薩斯、法洛士、薩亨）"
+    ],
+    "cardCutoutPath": "cutouts-card/kayn.webp"
+  },
+  {
+    "id": "kennen",
+    "ddragonKey": "Kennen",
+    "name": "凱能",
+    "title": "狂暴之心",
+    "englishName": "Kennen",
+    "aliases": [
+      "電耗子",
+      "凱南",
+      "Kennen"
+    ],
+    "region": "愛歐尼亞",
+    "role": "法師",
+    "accentColor": "#a855f7",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/kennen.webp",
+    "quote": "平衡的雷霆，總在最意想不到的瞬間降臨。",
+    "bio": "均衡教派歷史最悠久的元老成員，同時也是活潑敏捷的約德爾忍者，凱能數百年來以閃電般的速度在愛歐尼亞各地奔走，協助暮光之眼慎維繫物質界與靈界的神聖平衡。",
+    "highlights": [
+      "均衡教派三大核心之一，與慎並肩守護靈界秩序數百年",
+      "以雷電手裡劍與大範圍秘奧義雷霆風暴聞名",
+      "少數長年定居愛歐尼亞並深受當地人敬重的約德爾人"
+    ],
+    "cardCutoutPath": "cutouts-card/kennen.webp"
+  },
+  {
+    "id": "leesin",
+    "ddragonKey": "LeeSin",
+    "name": "李星",
+    "title": "盲僧",
+    "englishName": "Lee Sin",
+    "aliases": [
+      "瞎子",
+      "李青",
+      "LeeSin"
+    ],
+    "region": "愛歐尼亞",
+    "role": "鬥士",
+    "accentColor": "#f97316",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/leesin.webp",
+    "quote": "雙眼看不見，反而讓我聽清靈魂的律動。",
+    "bio": "自幼展現驚人神龍之力的愛歐尼亞武僧，李星曾因無法控制體內狂暴龍魂而誤傷同門、雙目失明。在經歷弗雷爾卓德修行與無數苦修後，他學會駕馭神龍烈焰，以凌厲腿法與高超武藝守護家園。",
+    "highlights": [
+      "體內寄宿愛歐尼亞神龍之魂的頂尖盲眼武僧",
+      "曾與烏迪爾一同修行，彼此成為跨越國界的生死之交",
+      "以迴旋踢開戰與極致操作上限成為遊戲最具代表性的打野英雄"
+    ],
+    "cardCutoutPath": "cutouts-card/leesin.webp"
+  },
+  {
+    "id": "lillia",
+    "ddragonKey": "Lillia",
+    "name": "莉莉亞",
+    "title": "羞赧綻放",
+    "englishName": "Lillia",
+    "aliases": [
+      "小鹿",
+      "莉莉婭",
+      "Lillia"
+    ],
+    "region": "愛歐尼亞",
+    "role": "鬥士",
+    "accentColor": "#e879f9",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/lillia.webp",
+    "quote": "夢境之花正在凋謝……但我會鼓起勇氣去救大家！",
+    "bio": "從愛歐尼亞古老夢境之樹花苞誕生的靈鹿精靈，莉莉亞天生害羞膽怯，卻因為人們的夢境不再傳回森林而鼓起勇氣踏出花林。她手持夢境花枝四處奔跑，用催眠花粉撫慰恐懼並守護脆弱的夢。",
+    "highlights": [
+      "誕生於愛歐尼亞靈魂花林的夢境精靈",
+      "以超高跑速拉打與群體催眠大招著稱",
+      "與永恩、約瑞科等穿梭靈界邊緣的角色同樣關注靈魂失衡"
+    ],
+    "cardCutoutPath": "cutouts-card/lillia.webp"
+  },
+  {
+    "id": "masteryi",
+    "ddragonKey": "MasterYi",
+    "name": "易大師",
+    "title": "無極劍聖",
+    "englishName": "Master Yi",
+    "aliases": [
+      "劍聖",
+      "易",
+      "MasterYi"
+    ],
+    "region": "愛歐尼亞",
+    "role": "刺客",
+    "accentColor": "#eab308",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/masteryi.webp",
+    "quote": "心無雜念，劍刃方能化作無極。",
+    "bio": "無極劍道最後的傳承者，易大師在諾克薩斯以煉金毒氣摧毀家鄉無極村後一度陷入絕望與復仇怒火。直到遇見頑皮卻赤誠的悟空並收其為徒，他才重拾無極之道的平靜與傳承使命。",
+    "highlights": [
+      "愛歐尼亞古老「無極劍道」的當代宗師",
+      "悟空的師父，將無極心法與特製七鏡護目鏡傳承給愛徒",
+      "以極速收割與無法阻擋的高原血統斬擊聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/masteryi.webp"
+  },
+  {
+    "id": "rakan",
+    "ddragonKey": "Rakan",
+    "name": "銳空",
+    "title": "惑羽",
+    "englishName": "Rakan",
+    "aliases": [
+      "洛",
+      "鳳凰男",
+      "Rakan"
+    ],
+    "region": "愛歐尼亞",
+    "role": "輔助",
+    "accentColor": "#fb923c",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/rakan.webp",
+    "quote": "看好了，這場演出可是專為我的愛人準備的！",
+    "bio": "梵斯塔雅部族中最風流耀眼的戰舞者，銳空總是伴隨華麗羽翼與自信笑容穿梭戰場。雖然表面看起來浮誇愛現，但他對伴侶剎雅的愛無比真摯，甘願為了她的反抗大業赴湯蹈火。",
+    "highlights": [
+      "與剎雅是英雄聯盟中最具代表性的情侶搭檔，擁有專屬雙人聯動技能",
+      "以華麗靈活的位移開戰與護盾保護隊友",
+      "為了讓梵斯塔雅重獲魔法自由而與剎雅並肩對抗影流"
+    ],
+    "cardCutoutPath": "cutouts-card/rakan.webp"
+  },
+  {
+    "id": "sett",
+    "ddragonKey": "Sett",
+    "name": "賽特",
+    "title": "獸血拳皇",
+    "englishName": "Sett",
+    "aliases": [
+      "腕豪",
+      "勁夫",
+      "媽媽寶",
+      "Sett"
+    ],
+    "region": "愛歐尼亞",
+    "role": "鬥士",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/sett.webp",
+    "quote": "誰敢弄傷我老媽，我就把整個競技場砸在他頭上。",
+    "bio": "擁有梵斯塔雅母親與諾克薩斯角鬥士父親血統的混血兒，賽特在愛歐尼亞地下黑拳場憑藉一雙鐵拳打下江山，成為稱霸底層的競技場老大。雖然在擂台上兇狠無比，對辛勞撫養他的母親卻百依百順。",
+    "highlights": [
+      "愛歐尼亞諾克薩斯地下競技場的霸主，最重視母親的孝子",
+      "能承受巨額傷害後以蓄意轟拳反手打出毀滅性真實傷害",
+      "完美融合梵斯塔雅野性與諾克薩斯角鬥文化"
+    ],
+    "cardCutoutPath": "cutouts-card/sett.webp"
+  },
+  {
+    "id": "shen",
+    "ddragonKey": "Shen",
+    "name": "慎",
+    "title": "暮光之眼",
+    "englishName": "Shen",
+    "aliases": [
+      "腰子",
+      "慎",
+      "Shen"
+    ],
+    "region": "愛歐尼亞",
+    "role": "坦克",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/shen.webp",
+    "quote": "情緒會蒙蔽雙眼，唯有無私方能維繫平衡。",
+    "bio": "均衡教派現任領袖「暮光之眼」，慎肩負著同時巡視物質界與靈界的沉重責任。為了不偏袒任何一方，他壓抑個人仇恨——哪怕殺父仇人正是昔日同門師兄劫——依然手握魂刃穿梭兩界維持秩序。",
+    "highlights": [
+      "均衡教派領袖，凱能的戰友、阿卡莉的前任師父",
+      "與影流之主劫有著愛恨交織的宿敵淵源，兩人曾同為師兄弟",
+      "能跨越全地圖施放慈悲度魂落瞬移支援瀕危隊友"
+    ],
+    "cardCutoutPath": "cutouts-card/shen.webp"
+  },
+  {
+    "id": "syndra",
+    "ddragonKey": "Syndra",
+    "name": "星朵拉",
+    "title": "黑暗領主",
+    "englishName": "Syndra",
+    "aliases": [
+      "辛德拉",
+      "球女",
+      "Syndra"
+    ],
+    "region": "愛歐尼亞",
+    "role": "法師",
+    "accentColor": "#9333ea",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/syndra.webp",
+    "quote": "凡是想束縛我力量的人，都將被黑暗吞噬。",
+    "bio": "天生擁有近乎無限負面魔力的愛歐尼亞少女，因力量過於狂暴而被長老暗中封印並沉入深潭。甦醒後發現自己遭師長背叛的星朵拉怒不可遏，將整座神廟連根拔起升空，誓言不再讓任何人控制自己。",
+    "highlights": [
+      "操控多顆黑暗法球的極致爆發法師",
+      "曾被愛歐尼亞靈魂壓抑沉睡多年，甦醒後對長老與體制充滿敵意",
+      "獨自駕馭浮空堡壘，成為初生之土最難以預測的變數"
+    ],
+    "cardCutoutPath": "cutouts-card/syndra.webp"
+  },
+  {
+    "id": "varus",
+    "ddragonKey": "Varus",
+    "name": "法洛士",
+    "title": "懲戒之箭",
+    "englishName": "Varus",
+    "aliases": [
+      "維魯斯",
+      "韋魯斯",
+      "Varus"
+    ],
+    "region": "愛歐尼亞",
+    "role": "射手",
+    "accentColor": "#a855f7",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/varus.webp",
+    "quote": "兩具凡人之軀，終究敵不過遠古冥血的復仇之箭。",
+    "bio": "遠古冥血族的致命弓手，法洛士被封印在愛歐尼亞神廟深處數千年。直到兩名瀕死的愛歐尼亞獵人瓦爾瑪與凱為了對抗諾克薩斯而釋放魔弓，三人的靈魂自此融為一體，在復仇與人性之間不斷拉扯。",
+    "highlights": [
+      "五大冥血族英雄之一（與厄薩斯、勒哈斯特、娜菲芮、薩亨同源）",
+      "體內共存冥血意識與兩名愛歐尼亞凡人的靈魂",
+      "以超遠距離蓄力穿刺之箭與枯萎引爆聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/varus.webp"
+  },
+  {
+    "id": "monkeyking",
+    "ddragonKey": "MonkeyKing",
+    "name": "悟空",
+    "title": "齊天大聖",
+    "englishName": "Wukong",
+    "aliases": [
+      "猴子",
+      "孫悟空",
+      "Wukong",
+      "MonkeyKing"
+    ],
+    "region": "愛歐尼亞",
+    "role": "鬥士",
+    "accentColor": "#eab308",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/monkeyking.webp",
+    "quote": "要成為最強，就得先找最強的對手打一場！",
+    "bio": "來自愛歐尼亞石猴梵斯塔雅部族的頑皮戰士，悟空渴望見識更廣闊的世界與更強的武藝。在拜無極劍聖易大師為師並獲得能隨心伸長的魔法金箍棒後，他學會將魯莽衝動轉化為守護家園的真正力量。",
+    "highlights": [
+      "易大師的愛徒，繼承無極精神的梵斯塔雅猴族戰士",
+      "手持多蘭打造的魔法長棍，擅長真假分身與大鬧天宮團控",
+      "樂觀好戰，立志成為符文大地最偉大的武者"
+    ],
+    "cardCutoutPath": "cutouts-card/monkeyking.webp"
+  },
+  {
+    "id": "xayah",
+    "ddragonKey": "Xayah",
+    "name": "剎雅",
+    "title": "逆羽",
+    "englishName": "Xayah",
+    "aliases": [
+      "霞",
+      "鳥人",
+      "Xayah"
+    ],
+    "region": "愛歐尼亞",
+    "role": "射手",
+    "accentColor": "#e11d48",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/xayah.webp",
+    "quote": "人類偷走了我們的魔法，而我會用每一根羽刃討回來。",
+    "bio": "致命而敏銳的梵斯塔雅革命者，剎雅對人類不斷侵蝕愛歐尼亞自然魔力深感憤怒。她以如刀鋒般銳利的羽毛精準布局，在伴侶銳空的守護下四處發動突襲，誓言為族人奪回失落的自由與魔法。",
+    "highlights": [
+      "與銳空是相依為命的戰場情侶，擁有專屬聯動效果",
+      "以滿地羽毛倒鉤控制與暴風羽刃自保聞名",
+      "對壓迫梵斯塔雅的影流教派與人類勢力展開反擊"
+    ],
+    "cardCutoutPath": "cutouts-card/xayah.webp"
+  },
+  {
+    "id": "yasuo",
+    "ddragonKey": "Yasuo",
+    "name": "亞索",
+    "title": "放逐浪人",
+    "englishName": "Yasuo",
+    "aliases": [
+      "牙宿",
+      "快樂風男",
+      "孤兒索",
+      "Yasuo"
+    ],
+    "region": "愛歐尼亞",
+    "role": "鬥士",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/yasuo.webp",
+    "quote": "死亡如風，常伴吾身。",
+    "bio": "天賦異稟卻桀驁不馴的愛歐尼亞御風劍客，亞索因被誣陷殺害師父素馬長老而被迫流亡，更在逃亡途中親手斬殺追捕他的親哥哥永恩。洗清冤屈後，他依然背負無法抹去的愧疚，在符文大地漂泊贖罪。",
+    "highlights": [
+      "永恩的親弟弟、塔莉雅的御風導師，亦曾與阿璃結伴冒險",
+      "愛歐尼亞少數精通御風劍術的傳奇浪人",
+      "以風牆格擋、踏前斬穿梭與狂風絕息斬成為超高人氣英雄"
+    ],
+    "cardCutoutPath": "cutouts-card/yasuo.webp"
+  },
+  {
+    "id": "yone",
+    "ddragonKey": "Yone",
+    "name": "永恩",
+    "title": "不滅劍豪",
+    "englishName": "Yone",
+    "aliases": [
+      "亞索哥哥",
+      "封魔劍魂",
+      "Yone"
+    ],
+    "region": "愛歐尼亞",
+    "role": "刺客",
+    "accentColor": "#ef4444",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/yone.webp",
+    "quote": "一劍斬鋼鐵，一劍封惡魔。",
+    "bio": "亞索嚴謹守禮的親哥哥，生前在追捕被通緝的弟弟時不幸死於亞索劍下。死後在靈界遭惡魔「亞扎卡納」襲擊並反殺對方後，永恩戴上惡魔面具重返人間，手持雙劍四處狩獵吞噬負面情緒的惡魔，並與弟弟達成沉重和解。",
+    "highlights": [
+      "亞索的親哥哥，死而復生後成為穿梭兩界的獵魔劍客",
+      "右手鋼劍斬凡軀、左手魔劍封亞扎卡納",
+      "與莉莉亞同樣直面愛歐尼亞靈界惡魔失控的危機"
+    ],
+    "cardCutoutPath": "cutouts-card/yone.webp"
+  },
+  {
+    "id": "yunara",
+    "ddragonKey": "Yunara",
+    "name": "尤娜拉",
+    "title": "不滅信仰",
+    "englishName": "Yunara",
+    "aliases": [
+      "芸阿娜",
+      "尤拉",
+      "Yunara"
+    ],
+    "region": "愛歐尼亞",
+    "role": "射手",
+    "accentColor": "#60a5fa",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/yunara.webp",
+    "quote": "只要信念未滅，靈界與凡間的誓言便永不折斷。",
+    "bio": "2025 年登場的愛歐尼亞正統射手，尤娜拉曾與古老的均衡教派及靈界神廟有著深厚淵源。歷經漫長歲月與偽神威脅的試煉後，她以堅定不移的信仰之力重返戰場，化作守護愛歐尼亞秩序的銳利箭矢。",
+    "highlights": [
+      "2025 年 7 月登場的愛歐尼亞正統遠程射手",
+      "背景緊密連結均衡教派與愛歐尼亞靈界守護傳說",
+      "以流暢的走位普攻節奏與信仰強化輸出聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/yunara.webp"
+  },
+  {
+    "id": "zed",
+    "ddragonKey": "Zed",
+    "name": "劫",
+    "title": "影流之主",
+    "englishName": "Zed",
+    "aliases": [
+      "影流",
+      "火影劫",
+      "Zed"
+    ],
+    "region": "愛歐尼亞",
+    "role": "刺客",
+    "accentColor": "#dc2626",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/zed.webp",
+    "quote": "無形之刃，最為致命。",
+    "bio": "原本是均衡教派中僅次於慎的天才孤兒，劫在目睹諾克薩斯暴行後無法認同師父的消極中立，毅然開啟禁忌暗影秘盒、創立「影流教派」。他不擇手段以暗影之力保衛愛歐尼亞，卻也徹底與慎反目成仇。",
+    "highlights": [
+      "影流教派創始人，慨影的師父、慎的昔日師兄兼宿敵",
+      "曾與慎聯手追捕連環殺手燼，卻因理念徹底決裂",
+      "以影分身互換與死亡印記秒殺成為最具代表性的中路刺客"
+    ],
+    "cardCutoutPath": "cutouts-card/zed.webp"
+  },
+  {
+    "id": "anivia",
+    "ddragonKey": "Anivia",
+    "name": "艾妮維亞",
+    "title": "冰晶鳳凰",
+    "englishName": "Anivia",
+    "aliases": [
+      "冰鳥",
+      "鳳凰",
+      "Anivia"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "法師",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/anivia.webp",
+    "quote": "只要寒風仍在吹拂，我就會一次又一次重生。",
+    "bio": "守護弗雷爾卓德萬年的古老冰霜半神，艾妮維亞歷經無數次死亡與破蛋重生，始終與這片極寒大地同呼吸共命運。她以寒冰屏障與暴風雪庇護阿瓦羅薩等善良部族，抵禦虛空監視者與貪婪外敵。",
+    "highlights": [
+      "弗雷爾卓德三大古老半神之一（鄂爾、弗力貝爾的姊妹）",
+      "死亡後可化為冰蛋重生，象徵弗雷爾卓德永不熄滅的生機",
+      "以冰牆地形分割與暴風雪陣地戰聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/anivia.webp"
+  },
+  {
+    "id": "ashe",
+    "ddragonKey": "Ashe",
+    "name": "艾希",
+    "title": "冰霜射手",
+    "englishName": "Ashe",
+    "aliases": [
+      "寒冰",
+      "愛射",
+      "Ashe"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "射手",
+    "accentColor": "#60a5fa",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/ashe.webp",
+    "quote": "一個部族，一個人民，一個弗雷爾卓德。",
+    "bio": "阿瓦羅薩部族的戰母與臻冰神弓繼承者，艾希懷抱著以和平與團結統一弗雷爾卓德的宏大夢想。她與蠻族之王泰達米爾結為政治與真情兼具的夫妻，一邊對抗昔日好友史瓦妮的掠奪，一邊防範北方冰封深淵的威脅。",
+    "highlights": [
+      "阿瓦羅薩戰母，泰達米爾的妻子、史瓦妮的昔日摯友與對手",
+      "手持遠古臻冰長弓，能發射跨越全地圖的魔法水晶箭",
+      "與布郎姆攜手守護弗雷爾卓德的和平與弱小部族"
+    ],
+    "cardCutoutPath": "cutouts-card/ashe.webp"
+  },
+  {
+    "id": "aurora",
+    "ddragonKey": "Aurora",
+    "name": "歐羅拉",
+    "title": "跨界靈巫",
+    "englishName": "Aurora",
+    "aliases": [
+      "兔子",
+      "阿蘿拉",
+      "Aurora"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "法師",
+    "accentColor": "#c084fc",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/aurora.webp",
+    "quote": "只要換個角度看世界，靈界其實一直都在你身邊。",
+    "bio": "誕生於弗雷爾卓德布萊尼爾部族的兔耳梵斯塔雅少女，歐羅拉天生能同時看見物質界與靈界。她離開故鄉四處研究靈界法則，並立志幫助飽受折磨的古老半神好友「海斯特」找回失落記憶，途中也與鍛造半神鄂爾結緣。",
+    "highlights": [
+      "2024 年登場的弗雷爾卓德跨界靈巫，能自由穿梭靈界與現實",
+      "性格好奇專注，致力於研究靈界並幫助迷失的靈體",
+      "與半神鄂爾有過深厚交流，以靈動跳躍與界域大招聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/aurora.webp"
+  },
+  {
+    "id": "braum",
+    "ddragonKey": "Braum",
+    "name": "布郎姆",
+    "title": "弗雷爾卓德豪腕",
+    "englishName": "Braum",
+    "aliases": [
+      "布隆",
+      "大叔",
+      "Braum"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "輔助",
+    "accentColor": "#0284c7",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/braum.webp",
+    "quote": "別怕，站在布郎姆身後就絕對安全！",
+    "bio": "擁有驚人怪力與無比溫暖笑容的弗雷爾卓德傳奇英雄，布郎姆當年為了救出受困山洞的巨魔男孩，徒手劈開山壁並扛起鄂爾打造的不可摧毀神廟巨門當作盾牌。如今他走遍冰原，用厚實臂膀保護每一個弱小生命。",
+    "highlights": [
+      "手持鄂爾親手鍛造的臻冰神門，成為全符文大地最可靠的盾牌",
+      "與艾希理念契合，曾和阿璃、亞索等人一同遠征闇影島",
+      "性格豪爽善良，是弗雷爾卓德孩童最喜愛的傳說英雄"
+    ],
+    "cardCutoutPath": "cutouts-card/braum.webp"
+  },
+  {
+    "id": "gnar",
+    "ddragonKey": "Gnar",
+    "name": "吶兒",
+    "title": "失落之子",
+    "englishName": "Gnar",
+    "aliases": [
+      "納爾",
+      "小恐龍",
+      "Gnar"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "鬥士",
+    "accentColor": "#fb923c",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/gnar.webp",
+    "quote": "吶兒！嘎達！",
+    "bio": "數千年前被臻冰瞬間冰封的遠古約德爾人，在現代弗雷爾卓德融冰後甦醒。平時是天真愛玩、拿著骨頭迴力鏢蹦蹦跳跳的小傢伙，但只要情緒失控發怒，就會瞬間膨脹成能把整排敵人拍上牆壁的狂暴巨獸。",
+    "highlights": [
+      "來自遠古時期的史前約德爾人，見證過古老冰原巨變",
+      "能在靈巧遠程「小吶兒」與狂暴團控「巨型吶兒」之間切換",
+      "對現代世界充滿好奇，單純卻蘊含毀天滅地的潛能"
+    ],
+    "cardCutoutPath": "cutouts-card/gnar.webp"
+  },
+  {
+    "id": "gragas",
+    "ddragonKey": "Gragas",
+    "name": "古拉格斯",
+    "title": "酒桶之王",
+    "englishName": "Gragas",
+    "aliases": [
+      "酒桶",
+      "酒鬼",
+      "Gragas"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "鬥士",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/gragas.webp",
+    "quote": "只要有一口好酒，再冷的暴風雪也能撐過去！",
+    "bio": "豪放不羈的巨大釀酒師，古拉格斯為了釀造出世上最完美的一杯麥酒而深入弗雷爾卓德冰原，意外找到一塊永不融化的臻冰碎片投入酒桶。自此他的美酒永遠冰涼醇厚，也讓他常在部族衝突中靠酒勁與酒桶勸架開打。",
+    "highlights": [
+      "以臻冰釀造絕世麥酒的傳奇釀酒師",
+      "曾用美酒暫時化解艾希與其他部族之間的劍拔弩張",
+      "以爆破酒桶炸散敵陣與靈活肉彈衝擊聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/gragas.webp"
+  },
+  {
+    "id": "lissandra",
+    "ddragonKey": "Lissandra",
+    "name": "麗珊卓",
+    "title": "傲雪巫女",
+    "englishName": "Lissandra",
+    "aliases": [
+      "冰女",
+      "麗桑卓",
+      "Lissandra"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "法師",
+    "accentColor": "#6366f1",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/lissandra.webp",
+    "quote": "為了讓整個世界活下去，我願意背負千年的罪孽。",
+    "bio": "活過數千年的冰霜守衛領袖，麗珊卓當年為了換取不朽魔力而與恐怖的虛空「監視者」交易，卻在驚覺世界即將毀滅的最後一刻犧牲姊妹與部族，將監視者冰封在嚎哭深淵之下。如今她暗中清除一切真相與夢境，孤獨維繫隨時可能崩解的寒冰牢籠。",
+    "highlights": [
+      "弗雷爾卓德歷史最關鍵的幕後操控者，冰霜守衛最高領袖",
+      "以數千年的寒冰與夢境魔法鎮壓嚎哭深淵下的虛空監視者",
+      "以黑冰控制與自我冰封保命成為極具威脅的團戰法師"
+    ],
+    "cardCutoutPath": "cutouts-card/lissandra.webp"
+  },
+  {
+    "id": "nunu",
+    "ddragonKey": "Nunu",
+    "name": "努努和威朗普",
+    "title": "冰原拍檔",
+    "englishName": "Nunu & Willump",
+    "aliases": [
+      "努努",
+      "雪人",
+      "Nunu"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "坦克",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/nunu.webp",
+    "quote": "只要我們在一起，什麼大冒險都不怕！",
+    "bio": "尋找失蹤母親的諾泰族小男孩努努，遇見了世上最後一隻擁有遠古魔法的雪人威朗普。原本奉命看守魔力的雪人被男孩的純真打動，將心願魔力託付給他，一對雪原拍檔自此推著大雪球踏上尋找英雄與母親的奇幻旅程。",
+    "highlights": [
+      "男孩與遠古魔法雪人的溫暖搭檔，弗雷爾卓德最具童心的組合",
+      "能滾出越來越大的巨型雪球橫掃戰場並召喚絕對零度暴雪",
+      "威朗普守護著遠古時代留下的最後一絲純淨冰霜魔力"
+    ],
+    "cardCutoutPath": "cutouts-card/nunu.webp"
+  },
+  {
+    "id": "olaf",
+    "ddragonKey": "Olaf",
+    "name": "歐拉夫",
+    "title": "狂戰士",
+    "englishName": "Olaf",
+    "aliases": [
+      "奧拉夫",
+      "瘋狗",
+      "Olaf"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "鬥士",
+    "accentColor": "#ef4444",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/olaf.webp",
+    "quote": "來吧！讓我見識誰能賜我一場光榮的戰死！",
+    "bio": "洛法爾部族最令人生畏的狂戰士，歐拉夫被預言將會「安詳老死於床榻」，對崇尚戰死沙場的弗雷爾卓德戰士而言是奇恥大辱。為了打破預言，他一次次主動衝向最致命的巨獸與強敵，卻每次都奇蹟似地活了下來。",
+    "highlights": [
+      "誓死抗拒平靜老死預言的狂熱戰士，現效力於史瓦妮的冬之爪",
+      "開啟諸神黃昏後無視一切控制效果，瘋狂揮斧追斬目標",
+      "曾徒手與深海巨獸及無數極寒怪物殊死搏鬥"
+    ],
+    "cardCutoutPath": "cutouts-card/olaf.webp"
+  },
+  {
+    "id": "ornn",
+    "ddragonKey": "Ornn",
+    "name": "鄂爾",
+    "title": "爐心山神",
+    "englishName": "Ornn",
+    "aliases": [
+      "奧恩",
+      "山羊",
+      "打鐵羊",
+      "Ornn"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "坦克",
+    "accentColor": "#ea580c",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/ornn.webp",
+    "quote": "別煩我，我只想安靜地打鐵。",
+    "bio": "居住在爐家火山深處的鍛造與工藝半神，鄂爾親手打造了布郎姆的神門與無數傳奇神器。但在與弟弟弗力貝爾的慘烈大戰毀掉所有信徒後，他選擇隱居孤獨打鐵，拒絕凡人的崇拜，只在必要時以熔岩公羊回應世界危機。",
+    "highlights": [
+      "弗雷爾卓德古老鍛造半神，艾妮維亞與弗力貝爾的兄弟",
+      "能在地圖任意位置現場打鐵買裝，並替隊友升級神話級傑作裝備",
+      "雖嘴硬厭惡社交，實則仍暗中關切歐羅拉與凡間命運"
+    ],
+    "cardCutoutPath": "cutouts-card/ornn.webp"
+  },
+  {
+    "id": "sejuani",
+    "ddragonKey": "Sejuani",
+    "name": "史瓦妮",
+    "title": "北境之怒",
+    "englishName": "Sejuani",
+    "aliases": [
+      "豬女",
+      "瑟莊妮",
+      "Sejuani"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "坦克",
+    "accentColor": "#2563eb",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/sejuani.webp",
+    "quote": "軟弱只會讓部族在寒冬中凍死！",
+    "bio": "冬之爪部族強悍無情的戰母，史瓦妮騎乘巨型冰原戰豬「布里斯托」，手揮臻冰連枷四處掠奪資源以確保族人挺過嚴冬。她曾與艾希情同姊妹，卻因無法苟同艾希的和平理想而徹底決裂，成為冰原上最猛烈的戰火。",
+    "highlights": [
+      "冬之爪部族統帥，艾希的昔日摯友兼頭號競爭對手",
+      "麾下集結歐拉夫、烏迪爾等強悍戰士",
+      "以極冰寒獄超遠距離開團與高坦度衝陣聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/sejuani.webp"
+  },
+  {
+    "id": "trundle",
+    "ddragonKey": "Trundle",
+    "name": "特朗德",
+    "title": "巨魔之王",
+    "englishName": "Trundle",
+    "aliases": [
+      "巨魔",
+      "柱子哥",
+      "Trundle"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "鬥士",
+    "accentColor": "#0ea5e9",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/trundle.webp",
+    "quote": "現在誰才是這裡最大的巨魔？是我！",
+    "bio": "機智狡猾且野心勃勃的巨魔酋長，特朗德憑藉與麗珊卓的交易獲得巨大的臻冰棒「碎骨者」，並以智謀與蠻力征服所有冰原巨魔部落自立為王。他揮舞冰棒粉碎一切敢踏入領地的敵人，渴望讓巨魔一族稱霸北方。",
+    "highlights": [
+      "統一弗雷爾卓德冰原巨魔的狡猾王者",
+      "與冰霜守衛麗珊卓達成暗中結盟換取臻冰武器",
+      "擅長吸取敵方坦克雙防與高速拆塔單挑"
+    ],
+    "cardCutoutPath": "cutouts-card/trundle.webp"
+  },
+  {
+    "id": "tryndamere",
+    "ddragonKey": "Tryndamere",
+    "name": "泰達米爾",
+    "title": "蠻族之王",
+    "englishName": "Tryndamere",
+    "aliases": [
+      "蠻王",
+      "五秒真男人",
+      "Tryndamere"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "鬥士",
+    "accentColor": "#dc2626",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/tryndamere.webp",
+    "quote": "我的怒火，連死亡都無法熄滅！",
+    "bio": "在部落慘遭冥血劍魔厄薩斯屠戮殆盡後，泰達米爾憑藉近乎非人的不死怒火倖存下來，並踏上復仇與守護殘存族人的道路。他後來與阿瓦羅薩戰母艾希聯姻，從政治同盟逐漸發展為彼此最堅實的伴侶。",
+    "highlights": [
+      "艾希的丈夫，與厄薩斯結下滅族深仇",
+      "開啟無盡怒火可在關鍵五秒內免疫死亡，狂暴砍翻敵軍",
+      "誓言找出並親手斬殺摧毀家園的暗黑劍魔"
+    ],
+    "cardCutoutPath": "cutouts-card/tryndamere.webp"
+  },
+  {
+    "id": "udyr",
+    "ddragonKey": "Udyr",
+    "name": "烏迪爾",
+    "title": "神靈行者",
+    "englishName": "Udyr",
+    "aliases": [
+      "烏迪爾",
+      "獸靈行者",
+      "Udyr"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "鬥士",
+    "accentColor": "#f97316",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/udyr.webp",
+    "quote": "傾聽荒野的呼喚，四位半神與我同行。",
+    "bio": "弗雷爾卓德最強大的神靈行者，烏迪爾能同時與冰原上的古老半神（野豬、公羊、雷熊、冰鳳）建立靈魂共鳴。他曾遠赴愛歐尼亞與李星一同修行以控制內心躁動，如今回到弗雷爾卓德引導史瓦妮並守護冰原靈性平衡。",
+    "highlights": [
+      "能切換四種弗雷爾卓德半神姿態的全能近戰武者",
+      "曾與愛歐尼亞的李星並肩苦修，情誼深厚",
+      "回歸弗雷爾卓德後成為冬之爪的精神導師與守護者"
+    ],
+    "cardCutoutPath": "cutouts-card/udyr.webp"
+  },
+  {
+    "id": "volibear",
+    "ddragonKey": "Volibear",
+    "name": "弗力貝爾",
+    "title": "無情風暴",
+    "englishName": "Volibear",
+    "aliases": [
+      "雷熊",
+      "狗熊",
+      "沃利貝爾",
+      "Volibear"
+    ],
+    "region": "弗雷爾卓德",
+    "role": "鬥士",
+    "accentColor": "#3b82f6",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/volibear.webp",
+    "quote": "文明讓凡人變得軟弱，唯有風暴與野性才是真理！",
+    "bio": "弗雷爾卓德最原始狂暴的雷霆熊神，弗力貝爾痛恨文明與城牆削弱了人類的野性。他與哥哥鄂爾因理念衝突爆發震天動地的半神大戰，至今仍率領狂熱信徒「熊人族」在暴雪中呼喚雷霆，試圖讓大地重歸蠻荒。",
+    "highlights": [
+      "弗雷爾卓德雷霆半神，鄂爾與艾妮維亞的兄弟",
+      "痛恨現代文明與安逸，渴望以無情風暴考驗凡人",
+      "大招可化作巨型雷神直接使敵方防禦塔失效"
+    ],
+    "cardCutoutPath": "cutouts-card/volibear.webp"
+  },
+  {
+    "id": "akshan",
+    "ddragonKey": "Akshan",
+    "name": "阿克尚",
+    "title": "俠盜哨兵",
+    "englishName": "Akshan",
+    "aliases": [
+      "鉤子哥",
+      "復活哥",
+      "Akshan"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "射手",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/akshan.webp",
+    "quote": "規矩是給死板人守的，我只管救回好人、教訓惡棍！",
+    "bio": "在蘇瑞瑪法外街頭長大的機智青年，被光明哨兵莎迪亞收養並傳授禁忌武器「赦罪聖槍」。這把聖槍能透過擊殺兇手將剛死去的無辜者復活，讓阿克尚以一身瀟灑的繩索盪躍與不按牌理出牌的正義感縱橫沙海。",
+    "highlights": [
+      "出身蘇瑞瑪的光明哨兵，曾參與對抗殞落之王維爾戈的遠征",
+      "持有能將遭殺害隊友立即復活的傳奇武器「赦罪聖槍」",
+      "以繩索環繞盪躍與潛行追獵惡棍聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/akshan.webp"
+  },
+  {
+    "id": "amumu",
+    "ddragonKey": "Amumu",
+    "name": "阿姆姆",
+    "title": "殤之木乃伊",
+    "englishName": "Amumu",
+    "aliases": [
+      "木乃伊",
+      "哭泣木乃伊",
+      "Amumu"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "坦克",
+    "accentColor": "#22c55e",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/amumu.webp",
+    "quote": "有人願意當我的朋友嗎……？",
+    "bio": "孤獨漫遊於蘇瑞瑪荒漠的古老木乃伊，阿姆姆背負著悲慘詛咒——凡是靠近或觸碰他的人都難逃厄運與死亡。他已忘記自己生前究竟是誰，只記得無盡的寂寞與渴望找到一位永遠不會離開的朋友。",
+    "highlights": [
+      "蘇瑞瑪民間流傳千年的悲傷傳說與孤獨靈魂",
+      "以繃帶牽引開團與大範圍木乃伊之咒強控聞名",
+      "全身纏繞古老詛咒，卻擁有一顆最渴望友情的心"
+    ],
+    "cardCutoutPath": "cutouts-card/amumu.webp"
+  },
+  {
+    "id": "azir",
+    "ddragonKey": "Azir",
+    "name": "阿祈爾",
+    "title": "蘇瑞瑪砂皇",
+    "englishName": "Azir",
+    "aliases": [
+      "沙皇",
+      "阿茲爾",
+      "Azir"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "法師",
+    "accentColor": "#eab308",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/azir.webp",
+    "quote": "蘇瑞瑪，你的皇帝回來了！",
+    "bio": "古代蘇瑞瑪帝國的末代皇帝，當年本欲在飛升儀式上解放所有奴隸，卻遭摯友齊勒斯背叛而與帝國一同埋葬沙海。數千年後因後裔希維爾的鮮血奇蹟復生並完成飛升，如今他召喚沙兵重建太陽圓盤，誓言讓蘇瑞瑪重返榮耀。",
+    "highlights": [
+      "飛升重生的蘇瑞瑪皇帝，希維爾的遠古先祖",
+      "曾與齊勒斯情同手足，卻因奴隸制度與猜忌釀成帝國毀滅",
+      "能召喚沙兵陣列並在廢墟上升起太陽圓盤防禦塔"
+    ],
+    "cardCutoutPath": "cutouts-card/azir.webp"
+  },
+  {
+    "id": "ksante",
+    "ddragonKey": "KSante",
+    "name": "卡桑帝",
+    "title": "納祖瑪之傲",
+    "englishName": "K'Sante",
+    "aliases": [
+      "黑哥",
+      "奎桑提",
+      "KSante"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "坦克",
+    "accentColor": "#d97706",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/ksante.webp",
+    "quote": "納祖瑪不向皇帝低頭，也不向巨獸屈服。",
+    "bio": "守護蘇瑞瑪獨立綠洲城邦「納祖瑪」的傳奇獵手，卡桑帝手持以巨獸鱗骨打造的雙拐武器「恩托福」。他傲骨錚錚、誓言不讓飛升者或外來強權染指家園，在歷經與昔日愛人分歧的成長後，學會以更沉穩的肩頭扛起守護重任。",
+    "highlights": [
+      "蘇瑞瑪南方獨立城邦納祖瑪的首席獵手與守護者",
+      "可將重型防禦武器碎裂化為高機動刺殺雙刃「全面開火」",
+      "堅決反對阿祈爾的帝國擴張，守護人民自主尊嚴"
+    ],
+    "cardCutoutPath": "cutouts-card/ksante.webp"
+  },
+  {
+    "id": "naafiri",
+    "ddragonKey": "Naafiri",
+    "name": "娜菲芮",
+    "title": "百犬冥血",
+    "englishName": "Naafiri",
+    "aliases": [
+      "狗群",
+      "納亞菲利",
+      "Naafiri"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "刺客",
+    "accentColor": "#dc2626",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/naafiri.webp",
+    "quote": "獨行只是愚蠢，群體才是冥血進化的答案。",
+    "bio": "被封印在蘇瑞瑪古老匕首中的遠古冥血族，原本厭惡被困於沙漠墳墓，卻在一群飢餓沙丘獵犬吞下匕首後，意外將意識分散並統一整支犬群。她領悟到群體狩獵的無上力量，立志召集所有冥血族重塑世界。",
+    "highlights": [
+      "五大冥血族英雄之一，以整支沙丘犬群為宿主的獨特刺客",
+      "在蘇瑞瑪沙漠覺醒，試圖團結分散各地的冥血同族",
+      "憑藉犬群圍獵與鎖定突進讓落單目標無處可逃"
+    ],
+    "cardCutoutPath": "cutouts-card/naafiri.webp"
+  },
+  {
+    "id": "nasus",
+    "ddragonKey": "Nasus",
+    "name": "納瑟斯",
+    "title": "沙漠死神",
+    "englishName": "Nasus",
+    "aliases": [
+      "狗頭",
+      "內瑟斯",
+      "Nasus"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "鬥士",
+    "accentColor": "#7c3aed",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/nasus.webp",
+    "quote": "生與死，輪迴不止；我們生，他們死。",
+    "bio": "古代蘇瑞瑪最具智慧的豺狼首飛升者與大圖書館館長，納瑟斯曾為保護陷入瘋狂的弟弟雷尼克頓而忍痛將他與齊勒斯一同封印在古墓中。帝國覆滅後他孤獨守望荒漠數千年，直到阿祈爾歸來才再度挺身捍衛蘇瑞瑪。",
+    "highlights": [
+      "雷尼克頓的親哥哥，蘇瑞瑪古代最博學的飛升戰將",
+      "以無限疊加汲魂痛擊成為後期最具壓迫感的單帶王者",
+      "一邊協助阿祈爾復興帝國，一邊深感對瘋狂弟弟的愧疚"
+    ],
+    "cardCutoutPath": "cutouts-card/nasus.webp"
+  },
+  {
+    "id": "rammus",
+    "ddragonKey": "Rammus",
+    "name": "拉姆斯",
+    "title": "披甲龍龜",
+    "englishName": "Rammus",
+    "aliases": [
+      "龍龜",
+      "OK",
+      "Rammus"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "坦克",
+    "accentColor": "#ca8a04",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/rammus.webp",
+    "quote": "好。嗯。對。",
+    "bio": "橫行蘇瑞瑪沙漠的神秘帶刺甲殼生物，沒有人知道拉姆斯究竟是古代飛升者、遠古精靈還是單純的奇異怪獸。無論面對多龐大的危機或膜拜，他總是淡定地說一聲「好」，捲成圓球高速翻滾撞翻一切敵人。",
+    "highlights": [
+      "蘇瑞瑪最神秘也最淡定的傳說生物，台詞極度精簡",
+      "高速動力衝刺搭配反傷尖刺，是所有普攻射手的夢魘",
+      "在沙漠旅人之間被尊為神明般的奇異存在"
+    ],
+    "cardCutoutPath": "cutouts-card/rammus.webp"
+  },
+  {
+    "id": "renekton",
+    "ddragonKey": "Renekton",
+    "name": "雷尼克頓",
+    "title": "沙漠屠夫",
+    "englishName": "Renekton",
+    "aliases": [
+      "鱷魚",
+      "雷克頓",
+      "Renekton"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "鬥士",
+    "accentColor": "#16a34a",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/renekton.webp",
+    "quote": "納瑟斯……你背叛了我，我要親手撕碎你！",
+    "bio": "昔日蘇瑞瑪最英勇忠誠的鱷首飛升戰神，雷尼克頓為了阻止齊勒斯毀滅世界，自願與對方一同被哥哥納瑟斯鎖進漆黑古墓。數千年的黑暗與齊勒斯不斷的毒言挑撥徹底扭曲了他的心智，重見天日後只剩對哥哥的狂暴恨意。",
+    "highlights": [
+      "納瑟斯的親弟弟，昔日為救兄長與帝國甘願自我犧牲的英雄",
+      "遭齊勒斯數千年洗腦而陷入瘋狂，誓言追殺納瑟斯",
+      "以怒氣強化連招與前中期強悍單挑宰制上路"
+    ],
+    "cardCutoutPath": "cutouts-card/renekton.webp"
+  },
+  {
+    "id": "sivir",
+    "ddragonKey": "Sivir",
+    "name": "希維爾",
+    "title": "戰爭女神",
+    "englishName": "Sivir",
+    "aliases": [
+      "輪子媽",
+      "希維爾",
+      "Sivir"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "射手",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/sivir.webp",
+    "quote": "我只忠於金幣——好吧，偶爾也包括不讓世界毀滅。",
+    "bio": "蘇瑞瑪最負盛名的冷酷傭兵隊長，希維爾手持傳奇十字刃「查利卡爾」在沙漠承接最危險的奪寶任務。她在遭卡莎碧雅背叛重傷時，意外以自己流淌的王室血脈喚醒了沉睡千年的先祖阿祈爾，從此被迫直面自己的帝國命運。",
+    "highlights": [
+      "蘇瑞瑪砂皇阿祈爾的現代後裔，卻對皇室光環避之唯恐不及",
+      "曾遭諾克薩斯的卡莎碧雅在古墓中暗算背叛",
+      "以法術護盾、彈射清線與全隊衝鋒號角著稱"
+    ],
+    "cardCutoutPath": "cutouts-card/sivir.webp"
+  },
+  {
+    "id": "skarner",
+    "ddragonKey": "Skarner",
+    "name": "史加納",
+    "title": "遠古巨蠍",
+    "englishName": "Skarner",
+    "aliases": [
+      "蠍子",
+      "斯卡納",
+      "Skarner"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "坦克",
+    "accentColor": "#0d9488",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/skarner.webp",
+    "quote": "大地的震動，會提醒入侵者誰才是真正的主人。",
+    "bio": "原屬蘇瑞瑪、重製後成為以緒塔爾／大地守護巨獸的遠古殼人族先祖，史加納身軀由堅硬大地岩石構成，能聽見地脈深處的每一次震動。為了保護族人免受外界文明威脅，他以偏執而強大的守護意志監視著整片邊境。",
+    "highlights": [
+      "古老大地元素巨獸，重製後擁有搬運巨石與穿牆壓制之力",
+      "大招可同時貫穿並拖曳多名敵方英雄",
+      "對外界文明懷抱高度戒心，誓死守護古老領土"
+    ],
+    "cardCutoutPath": "cutouts-card/skarner.webp"
+  },
+  {
+    "id": "taliyah",
+    "ddragonKey": "Taliyah",
+    "name": "塔莉雅",
+    "title": "岩石編織者",
+    "englishName": "Taliyah",
+    "aliases": [
+      "岩雀",
+      "塔利亞",
+      "Taliyah"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "法師",
+    "accentColor": "#d97706",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/taliyah.webp",
+    "quote": "每一塊碎石，都能編織成守護家人的城牆。",
+    "bio": "出身蘇瑞瑪游牧織布部族的少女，塔莉雅天生擁有操控大地岩石的魔法。她曾逃離諾克薩斯的利用、在愛歐尼亞拜浪人亞索為師學會掌控力量，聽聞砂皇阿祈爾復生後毅然返鄉，誓言保護族人不被捲入帝國野心。",
+    "highlights": [
+      "亞索在愛歐尼亞親自指導過的徒弟，兩人情同師友",
+      "能以石牆封鎖戰場並踩著岩石滑浪高速支援",
+      "雖尊敬故土歷史，卻堅持保護游牧族人免受阿祈爾統治"
+    ],
+    "cardCutoutPath": "cutouts-card/taliyah.webp"
+  },
+  {
+    "id": "xerath",
+    "ddragonKey": "Xerath",
+    "name": "齊勒斯",
+    "title": "遠古魔導",
+    "englishName": "Xerath",
+    "aliases": [
+      "澤拉斯",
+      "法術砲台",
+      "Xerath"
+    ],
+    "region": "蘇瑞瑪",
+    "role": "法師",
+    "accentColor": "#3b82f6",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/xerath.webp",
+    "quote": "我曾是凡人的奴隸，如今我是純粹的奧術之神！",
+    "bio": "曾是阿祈爾最信任的奴隸摯友與首席魔導師，齊勒斯因深信皇帝永遠不會兌現解放奴隸的承諾，在飛升儀式上竊取太陽圓盤之力，親手摧毀了整個蘇瑞瑪帝國並化作被碎石棺槨束縛的純粹奧術能量體。逃出古墓後，他誓言以絕對魔力統治世界。",
+    "highlights": [
+      "背叛阿祈爾導致古代蘇瑞瑪滅亡的罪魁禍首",
+      "在古墓中以謊言逼瘋雷尼克頓，藉此逃脫封印",
+      "全遊戲射程最遠的奧術砲台法師之一"
+    ],
+    "cardCutoutPath": "cutouts-card/xerath.webp"
+  },
+  {
+    "id": "fizz",
+    "ddragonKey": "Fizz",
+    "name": "飛斯",
+    "title": "深海頑童",
+    "englishName": "Fizz",
+    "aliases": [
+      "小魚人",
+      "菲茲",
+      "Fizz"
+    ],
+    "region": "比爾吉沃特",
+    "role": "刺客",
+    "accentColor": "#06b6d4",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/fizz.webp",
+    "quote": "想抓到我？先跟我的大鯊魚打聲招呼吧！",
+    "bio": "棲息於比爾吉沃特周邊海域的兩棲約德爾人，飛斯生性調皮好動，最愛戲弄傲慢的船長與海盜，但也會在風暴來襲時暗中指引善良水手。他手持海石三叉戟、能召喚巨型深海鯊魚，令所有港口惡霸頭痛不已。",
+    "highlights": [
+      "比爾吉沃特海域的傳說兩棲約德爾人",
+      "以古靈精怪無法選定的靈動閃避與巨鯊強襲聞名",
+      "愛惡作劇卻會在關鍵時刻庇護海港居民"
+    ],
+    "cardCutoutPath": "cutouts-card/fizz.webp"
+  },
+  {
+    "id": "gangplank",
+    "ddragonKey": "Gangplank",
+    "name": "剛普朗克",
+    "title": "海洋之災",
+    "englishName": "Gangplank",
+    "aliases": [
+      "船長",
+      "普朗克",
+      "GP",
+      "Gangplank"
+    ],
+    "region": "比爾吉沃特",
+    "role": "鬥士",
+    "accentColor": "#b45309",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/gangplank.webp",
+    "quote": "比爾吉沃特只能有一個王，而我從地獄爬回來討債了。",
+    "bio": "曾以殘酷鐵腕稱霸比爾吉沃特的海盜之王，剛普朗克在好運姊策劃的爆炸暗算中失去船艦、左臂與王座，所有人都以為他已葬身海底。如今裝上機械義肢的他秘密捲土重來，誓言以火藥桶與加農砲奪回整座港口。",
+    "highlights": [
+      "好運姊的殺親血仇宿敵，昔日比爾吉沃特海盜霸主",
+      "曾是海獸祭司伊羅旖的舊愛，歷經重創後通過了海神試煉",
+      "以連環火藥桶暴擊與全圖加農砲幕轟炸聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/gangplank.webp"
+  },
+  {
+    "id": "graves",
+    "ddragonKey": "Graves",
+    "name": "葛雷夫",
+    "title": "亡命之徒",
+    "englishName": "Graves",
+    "aliases": [
+      "男槍",
+      "格雷福斯",
+      "Graves"
+    ],
+    "region": "比爾吉沃特",
+    "role": "射手",
+    "accentColor": "#92400e",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/graves.webp",
+    "quote": "這把命運雙管散彈槍，專門用來解決嘴硬的傢伙。",
+    "bio": "全符文大地各大城邦的通緝常客，麥爾坎・葛雷夫粗獷火爆、手持改裝雙管散彈槍「命運」。他曾因一次失手劫案與老搭檔逆命反目成仇，但在比爾吉沃特的生死危機中冰釋前嫌，如今兩人再度攜手幹遍大小無本生意。",
+    "highlights": [
+      "與逆命是比爾吉沃特最具默契的法外搭檔",
+      "曾加入光明哨兵對抗維爾戈，鬧出不少笑料與驚險戰果",
+      "以高爆發貼臉散彈與煙霧彈致盲稱霸野區"
+    ],
+    "cardCutoutPath": "cutouts-card/graves.webp"
+  },
+  {
+    "id": "illaoi",
+    "ddragonKey": "Illaoi",
+    "name": "伊羅旖",
+    "title": "海獸祭司",
+    "englishName": "Illaoi",
+    "aliases": [
+      "海獸",
+      "觸手媽",
+      "俄洛伊",
+      "Illaoi"
+    ],
+    "region": "比爾吉沃特",
+    "role": "鬥士",
+    "accentColor": "#0d9488",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/illaoi.webp",
+    "quote": "生命唯有不斷前行，才配得上娜伽卡波洛絲的祝福！",
+    "bio": "比爾吉沃特原住民布胡魯族的真理祭司，伊羅旖手持沉重黃金神像，召喚大海母神「娜伽卡波洛絲」的靈魂觸手考驗世人意志。她相信唯有在慾望與行動中不斷前進的人，才有資格在殘酷世界中活下去。",
+    "highlights": [
+      "大海神祇娜伽卡波洛絲的最高真理祭司，剛普朗克的舊愛",
+      "曾以神力多次替比爾吉沃特擊退闇影島噬魂夜黑霧",
+      "在戰場上能抽出敵人靈魂並召喚滿地觸手反打多人圍攻"
+    ],
+    "cardCutoutPath": "cutouts-card/illaoi.webp"
+  },
+  {
+    "id": "missfortune",
+    "ddragonKey": "MissFortune",
+    "name": "好運姊",
+    "title": "賞金獵人",
+    "englishName": "Miss Fortune",
+    "aliases": [
+      "女槍",
+      "厄運小姐",
+      "MF",
+      "MissFortune"
+    ],
+    "region": "比爾吉沃特",
+    "role": "射手",
+    "accentColor": "#dc2626",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/missfortune.webp",
+    "quote": "運氣從來不是奇蹟，而是我扣下扳機的結果。",
+    "bio": "童年親眼目睹雙親慘遭剛普朗克滅門，莎拉・佛爾頓長大後化名「好運姊」成為比爾吉沃特最美艷也最冷酷的賞金獵人。她策劃炸毀剛普朗克的旗艦並親手掌管海港局勢，試圖在群雄割據的混亂中建立自己的秩序。",
+    "highlights": [
+      "比爾吉沃特現任最具權勢的船長，與剛普朗克有不共戴天之仇",
+      "手持母親遺留的雙火槍「震驚與敬畏」",
+      "以大範圍彈幕時間掃射成為團戰毀滅級射手"
+    ],
+    "cardCutoutPath": "cutouts-card/missfortune.webp"
+  },
+  {
+    "id": "nautilus",
+    "ddragonKey": "Nautilus",
+    "name": "納帝魯斯",
+    "title": "深淵巨人",
+    "englishName": "Nautilus",
+    "aliases": [
+      "泰坦",
+      "諾提勒斯",
+      "Nautilus"
+    ],
+    "region": "比爾吉沃特",
+    "role": "坦克",
+    "accentColor": "#0369a1",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/nautilus.webp",
+    "quote": "沒繳納什一稅的船隻，都將沉入深海。",
+    "bio": "昔日比爾吉沃特最勇敢的潛水打撈員，因貪婪船長拒絕向大海獻上祭品「什一稅」而在深淵遭遇黑霧吞噬。遭船員拋棄沉入海底後，他與沉重潛水裝融為一體化作不朽巨人，手持巨錨拖沉所有違背大海規矩的船隻。",
+    "highlights": [
+      "比爾吉沃特海域的深海復仇傳說，專懲不敬大海的貪婪船員",
+      "全身控制技能拉滿，以船錨勾索與深海衝擊聞名",
+      "與派克同樣是慘遭背叛後從深海歸來的復仇化身"
+    ],
+    "cardCutoutPath": "cutouts-card/nautilus.webp"
+  },
+  {
+    "id": "nilah",
+    "ddragonKey": "Nilah",
+    "name": "妮菈",
+    "title": "無拘歡愉",
+    "englishName": "Nilah",
+    "aliases": [
+      "水鞭",
+      "尼菈",
+      "Nilah"
+    ],
+    "region": "比爾吉沃特",
+    "role": "鬥士",
+    "accentColor": "#0ea5e9",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/nilah.webp",
+    "quote": "面對最可怕的巨獸時，我只感受到無盡的喜悅！",
+    "bio": "來自遙遠東方大陸卡馬坎的苦行戰士，妮菈為了獲得斬殺遠古巨獸的力量而與原初喜悅惡魔「阿什萊許」締結契約，代價是失去除「歡愉」以外的一切情緒與世人對她的記憶。她遠渡重洋來到比爾吉沃特，尋找維爾戈與更多傳說巨獸挑戰。",
+    "highlights": [
+      "操控由喜悅惡魔賦予的液態水鞭，專獵巨型神話怪物",
+      "來到比爾吉沃特後曾與葛雷夫、逆命交集並探詢闇影島情報",
+      "擁有近戰射手般的獨特機動與分享經驗值機制"
+    ],
+    "cardCutoutPath": "cutouts-card/nilah.webp"
+  },
+  {
+    "id": "pyke",
+    "ddragonKey": "Pyke",
+    "name": "派克",
+    "title": "血港開膛手",
+    "englishName": "Pyke",
+    "aliases": [
+      "血港鬼影",
+      "派克",
+      "Pyke"
+    ],
+    "region": "比爾吉沃特",
+    "role": "輔助",
+    "accentColor": "#0f766e",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/pyke.webp",
+    "quote": "名單上又多了一個名字……你也是其中之一！",
+    "bio": "曾是比爾吉沃特最頂尖的屠魚手，派克在捕獵巨型海獸時遭膽怯船員割斷安全繩葬身魚腹。在深海幽怨的喚醒下他化作不死怨靈重返屠宰碼頭，手持骨叉與永無止境的復仇名單，逐一劃掉所有背叛者——而且名單上的名字還在不斷增加。",
+    "highlights": [
+      "全遊戲最具侵略性的刺客型輔助，能與隊友共享擊殺賞金",
+      "曾短暫與好運姊、阿璃等人並肩對抗殞落之王",
+      "神出鬼沒於比爾吉沃特迷霧之中，誓言清算所有船長"
+    ],
+    "cardCutoutPath": "cutouts-card/pyke.webp"
+  },
+  {
+    "id": "tahmkench",
+    "ddragonKey": "TahmKench",
+    "name": "貪啃奇",
+    "title": "河中巨怪",
+    "englishName": "Tahm Kench",
+    "aliases": [
+      "蛤蟆",
+      "塔姆",
+      "TahmKench"
+    ],
+    "region": "比爾吉沃特",
+    "role": "坦克",
+    "accentColor": "#15803d",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/tahmkench.webp",
+    "quote": "只要你敢開口許願，世上沒有我滿足不了的渴望。",
+    "bio": "遊走於比爾吉沃特與符文大地各大河道的貪婪惡魔，貪啃奇總以紳士般的口吻向走投無路的賭徒與野心家提出誘人交易。一旦對方簽下契約享受片刻榮華，他便會在最絕望的時刻張開巨口，連人帶靈魂一同吞噬殆盡。",
+    "highlights": [
+      "以人類貪婪與絕望為食的古老惡魔，活躍於比爾吉沃特賭場與河道",
+      "能一口吞下隊友保命，或吞掉敵人強行帶離戰場",
+      "言辭華麗陰險，總能精準看穿凡人內心最脆弱的慾望"
+    ],
+    "cardCutoutPath": "cutouts-card/tahmkench.webp"
+  },
+  {
+    "id": "twistedfate",
+    "ddragonKey": "TwistedFate",
+    "name": "逆命",
+    "title": "卡牌大師",
+    "englishName": "Twisted Fate",
+    "aliases": [
+      "卡牌",
+      "崔斯特",
+      "TF",
+      "TwistedFate"
+    ],
+    "region": "比爾吉沃特",
+    "role": "法師",
+    "accentColor": "#ca8a04",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/twistedfate.webp",
+    "quote": "從來沒有運氣不好這回事，只有牌技不夠好。",
+    "bio": "浪跡比爾吉沃特與各大港口的風流賭徒兼魔術師，逆命憑藉天生牌藝與神出鬼沒的傳送魔法贏遍各大地下賭局。他與老搭檔葛雷夫走過背叛與和解，兩人如今再次搭檔在世界各地大撈一票、從不失手。",
+    "highlights": [
+      "與葛雷夫是比爾吉沃特最知名的法外雙人組",
+      "能以命運洞察全圖敵軍位置並瞬間傳送支援",
+      "永遠在刀口上微笑，靠三色命運卡牌掌控節奏"
+    ],
+    "cardCutoutPath": "cutouts-card/twistedfate.webp"
+  },
+  {
+    "id": "elise",
+    "ddragonKey": "Elise",
+    "name": "伊莉絲",
+    "title": "蜘蛛女皇",
+    "englishName": "Elise",
+    "aliases": [
+      "蜘蛛",
+      "伊莉絲",
+      "Elise"
+    ],
+    "region": "闇影島",
+    "role": "法師",
+    "accentColor": "#991b1b",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/elise.webp",
+    "quote": "走進我的蛛網吧，這將是你最後一次見證美麗。",
+    "bio": "原是諾克薩斯顯赫貴族與黑色玫瑰成員，伊莉絲在闇影島遭遇遠古蛛神「威洛瑪」啃咬後獲得永恆美貌與化身為巨型蜘蛛的力量。為了維持青春，她定期誘騙諾克薩斯貴族與信徒遠航至闇影島獻祭給蛛神。",
+    "highlights": [
+      "同時遊走於諾克薩斯黑色玫瑰與闇影島之間的致命貴婦",
+      "能在人形法師與蜘蛛型態刺客之間自由切換",
+      "以神出鬼沒的盤絲吊起與前期極強越塔能力聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/elise.webp"
+  },
+  {
+    "id": "gwen",
+    "ddragonKey": "Gwen",
+    "name": "關",
+    "title": "聖啟靈偶",
+    "englishName": "Gwen",
+    "aliases": [
+      "格溫",
+      "剪刀妹",
+      "Gwen"
+    ],
+    "region": "闇影島",
+    "role": "鬥士",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/gwen.webp",
+    "quote": "我曾是個洋娃娃，但現在我要親手剪碎所有黑霧！",
+    "bio": "原本是裁縫師伊蘇爾德親手縫製的珍愛布偶，在福光島破敗災變千年後，伊蘇爾德一縷純淨的靈魂碎片賦予了關生命。她拿起創造者的巨型聖剪與針線，滿懷喜悅與勇氣踏上對抗殞落之王維爾戈與黑霧的征途。",
+    "highlights": [
+      "由維爾戈亡妻伊蘇爾德親手製作並賦予靈魂的聖啟人偶",
+      "能展開聖霧領域免疫圈外敵人的一切攻擊與技能",
+      "對世界充滿好奇與善意，是對抗闇影島黑霧的新生希望"
+    ],
+    "cardCutoutPath": "cutouts-card/gwen.webp"
+  },
+  {
+    "id": "hecarim",
+    "ddragonKey": "Hecarim",
+    "name": "赫克林",
+    "title": "戰爭之影",
+    "englishName": "Hecarim",
+    "aliases": [
+      "人馬",
+      "赫卡里姆",
+      "Hecarim"
+    ],
+    "region": "闇影島",
+    "role": "鬥士",
+    "accentColor": "#14b8a6",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/hecarim.webp",
+    "quote": "在鐵蹄與黑霧之下，活人終將化為塵土！",
+    "bio": "昔日卡瑪維亞帝國野心勃勃的鐵之騎士團統帥，赫克林為了權力在福光島背叛並刺殺同僚克黎思妲，直接促成維爾戈引發毀滅性的破敗災變。受黑霧詛咒與戰馬融為一體後，他帶領亡靈騎兵在每個噬魂夜踐踏生者。",
+    "highlights": [
+      "生前背叛克黎思妲、助長維爾戈毀滅福光島的元兇之一",
+      "高速衝鋒時移速越高攻擊力越強，是極具壓迫力的開團打野",
+      "化作半人半馬的亡靈鐵騎，永遠在戰場上收割靈魂"
+    ],
+    "cardCutoutPath": "cutouts-card/hecarim.webp"
+  },
+  {
+    "id": "kalista",
+    "ddragonKey": "Kalista",
+    "name": "克黎思妲",
+    "title": "復仇之矛",
+    "englishName": "Kalista",
+    "aliases": [
+      "滑板鞋",
+      "卡莉絲塔",
+      "Kalista"
+    ],
+    "region": "闇影島",
+    "role": "射手",
+    "accentColor": "#06b6d4",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/kalista.webp",
+    "quote": "背叛者必將付出代價，這是靈魂的血誓。",
+    "bio": "曾是維爾戈最忠誠的姪女與帝國將軍，克黎思妲為了阻止瘋狂的叔父毀滅福光島而遭赫克林從背後偷襲身亡。臨終的滔天恨意使她化作復仇之靈，回應世上所有遭背叛者的呼喚，以靈魂契約換取對背叛者的無盡追殺。",
+    "highlights": [
+      "生前是維爾戈的姪女，遭赫克林背叛慘死於福光島災變",
+      "能與一位隊友締結靈魂契約，在戰場上以高頻跳躍風箏敵人",
+      "承載無數復仇亡魂的意志，徹底忘卻生前愛恨只剩清算背叛"
+    ],
+    "cardCutoutPath": "cutouts-card/kalista.webp"
+  },
+  {
+    "id": "karthus",
+    "ddragonKey": "Karthus",
+    "name": "卡爾瑟斯",
+    "title": "死亡頌唱者",
+    "englishName": "Karthus",
+    "aliases": [
+      "死歌",
+      "卡爾薩斯",
+      "Karthus"
+    ],
+    "region": "闇影島",
+    "role": "法師",
+    "accentColor": "#22c55e",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/karthus.webp",
+    "quote": "死亡不是終結，而是最純粹的永恆安眠。",
+    "bio": "出生於諾克薩斯貧民窟卻自幼迷戀死亡的狂熱傳教士，卡爾瑟斯主動航向無人敢靠近的闇影島，張開雙臂擁抱黑霧化作不朽巫妖。他深信生者都在受苦，因此高唱安魂曲渴望讓全符文大地一同領受死亡的「恩賜」。",
+    "highlights": [
+      "主動擁抱闇影島黑霧的狂熱巫妖，稱自己為死亡先驅",
+      "大招安魂曲能跨越全地圖同時轟擊所有敵方英雄",
+      "即便陣亡仍能在原地形體持續詠唱技能七秒"
+    ],
+    "cardCutoutPath": "cutouts-card/karthus.webp"
+  },
+  {
+    "id": "maokai",
+    "ddragonKey": "Maokai",
+    "name": "茂凱",
+    "title": "扭曲樹人",
+    "englishName": "Maokai",
+    "aliases": [
+      "大樹",
+      "茂凱",
+      "Maokai"
+    ],
+    "region": "闇影島",
+    "role": "坦克",
+    "accentColor": "#16a34a",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/maokai.webp",
+    "quote": "我曾守護福光島的綠意，也必將親手驅逐這場黑霧！",
+    "bio": "原本是福光島上溫和的自然精靈，在維爾戈引發破敗災變時，茂凱將最後一滴純淨的「生命之水」納入心口才免於徹底腐化。如今身軀被黑霧扭曲的他化作憤怒樹人，與約瑞科一樣孤獨地與亡靈奮戰，只為讓家園重現綠意。",
+    "highlights": [
+      "福光島災變的倖存自然精靈，體內保存最後一絲純淨生命之水",
+      "與約瑞科共同對抗闇影島黑霧與維爾戈的亡靈大軍",
+      "以樹精視野偵查與無法躲避的捆綁開團著稱"
+    ],
+    "cardCutoutPath": "cutouts-card/maokai.webp"
+  },
+  {
+    "id": "thresh",
+    "ddragonKey": "Thresh",
+    "name": "瑟雷西",
+    "title": "鍊魂獄長",
+    "englishName": "Thresh",
+    "aliases": [
+      "錘石",
+      "燈籠哥",
+      "Thresh"
+    ],
+    "region": "闇影島",
+    "role": "輔助",
+    "accentColor": "#10b981",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/thresh.webp",
+    "quote": "別急著死，你的靈魂在燈籠裡還有很長的折磨要享受。",
+    "bio": "昔日福光島地下寶庫的殘忍看守者，正是他故意引導陷入瘋狂的維爾戈將亡妻投入生命之水，親手點燃毀滅整座島嶼的破敗災變。化作幽魂後他提著鎖鏈與魂燈，以折磨活人與囚禁靈魂（包括路西恩之妻姍娜）為樂，如今已成為闇影島最具野心的真正幕後操盤手。",
+    "highlights": [
+      "路西恩與姍娜的頭號宿敵，曾長年將姍娜靈魂囚禁於燈籠中",
+      "引發福光島破敗災變的幕後推手，維爾戈倒台後吸取大量黑霧之力",
+      "集勾人、燈籠救援與戰場控制於一身的頂級全能輔助"
+    ],
+    "cardCutoutPath": "cutouts-card/thresh.webp"
+  },
+  {
+    "id": "vex",
+    "ddragonKey": "Vex",
+    "name": "薇可絲",
+    "title": "愁雲使者",
+    "englishName": "Vex",
+    "aliases": [
+      "熬夜波比",
+      "薇古絲",
+      "Vex"
+    ],
+    "region": "闇影島",
+    "role": "法師",
+    "accentColor": "#818cf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/vex.webp",
+    "quote": "天啊，快樂什麼的好煩喔……黑霧看起來順眼多了。",
+    "bio": "來自班德爾城卻極度厭惡繽紛色彩與開朗氣氛的陰鬱約德爾少女，薇可絲搬到死氣沉沉的闇影島後頓感如魚得水。她一度因為崇拜維爾戈的悲傷與毀滅而協助他放大黑霧，直到發現對方其實是個深情戀愛腦才嫌棄地拍拍屁股走人。",
+    "highlights": [
+      "天生厭世的約德爾法師，身後跟著情緒比她還激動的影子「暗影」",
+      "曾幫維爾戈大幅強化破敗黑霧，成為大事件中的關鍵推手",
+      "專門克制高機動位移英雄的恐懼爆發法師"
+    ],
+    "cardCutoutPath": "cutouts-card/vex.webp"
+  },
+  {
+    "id": "viego",
+    "ddragonKey": "Viego",
+    "name": "維爾戈",
+    "title": "殞落之王",
+    "englishName": "Viego",
+    "aliases": [
+      "破敗王",
+      "佛耶戈",
+      "Viego"
+    ],
+    "region": "闇影島",
+    "role": "鬥士",
+    "accentColor": "#14b8a6",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/viego.webp",
+    "quote": "沒有伊蘇爾德的世界，根本沒有存在的必要。",
+    "bio": "千年前卡瑪維亞帝國年輕痴狂的國王，因無法接受摯愛王后伊蘇爾德遇刺逝世，不顧一切將她帶往福光島強行投入生命之水，引發吞噬整個群島的「破敗災變」。甦醒後他率領黑霧席捲符文大地奪取妻子靈魂碎片，最終遭光明哨兵與關聯手擊敗並封印。",
+    "highlights": [
+      "闇影島與破敗黑霧災變的核心源頭，克黎思妲的叔父",
+      "能佔據陣亡敵方英雄的軀體並施放對方的基礎技能",
+      "引發席捲全符文大地的「殞落之王」大事件"
+    ],
+    "cardCutoutPath": "cutouts-card/viego.webp"
+  },
+  {
+    "id": "yorick",
+    "ddragonKey": "Yorick",
+    "name": "約瑞科",
+    "title": "亡魂牧人",
+    "englishName": "Yorick",
+    "aliases": [
+      "掘墓",
+      "約里克",
+      "Yorick"
+    ],
+    "region": "闇影島",
+    "role": "鬥士",
+    "accentColor": "#0ea5e9",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/yorick.webp",
+    "quote": "背負亡魂是我的詛咒，也是我終結這座島嶼的武器。",
+    "bio": "福光島古老僧侶教團最後的倖存者，約瑞科脖子上掛著最後一瓶神聖生命之水，使他在黑霧中不老不死卻飽受萬千亡魂低語折磨。數百年來他默默超度亡靈、召喚迷霧室女與霧行者，只為有朝一日親手終結維爾戈與這場千年的詛咒。",
+    "highlights": [
+      "少數能抵抗闇影島黑霧侵蝕的古老僧侶，與茂凱志同道合",
+      "能召喚迷霧室女與霧行者軍團進行極致單帶推塔",
+      "千年孤獨堅守，誓言為福光島的亡靈帶來最終安息"
+    ],
+    "cardCutoutPath": "cutouts-card/yorick.webp"
+  },
+  {
+    "id": "aphelios",
+    "ddragonKey": "Aphelios",
+    "name": "亞菲利歐",
+    "title": "信仰銳武",
+    "englishName": "Aphelios",
+    "aliases": [
+      "月男",
+      "厄斐琉斯",
+      "Aphelios"
+    ],
+    "region": "巨神峰",
+    "role": "射手",
+    "accentColor": "#6366f1",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/aphelios.webp",
+    "quote": "（沉默無聲，唯有妹妹亞盧妮在月光中低語指引。）",
+    "bio": "巨神峰月環教派最致命的刺客，亞菲利歐透過飲下劇毒夜影花露忍受失聲之痛，藉此與身處靈界神廟的雙胞胎妹妹亞盧妮心靈相通。妹妹不斷將五把月石神兵傳送至他手中，讓他成為守護月環教派對抗烈陽教派的沉默利刃。",
+    "highlights": [
+      "與靈界妹妹亞盧妮心意相通，擁有五把截然不同的月石武器輪換",
+      "巨神峰月環教派的王牌戰力，與黛安娜立場一致",
+      "操作深度極高，不同武器組合能衍生多樣戰術連招"
+    ],
+    "cardCutoutPath": "cutouts-card/aphelios.webp"
+  },
+  {
+    "id": "diana",
+    "ddragonKey": "Diana",
+    "name": "黛安娜",
+    "title": "輕藐之月",
+    "englishName": "Diana",
+    "aliases": [
+      "皎月",
+      "月女",
+      "黛安娜",
+      "Diana"
+    ],
+    "region": "巨神峰",
+    "role": "鬥士",
+    "accentColor": "#818cf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/diana.webp",
+    "quote": "他們說月亮是異端，但黑夜裡唯有月光能指引真相。",
+    "bio": "原本在巨神峰烈陽教派長大的孤兒，黛安娜因質疑教派對月亮的抹黑而發現失落的月環教派真相，更在攀登巨神峰頂後成為「月之星靈」的化身。這份力量讓她與摯友兼烈陽化身雷歐娜徹底反目，被迫踏上孤獨的真理之路。",
+    "highlights": [
+      "月之星靈化身，與烈陽星靈雷歐娜有著愛恨交織的深厚羈絆",
+      "手持彎月戰刃，擅長月瀑突進與大範圍月神降臨團控",
+      "曾協助光明哨兵對抗維爾戈，並持續尋找月環教派失落的歷史"
+    ],
+    "cardCutoutPath": "cutouts-card/diana.webp"
+  },
+  {
+    "id": "leona",
+    "ddragonKey": "Leona",
+    "name": "雷歐娜",
+    "title": "黎明之光",
+    "englishName": "Leona",
+    "aliases": [
+      "日女",
+      "蕾歐娜",
+      "Leona"
+    ],
+    "region": "巨神峰",
+    "role": "坦克",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/leona.webp",
+    "quote": "黎明已經降臨，無人能直視烈陽的榮耀！",
+    "bio": "巨神峰烈陽教派最虔誠的聖殿武士，雷歐娜身披金甲、成為「太陽星靈」的人間化身。她以炙熱日光與堅不可摧的盾牌守護族人與信仰，但內心深處始終無法放下與昔日摯友、如今成為月之化身的黛安娜之間的情感裂痕。",
+    "highlights": [
+      "太陽星靈化身，烈陽教派的最高戰士與守護者",
+      "與黛安娜分立日與月的兩端，彼此既是對手也是最深的牽掛",
+      "以連環硬控開團與極高雙防成為最具代表性的開戰輔助"
+    ],
+    "cardCutoutPath": "cutouts-card/leona.webp"
+  },
+  {
+    "id": "pantheon",
+    "ddragonKey": "Pantheon",
+    "name": "潘森",
+    "title": "不屈之槍",
+    "englishName": "Pantheon",
+    "aliases": [
+      "斯巴達",
+      "阿特瑞斯",
+      "潘森",
+      "Pantheon"
+    ],
+    "region": "巨神峰",
+    "role": "鬥士",
+    "accentColor": "#dc2626",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/pantheon.webp",
+    "quote": "眾神已經隕落，但凡人的意志永不屈服！",
+    "bio": "原名阿特瑞斯的巨神峰拉寇爾戰士，身體曾遭傲慢的「戰爭星靈」強行佔據。直到星靈在與冥血劍魔厄薩斯的決戰中被一劍斬滅，阿特瑞斯竟憑藉純粹的凡人意志奇蹟生還，重新舉起星靈長槍與盾牌，誓言以凡人之軀對抗所有傲慢神祇與暗黑魔物。",
+    "highlights": [
+      "戰神隕落後以凡人意志重掌身軀的不屈英雄，厄薩斯的死敵",
+      "大招星殞衝擊能如流星般跨越大半張地圖從天而降",
+      "象徵符文大地最純粹的凡人勇氣與永不言棄精神"
+    ],
+    "cardCutoutPath": "cutouts-card/pantheon.webp"
+  },
+  {
+    "id": "soraka",
+    "ddragonKey": "Soraka",
+    "name": "索拉卡",
+    "title": "眾星之子",
+    "englishName": "Soraka",
+    "aliases": [
+      "奶媽",
+      "星媽",
+      "索拉卡",
+      "Soraka"
+    ],
+    "region": "巨神峰",
+    "role": "輔助",
+    "accentColor": "#a855f7",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/soraka.webp",
+    "quote": "只要我還有一口氣，就不會讓痛苦吞噬這片大地。",
+    "bio": "原本是超然於宇宙之上的天界存在，索拉卡為了引導並治癒飽受苦難的凡人，甘願放棄永恆神性降臨巨神峰。她每一次施展星光治癒都會灼燒自己的凡人軀殼，卻依然溫柔堅定地走遍凡間撫平傷痛。",
+    "highlights": [
+      "放棄不朽天界身分降臨凡間的仁慈治癒者",
+      "大招祈願能無視距離同時為全地圖所有隊友恢復大量生命",
+      "雖與巨神峰天界息息相關，卻始終站在守護凡人的一方"
+    ],
+    "cardCutoutPath": "cutouts-card/soraka.webp"
+  },
+  {
+    "id": "taric",
+    "ddragonKey": "Taric",
+    "name": "塔里克",
+    "title": "瓦羅然之盾",
+    "englishName": "Taric",
+    "aliases": [
+      "寶石",
+      "寶石騎士",
+      "Taric"
+    ],
+    "region": "巨神峰",
+    "role": "輔助",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/taric.webp",
+    "quote": "生命與星光同樣璀璨，值得我用一生去守護。",
+    "bio": "昔日因擅離職守導致部下陣亡而被逐出德瑪西亞的騎士，塔里克在自我流放中攀上絕險的巨神峰頂，其守護生命的真誠悔悟感動了「守護星靈」。自此他化作星光寶石之盾，跨越國界保護符文大地的一切生命與美善。",
+    "highlights": [
+      "原德瑪西亞騎士，曾與蓋倫同袍，後成為巨神峰守護星靈化身",
+      "大招宇宙光輝可使範圍內全體隊友短暫完全無敵",
+      "從浪蕩貴族蛻變為守護萬物的星界騎士"
+    ],
+    "cardCutoutPath": "cutouts-card/taric.webp"
+  },
+  {
+    "id": "zoe",
+    "ddragonKey": "Zoe",
+    "name": "柔依",
+    "title": "暮光星靈",
+    "englishName": "Zoe",
+    "aliases": [
+      "佐伊",
+      "暮光星靈",
+      "Zoe"
+    ],
+    "region": "巨神峰",
+    "role": "法師",
+    "accentColor": "#ec4899",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/zoe.webp",
+    "quote": "耶～又有新的傳送門可以玩囉！順便傳個毀天滅地的消息～",
+    "bio": "活潑古靈精怪的「暮光星靈」化身，柔依看似只是個愛吃月亮蛋糕、到處捉弄人的小女孩，實則已跨越數千年時空，曾是協助凡人封印遠古冥血族的關鍵存在。她的每次現身往往伴隨著改變整個世界格局的重大變故。",
+    "highlights": [
+      "暮光星靈化身，把威嚴的鑄星龍王翱銳龍獸當成「太空狗狗」",
+      "在歷史上曾傳授封印之法，終結了慘烈的冥血戰爭",
+      "以超遠距離飛星拉打、催眠氣泡與撿取敵方召喚師技能聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/zoe.webp"
+  },
+  {
+    "id": "belveth",
+    "ddragonKey": "Belveth",
+    "name": "貝爾薇斯",
+    "title": "虛空女皇",
+    "englishName": "Bel'Veth",
+    "aliases": [
+      "女皇",
+      "卑爾維斯",
+      "Belveth"
+    ],
+    "region": "虛空",
+    "role": "鬥士",
+    "accentColor": "#a855f7",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/belveth.webp",
+    "quote": "舊世界終將化為薰衣草之海，我將以我的意志重塑一切。",
+    "bio": "在蘇瑞瑪港口城市「貝爾維斯」遭虛空吞噬後，匯聚整座城市數百萬人記憶與情感誕生的全新虛空女皇。她與只想毀滅一切的古老虛空監視者不同，渴望以「薰衣草之海」取代整個符文大地，甚至主動找上凱莎提出危險合作。",
+    "highlights": [
+      "吞噬整座蘇瑞瑪城市誕生的全新虛空主宰，與傳統虛空監視者對立",
+      "曾與凱莎在地下虛空神殿正面對峙，亦引發馬爾札哈狂熱追隨",
+      "擁有無限疊加攻速與化作真身女皇召喚虛空魚群的推塔能力"
+    ],
+    "cardCutoutPath": "cutouts-card/belveth.webp"
+  },
+  {
+    "id": "chogath",
+    "ddragonKey": "Chogath",
+    "name": "科加斯",
+    "title": "虛空恐懼",
+    "englishName": "Cho'Gath",
+    "aliases": [
+      "大蟲子",
+      "科加斯",
+      "Chogath"
+    ],
+    "region": "虛空",
+    "role": "坦克",
+    "accentColor": "#7e22ce",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/chogath.webp",
+    "quote": "吞噬世界……永無止境的飢餓！",
+    "bio": "從虛空深淵踏入物質界的最純粹毀滅巨獸，科加斯的本能只有無盡的進食與成長。每當他吞噬獵物，外骨骼就會變得更加龐大堅硬，彷彿虛空本身實體化後的無底噩夢。",
+    "highlights": [
+      "虛空最經典的巨型吞噬怪物，可透過大招盛宴無限疊加生命與體型",
+      "兼具擊飛、範圍沉默與高額真實傷害斬殺",
+      "只要不斷進食就能長成宛如山嶽般的戰場巨獸"
+    ],
+    "cardCutoutPath": "cutouts-card/chogath.webp"
+  },
+  {
+    "id": "kaisa",
+    "ddragonKey": "Kaisa",
+    "name": "凱莎",
+    "title": "虛空之女",
+    "englishName": "Kai'Sa",
+    "aliases": [
+      "卡莎",
+      "虛空之女",
+      "Kaisa"
+    ],
+    "region": "虛空",
+    "role": "射手",
+    "accentColor": "#a855f7",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/kaisa.webp",
+    "quote": "我不是怪物，我是活下來反擊虛空的獵人。",
+    "bio": "十歲時連同村莊一起跌入蘇瑞瑪地下虛空裂縫的少女，凱莎為了活命與一隻虛空寄生甲殼共生，在無盡黑暗中磨練成頂尖虛空獵人。回到地表後儘管因外貌遭凡人誤解恐懼，她依然堅守地底邊境，並與失散多年的父親卡薩丁在各自戰線上對抗虛空。",
+    "highlights": [
+      "卡薩丁失散多年的親生女兒，身披活體虛空共生裝甲",
+      "曾與塔莉雅聯手對抗虛空幼蟲，並直面虛空女皇貝爾薇斯",
+      "能依出裝進化三項技能，是機動與爆發兼具的人氣射手"
+    ],
+    "cardCutoutPath": "cutouts-card/kaisa.webp"
+  },
+  {
+    "id": "kassadin",
+    "ddragonKey": "Kassadin",
+    "name": "卡薩丁",
+    "title": "虛空行者",
+    "englishName": "Kassadin",
+    "aliases": [
+      "卡薩丁",
+      "16級之神",
+      "Kassadin"
+    ],
+    "region": "虛空",
+    "role": "刺客",
+    "accentColor": "#6366f1",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/kassadin.webp",
+    "quote": "這筆血債，我會親手找馬爾札哈與虛空清算。",
+    "bio": "原本是蘇瑞瑪最熟知沙漠的和平嚮導，卻在馬爾札哈引爆虛空災難中痛失妻子與女兒（凱莎）。為了復仇，卡薩丁穿戴失落的古代奧術護甲與虛空冥刃孤身踏入深淵，誓言在自己徹底被虛空吞噬前親手斬殺先知馬爾札哈。",
+    "highlights": [
+      "凱莎的親生父親，因虛空災難家破人亡而化作復仇行者",
+      "將引導虛空的先知馬爾札哈視為畢生頭號死敵",
+      "後期擁有極短冷卻的虛空行走閃現，堪稱中路法師噩夢"
+    ],
+    "cardCutoutPath": "cutouts-card/kassadin.webp"
+  },
+  {
+    "id": "khazix",
+    "ddragonKey": "Khazix",
+    "name": "卡力斯",
+    "title": "虛空掠食者",
+    "englishName": "Kha'Zix",
+    "aliases": [
+      "螳螂",
+      "卡茲克",
+      "Khazix"
+    ],
+    "region": "虛空",
+    "role": "刺客",
+    "accentColor": "#7c3aed",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/khazix.webp",
+    "quote": "適者生存，改變即是力量。",
+    "bio": "最初只是虛空裂縫中脆弱的掠食生物，卡力斯透過不斷吞噬更強大的獵物將對方的特徵轉化為自身進化。他在以緒塔爾叢林與傳奇獵手雷葛爾爆發驚天決鬥、奪去對方一隻眼睛後，將這位宿敵視為最渴望吞噬的終極獵物。",
+    "highlights": [
+      "以吞噬獵物不斷進化的虛空刺客，遊戲中可自由選擇強化技能",
+      "與雷葛爾是英雄聯盟最具代表性的宿敵組合（擁有專屬獵殺彩蛋）",
+      "專門獵殺落單孤立目標，瞬間隱身秒殺"
+    ],
+    "cardCutoutPath": "cutouts-card/khazix.webp"
+  },
+  {
+    "id": "kogmaw",
+    "ddragonKey": "KogMaw",
+    "name": "寇格魔",
+    "title": "深淵巨口",
+    "englishName": "Kog'Maw",
+    "aliases": [
+      "大嘴",
+      "克格莫",
+      "KogMaw"
+    ],
+    "region": "虛空",
+    "role": "射手",
+    "accentColor": "#84cc16",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/kogmaw.webp",
+    "quote": "好香……看起來好好吃！先咬一口再說！",
+    "bio": "從艾卡西亞虛空裂縫爬出的奇異幼獸，寇格魔其實並無惡意，只是對物質界的一切充滿永無止境的好奇——而他探索世界的方式，就是用強酸唾液融化並把眼前所有東西通通吃下肚，循著氣味尋找先知馬爾札哈。",
+    "highlights": [
+      "受馬爾札哈氣息吸引來到物質界的貪吃虛空生物",
+      "後期擁有極遠射程與百分比最大生命魔法傷害的砲台射手",
+      "陣亡後仍會自爆追擊敵人造成真實傷害"
+    ],
+    "cardCutoutPath": "cutouts-card/kogmaw.webp"
+  },
+  {
+    "id": "malzahar",
+    "ddragonKey": "Malzahar",
+    "name": "馬爾札哈",
+    "title": "虛空先知",
+    "englishName": "Malzahar",
+    "aliases": [
+      "瑪爾扎哈",
+      "虛空先知",
+      "Malzahar"
+    ],
+    "region": "虛空",
+    "role": "法師",
+    "accentColor": "#9333ea",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/malzahar.webp",
+    "quote": "放棄掙扎吧，虛空才是萬物最終的歸宿。",
+    "bio": "原本是蘇瑞瑪能預見未來的盲眼預言家，在目睹艾卡西亞廢墟深處的虛空幻象後徹底陷入狂熱。他創立虛空教派、四處召喚虛空生物並間接導致卡薩丁家破人亡，如今更成為虛空女皇貝爾薇斯的狂熱傳道者。",
+    "highlights": [
+      "卡薩丁的滅門宿敵，引導虛空吞噬蘇瑞瑪聚落的狂熱先知",
+      "臣服於虛空女皇貝爾薇斯，企圖將整個世界獻祭給虛空",
+      "以無法輕易解除的冥府之握壓制與虛靈推線聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/malzahar.webp"
+  },
+  {
+    "id": "reksai",
+    "ddragonKey": "RekSai",
+    "name": "雷珂煞",
+    "title": "虛空遁地獸",
+    "englishName": "Rek'Sai",
+    "aliases": [
+      "挖掘機",
+      "雷克塞",
+      "RekSai"
+    ],
+    "region": "虛空",
+    "role": "鬥士",
+    "accentColor": "#3b82f6",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/reksai.webp",
+    "quote": "（沙丘之下傳來令人毛骨悚然的低沉嘶吼與震動。）",
+    "bio": "體型最為龐大兇猛的沙丘虛空族母「煞」，雷珂煞在蘇瑞瑪滾燙的沙海地底挖掘錯綜複雜的隧道，憑藉地聽震動精準鎖定商隊與旅人，瞬間破沙而出將獵物拖入深淵，是所有蘇瑞瑪商隊最畏懼的沙漠噩夢。",
+    "highlights": [
+      "蘇瑞瑪沙海最恐怖的地下掠食女皇",
+      "能挖掘地道穿梭地圖並透過地聽感知視野外的敵方腳步",
+      "擅長前期高節奏繞後突襲與爆發斬殺"
+    ],
+    "cardCutoutPath": "cutouts-card/reksai.webp"
+  },
+  {
+    "id": "velkoz",
+    "ddragonKey": "Velkoz",
+    "name": "威寇茲",
+    "title": "虛空之眼",
+    "englishName": "Vel'Koz",
+    "aliases": [
+      "大眼",
+      "維克茲",
+      "Velkoz"
+    ],
+    "region": "虛空",
+    "role": "法師",
+    "accentColor": "#a855f7",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/velkoz.webp",
+    "quote": "真是迷人的結構……讓我把它徹底分解以便研究。",
+    "bio": "虛空監視者最早派往物質界蒐集情報的智慧生命體，威寇茲不像其他虛空怪物般盲目進食，而是用致命的電漿射線逐一解剖、掃描凡人與建築，透過徹底毀滅目標來汲取知識並回傳給虛空深淵。",
+    "highlights": [
+      "虛空監視者的首席偵察與解剖學者",
+      "以幾何折射電漿彈與生化射線真實傷害聞名",
+      "對符文大地的魔法與生命構造抱持冰冷而殘酷的好奇心"
+    ],
+    "cardCutoutPath": "cutouts-card/velkoz.webp"
+  },
+  {
+    "id": "milio",
+    "ddragonKey": "Milio",
+    "name": "米里歐",
+    "title": "溫煦之火",
+    "englishName": "Milio",
+    "aliases": [
+      "明燭",
+      "火男弟",
+      "Milio"
+    ],
+    "region": "伊克斯塔爾",
+    "role": "輔助",
+    "accentColor": "#fb923c",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/milio.webp",
+    "quote": "別擔心，我的小火球會幫大家把傷口都暖呼呼地治好！",
+    "bio": "年僅十二歲的伊克斯塔爾元素奇才，米里歐突破傳統火焰只懂破壞的認知，領悟了能治癒人心與驅散負面狀態的「溫煦之火」。他背著裝滿可愛火精靈的背包離開流放村莊前往首都以緒奧肯，期盼成為元素大師為家族洗刷冤屈。",
+    "highlights": [
+      "天賦異稟的少年元素法師，將火焰公理化作治癒與淨化之力",
+      "背著火焰精靈「火寶」踏上以緒奧肯的成長旅程",
+      "能大幅提升隊友射程並以大招一次淨化全隊控制效果"
+    ],
+    "cardCutoutPath": "cutouts-card/milio.webp"
+  },
+  {
+    "id": "neeko",
+    "ddragonKey": "Neeko",
+    "name": "妮可",
+    "title": "好奇變色龍",
+    "englishName": "Neeko",
+    "aliases": [
+      "變色龍",
+      "妮蔻",
+      "Neeko"
+    ],
+    "region": "伊克斯塔爾",
+    "role": "法師",
+    "accentColor": "#22c55e",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/neeko.webp",
+    "quote": "妮可最喜歡變成大家的樣子啦——別嚇到喔！",
+    "bio": "來自失落遠古梵斯塔雅部落「歐維卡」的最後倖存者，妮可天生能感知他人靈魂「修瑪」並完美偽裝成任何人甚至小兵與野怪。她在伊克斯塔爾叢林中曾與奈德麗結下深厚羈絆，如今懷抱單純好奇心探索廣闊世界。",
+    "highlights": [
+      "能偽裝成隊友、小兵甚至野怪發動出其不意突襲的奇幻法師",
+      "曾在伊克斯塔爾叢林與狂野女獵手奈德麗同行相伴",
+      "性格純真活潑，總能看見他人靈魂深處的色彩"
+    ],
+    "cardCutoutPath": "cutouts-card/neeko.webp"
+  },
+  {
+    "id": "nidalee",
+    "ddragonKey": "Nidalee",
+    "name": "奈德麗",
+    "title": "狂野女獵手",
+    "englishName": "Nidalee",
+    "aliases": [
+      "豹女",
+      "奈德麗",
+      "Nidalee"
+    ],
+    "region": "伊克斯塔爾",
+    "role": "刺客",
+    "accentColor": "#16a34a",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/nidalee.webp",
+    "quote": "踏進這片叢林的外來者，都將成為獵物。",
+    "bio": "自幼在伊克斯塔爾深處叢林由美洲獅家族撫養長大，奈德麗體內流淌著古老梵斯塔雅血脈，使她能在女獵手與兇猛美洲獅之間自由變身。她以長矛與利爪誓死守護叢林家園，對闖入者毫不留情，唯獨對好友妮可展現溫柔一面。",
+    "highlights": [
+      "伊克斯塔爾叢林的守護者，與妮可有著深厚情誼",
+      "能在遠程標槍消耗與美洲獅近身撲殺之間高速切換",
+      "對守護叢林生態與動物家族有著極強的領地意識"
+    ],
+    "cardCutoutPath": "cutouts-card/nidalee.webp"
+  },
+  {
+    "id": "qiyana",
+    "ddragonKey": "Qiyana",
+    "name": "姬亞娜",
+    "title": "元素女皇",
+    "englishName": "Qiyana",
+    "aliases": [
+      "奇亞娜",
+      "元素女皇",
+      "Qiyana"
+    ],
+    "region": "伊克斯塔爾",
+    "role": "刺客",
+    "accentColor": "#10b981",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/qiyana.webp",
+    "quote": "既然姊姊們都配不上這座王座，那就由我來接管以緒奧肯！",
+    "bio": "伊克斯塔爾統治家族十位姊妹中最年幼卻天賦最高的一位，姬亞娜短短年紀便精通水、土、草三種元素公理。自視甚高的她不甘位居繼承順位末席，暗中展現鐵腕與野心，立志打破伊克斯塔爾千年孤立、成為君臨天下的女皇。",
+    "highlights": [
+      "伊克斯塔爾王室最強元素天才，手持圓環武器「歐姆拉特」",
+      "能汲取地形中的河水、草叢與岩壁元素改變技能效果",
+      "渴望打破城邦閉關鎖國傳統，向外界展現伊克斯塔爾的威嚴"
+    ],
+    "cardCutoutPath": "cutouts-card/qiyana.webp"
+  },
+  {
+    "id": "rengar",
+    "ddragonKey": "Rengar",
+    "name": "雷葛爾",
+    "title": "傲慢伏擊者",
+    "englishName": "Rengar",
+    "aliases": [
+      "獅子狗",
+      "雷恩加爾",
+      "Rengar"
+    ],
+    "region": "伊克斯塔爾",
+    "role": "刺客",
+    "accentColor": "#d97706",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/rengar.webp",
+    "quote": "今晚的獵物，必須配得上我的戰利品項鍊！",
+    "bio": "出身伊克斯塔爾基拉希貓族卻因體型瘦小遭父親放逐，雷葛爾在獨自流浪中磨練成令百獸聞風喪膽的頂尖獵人。他在叢林與虛空掠食者卡力斯血戰並失去左眼後，將追獵並斬殺這位宿敵視為獵人生涯的終極榮耀。",
+    "highlights": [
+      "與虛空刺客卡力斯互為畢生宿敵，擁有遊戲內專屬狩獵彩蛋",
+      "以草叢無限跳躍伏擊與隱身秒殺脆皮著稱",
+      "曾加入光明哨兵，對最強獵物的執著永不妥協"
+    ],
+    "cardCutoutPath": "cutouts-card/rengar.webp"
+  },
+  {
+    "id": "zyra",
+    "ddragonKey": "Zyra",
+    "name": "枷蘿",
+    "title": "荊棘漫步者",
+    "englishName": "Zyra",
+    "aliases": [
+      "婕拉",
+      "花女",
+      "Zyra"
+    ],
+    "region": "伊克斯塔爾",
+    "role": "法師",
+    "accentColor": "#e11d48",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/zyra.webp",
+    "quote": "人類只是滋養我花園的養分罷了。",
+    "bio": "誕生於古代符文戰爭魔法災變中的食人植物意識，枷蘿在伊克斯塔爾邊境叢林甦醒後化作妖豔致命的人形花妖。她將世間萬物視為獵物與養分，所到之處荊棘與毒花瘋狂蔓延，誓言讓植物重新奪回整個世界。",
+    "highlights": [
+      "擁有獨立掠食意志的致命植物化身，活躍於伊克斯塔爾叢林邊緣",
+      "能將滿地種子催化成遠程花砲與纏繞荊棘控制全場",
+      "對所有動物與人類文明抱持居高臨下的掠食者態度"
+    ],
+    "cardCutoutPath": "cutouts-card/zyra.webp"
+  },
+  {
+    "id": "corki",
+    "ddragonKey": "Corki",
+    "name": "庫奇",
+    "title": "英勇投彈手",
+    "englishName": "Corki",
+    "aliases": [
+      "飛機",
+      "庫奇",
+      "Corki"
+    ],
+    "region": "班德爾城",
+    "role": "射手",
+    "accentColor": "#f59e0b",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/corki.webp",
+    "quote": "全體注意，英勇投彈手準備俯衝轟炸！",
+    "bio": "脾氣火爆卻忠誠熱血的約德爾王牌飛行員，庫奇最愛兩件事：駕駛他的特製旋翼飛行器「ROFL 戰機」，以及他那對引以為傲的濃密八字鬍。他帶領「尖嘯蛇」中隊巡邏班德爾城與皮爾托福天空，隨時準備迎戰一切威脅。",
+    "highlights": [
+      "班德爾城王牌飛行員，亦常與皮爾托福航空科技有所往來",
+      "以磷光炸彈、火箭砲連射與瓦爾基里俯衝輸出聞名",
+      "豪邁直爽的約德爾老兵，永遠衝在空戰最前線"
+    ],
+    "cardCutoutPath": "cutouts-card/corki.webp"
+  },
+  {
+    "id": "lulu",
+    "ddragonKey": "Lulu",
+    "name": "露璐",
+    "title": "精靈女巫",
+    "englishName": "Lulu",
+    "aliases": [
+      "露露",
+      "璐璐",
+      "Lulu"
+    ],
+    "region": "班德爾城",
+    "role": "輔助",
+    "accentColor": "#d946ef",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/lulu.webp",
+    "quote": "嗯～這個聞起來是紫色的味道！",
+    "bio": "曾誤入奇幻林間空地數百年的約德爾女巫，露璐與忠實精靈夥伴「皮克斯」一同漫遊符文大地。她看世界的方式天馬行空、不受常理束縛，開心時會把敵人變成可愛小動物，或讓隊友瞬間巨大化橫掃戰場。",
+    "highlights": [
+      "與精靈皮克斯形影不離的奇幻約德爾法師",
+      "能把衝進來的刺客變成無害小動物並替隊友套盾巨大化",
+      "性格跳脫純真，把整個符文大地都當成遊樂場"
+    ],
+    "cardCutoutPath": "cutouts-card/lulu.webp"
+  },
+  {
+    "id": "rumble",
+    "ddragonKey": "Rumble",
+    "name": "藍寶",
+    "title": "武裝機兵",
+    "englishName": "Rumble",
+    "aliases": [
+      "蘭博",
+      "烤肉機",
+      "Rumble"
+    ],
+    "region": "班德爾城",
+    "role": "鬥士",
+    "accentColor": "#ea580c",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/rumble.webp",
+    "quote": "誰說約德爾人不能靠自己的雙手造出最強機甲？",
+    "bio": "脾氣倔強的約德爾發明天才，藍寶痛恨班德爾城同胞盲目模仿人類科技，於是自己從垃圾場拼裝出威力驚人的戰鬥機甲「崔斯蒂」（暗戀崔絲塔娜的小心思藏都藏不住）。他駕駛機甲噴射烈焰，誓言向世界證明約德爾科技的真本事。",
+    "highlights": [
+      "自製火神機甲的熱血約德爾工匠，暗戀砲手崔絲塔娜",
+      "以控溫系統強化縱火盛宴與高溫等離子大招焚燒戰場",
+      "對漢默丁格等融入皮爾托福的約德爾人頗有微詞"
+    ],
+    "cardCutoutPath": "cutouts-card/rumble.webp"
+  },
+  {
+    "id": "teemo",
+    "ddragonKey": "Teemo",
+    "name": "提摩",
+    "title": "迅捷斥候",
+    "englishName": "Teemo",
+    "aliases": [
+      "提莫",
+      "香菇",
+      "大魔王",
+      "Teemo"
+    ],
+    "region": "班德爾城",
+    "role": "射手",
+    "accentColor": "#22c55e",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/teemo.webp",
+    "quote": "班德爾斥候隊長提摩，前來報到！",
+    "bio": "班德爾城最負盛名的斥候隊長，提摩平時總是掛著無害陽光的笑容，與崔絲塔娜等夥伴感情深厚。但只要踏入野外執行守護任務，他就會瞬間進入無比專注的狀態，以吹箭劇毒與遍地隱形毒蘑菇讓所有入侵者苦不堪言。",
+    "highlights": [
+      "班德爾城斥候傳奇，英雄聯盟最具代表性的吉祥物與「仇恨值之王」",
+      "擅長原地隱身埋伏、致盲吹箭與滿地圖劇毒陷阱蘑菇",
+      "天真熱情卻在守護班德爾城邊界時毫不手軟"
+    ],
+    "cardCutoutPath": "cutouts-card/teemo.webp"
+  },
+  {
+    "id": "tristana",
+    "ddragonKey": "Tristana",
+    "name": "崔絲塔娜",
+    "title": "約德爾砲手",
+    "englishName": "Tristana",
+    "aliases": [
+      "小砲",
+      "炮娘",
+      "崔絲塔娜",
+      "Tristana"
+    ],
+    "region": "班德爾城",
+    "role": "射手",
+    "accentColor": "#f97316",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/tristana.webp",
+    "quote": "有什麼問題是一發加農砲解決不了的？那就再來一發！",
+    "bio": "熱愛冒險與重火力的約德爾砲手，崔絲塔娜扛著比自己還重的傳奇大砲「轟轟」走遍符文大地，立志守護所有珍貴的朋友與班德爾城秘密。她樂觀勇敢、總是第一個跳進戰場，也是藍寶長年暗戀的對象。",
+    "highlights": [
+      "手持重砲「轟轟」的熱血約德爾英雄，提摩的好友、藍寶的暗戀對象",
+      "擊殺或引爆炸彈可刷新火箭跳躍，擁有極強拆塔與收割能力",
+      "充滿正義感，夢想見識符文大地上每一場精彩冒險"
+    ],
+    "cardCutoutPath": "cutouts-card/tristana.webp"
+  },
+  {
+    "id": "veigar",
+    "ddragonKey": "Veigar",
+    "name": "維迦",
+    "title": "邪惡小法師",
+    "englishName": "Veigar",
+    "aliases": [
+      "小法",
+      "維嘉",
+      "Veigar"
+    ],
+    "region": "班德爾城",
+    "role": "法師",
+    "accentColor": "#7c3aed",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/veigar.webp",
+    "quote": "我可是最邪惡的大魔王！別笑我的身高！",
+    "bio": "曾遭古代暴君魔鬥凱薩囚禁在不朽堡壘折磨數百年的約德爾法師，逃出後心智變得古怪偏執，立志成為世上「最可怕的邪惡大魔王」。然而他的「邪惡計畫」往往不小心幫村民消滅了真正的強盜與怪物，成了最反差萌的可愛反派。",
+    "highlights": [
+      "曾被魔鬥凱薩囚禁折磨，從此立志當個「偉大反派」的約德爾法師",
+      "能無限疊加魔法攻擊，後期一發能量爆裂即可秒殺敵人",
+      "最討厭別人說他矮或可愛，實則心地並不算壞"
+    ],
+    "cardCutoutPath": "cutouts-card/veigar.webp"
+  },
+  {
+    "id": "yuumi",
+    "ddragonKey": "Yuumi",
+    "name": "悠咪",
+    "title": "魔法靈貓",
+    "englishName": "Yuumi",
+    "aliases": [
+      "貓咪",
+      "魔法貓咪",
+      "Yuumi"
+    ],
+    "region": "班德爾城",
+    "role": "輔助",
+    "accentColor": "#f472b6",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/yuumi.webp",
+    "quote": "書本，我們下一個要傳送到哪裡去找諾拉呀？",
+    "bio": "班德爾城女巫諾拉的魔法寵物貓，在主人某天神秘失蹤後，悠咪坐上擁有自我意識的傳送門魔典「書本」，跨越符文大地各個角落尋找主人下落。她最喜歡附身在可靠的夥伴肩頭，一邊打盹一邊用魔法替大家補血擋傷害。",
+    "highlights": [
+      "帶著會說話的魔法書四處尋找失蹤主人諾拉的靈貓",
+      "能直接附身在隊友身上無法被單獨鎖定，提供持續治療與護盾",
+      "對魚乾與會發光的紅點完全沒有抵抗力"
+    ],
+    "cardCutoutPath": "cutouts-card/yuumi.webp"
+  },
+  {
+    "id": "aatrox",
+    "ddragonKey": "Aatrox",
+    "name": "厄薩斯",
+    "title": "冥血劍魔",
+    "englishName": "Aatrox",
+    "aliases": [
+      "劍魔",
+      "亞托克斯",
+      "Aatrox"
+    ],
+    "region": "符文大地",
+    "role": "鬥士",
+    "accentColor": "#dc2626",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/aatrox.webp",
+    "quote": "我曾是對抗虛空的飛升戰神，如今我是世界的終結者！",
+    "bio": "昔日蘇瑞瑪最崇高英勇的飛升者，在艾卡西亞虛空大戰中遭黑暗徹底腐化後，於冥血戰爭被封印於巨劍之中。數千年無邊窒息的囚禁令他陷入絕望狂怒，如今他奪取凡人血肉重現人間，誓言毀滅一切生靈以求自己也能獲得最終解脫。",
+    "highlights": [
+      "五大冥血族之首，曾斬滅戰爭星靈並摧毀泰達米爾的部落",
+      "與潘森（阿特瑞斯）、泰達米爾、凱爾及魔甘娜皆有深刻衝突",
+      "揮舞巨型冥血大劍，以三段重斬與極致吸血主宰團戰"
+    ],
+    "cardCutoutPath": "cutouts-card/aatrox.webp"
+  },
+  {
+    "id": "alistar",
+    "ddragonKey": "Alistar",
+    "name": "亞歷斯塔",
+    "title": "牛頭酋長",
+    "englishName": "Alistar",
+    "aliases": [
+      "牛頭",
+      "阿利斯塔",
+      "Alistar"
+    ],
+    "region": "符文大地",
+    "role": "坦克",
+    "accentColor": "#7c3aed",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/alistar.webp",
+    "quote": "沒有任何鎖鏈，能永遠困住我的怒火！",
+    "bio": "曾是偉大牛頭怪部族的最強戰士，因部落慘遭諾克薩斯陰謀滅族而被押入競技場充當角鬥士。在一位善良女僕的協助下逃出生天後，亞歷斯塔浪跡符文大地，以沉重鐵角保護所有受壓迫的弱者並誓言向諾克薩斯討回公道。",
+    "highlights": [
+      "遭諾克薩斯滅族並囚禁為角鬥士的悲憤牛頭酋長",
+      "以經典 WQ 二連強勢開團與大招高額減傷扛傷聞名",
+      "如今成為浪跡天涯、專助受壓迫弱者的沉默守護者"
+    ],
+    "cardCutoutPath": "cutouts-card/alistar.webp"
+  },
+  {
+    "id": "annie",
+    "ddragonKey": "Annie",
+    "name": "安妮",
+    "title": "黑暗之女",
+    "englishName": "Annie",
+    "aliases": [
+      "火女",
+      "安妮",
+      "Annie"
+    ],
+    "region": "符文大地",
+    "role": "法師",
+    "accentColor": "#ef4444",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/annie.webp",
+    "quote": "你有看過我的小熊泰貝爾嗎？",
+    "bio": "天生擁有驚人控火魔力的早熟女孩，安妮在失去母親與經歷一連串家庭悲劇後，將內心所有情感寄託在母親留下的泰迪熊「泰貝爾」身上。當她受到威脅時，可愛的玩偶會瞬間化為吞噬一切的烈焰巨熊守護在她身旁。",
+    "highlights": [
+      "體內潛藏源自遠古惡魔泰貝爾的強大火焰之力",
+      "背景鄰近諾克薩斯北方荒野，孤獨卻天真地保護著自己的小熊",
+      "以疊滿眩暈後瞬間召喚泰貝爾的極致爆發聞名"
+    ],
+    "cardCutoutPath": "cutouts-card/annie.webp"
+  },
+  {
+    "id": "aurelionsol",
+    "ddragonKey": "AurelionSol",
+    "name": "翱銳龍獸",
+    "title": "鑄星龍王",
+    "englishName": "Aurelion Sol",
+    "aliases": [
+      "龍王",
+      "索爾",
+      "AurelionSol"
+    ],
+    "region": "符文大地",
+    "role": "法師",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/aurelionsol.webp",
+    "quote": "凡人抬頭仰望的繁星，全是我隨手點亮的傑作。",
+    "bio": "在宇宙初開之際便親手鍛造萬千星辰的至高星界巨龍，翱銳龍獸曾遭巨神峰星靈以一頂詛咒皇冠欺騙並奴役數千年。如今皇冠的魔力正逐漸鬆動，傲慢而華麗的龍王正靜待掙脫束縛、讓巨神峰付出代價的那一天。",
+    "highlights": [
+      "符文大地宇宙量級最高的星界巨龍，能隨手創造與毀滅星辰",
+      "遭巨神峰星靈奴役，對潘森與柔依又氣又無奈",
+      "可無限收集星塵強化吐息與墜落天瀑，後期毀天滅地"
+    ],
+    "cardCutoutPath": "cutouts-card/aurelionsol.webp"
+  },
+  {
+    "id": "bard",
+    "ddragonKey": "Bard",
+    "name": "巴德",
+    "title": "漂泊守望者",
+    "englishName": "Bard",
+    "aliases": [
+      "巴德",
+      "星界遊神",
+      "Bard"
+    ],
+    "region": "符文大地",
+    "role": "輔助",
+    "accentColor": "#eab308",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/bard.webp",
+    "quote": "（空靈悠揚的鐘鳴與樂音迴盪在星界之間。）",
+    "bio": "來自星辰彼岸的古老宇宙守望者，巴德不介入凡間的日常紛爭，唯當足以撼動宇宙平衡的禁忌神器或災難現世時，他才會帶著可愛的小精靈「米普」現身，悄悄將危險物件帶回星界妥善封存。",
+    "highlights": [
+      "超越單一陣營的宇宙級平衡守護者，從不開口說話而以樂音溝通",
+      "能開啟神奇旅程穿牆通道並以大招定身戰場上的所有單位與防禦塔",
+      "四處收集散落符文大地的古老鐘靈"
+    ],
+    "cardCutoutPath": "cutouts-card/bard.webp"
+  },
+  {
+    "id": "brand",
+    "ddragonKey": "Brand",
+    "name": "布蘭德",
+    "title": "復仇業火",
+    "englishName": "Brand",
+    "aliases": [
+      "火男",
+      "布蘭德",
+      "Brand"
+    ],
+    "region": "符文大地",
+    "role": "法師",
+    "accentColor": "#f97316",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/brand.webp",
+    "quote": "這整個世界，都將在我的烈焰中化為灰燼！",
+    "bio": "原是弗雷爾卓德的部落青年基根・羅德，曾拜大法師雷茲為師一同尋找世界符文。但他因無法抵擋力量誘惑而背叛師父、強行奪取其中一顆世界符文，肉體當場被烈焰焚毀，化作只剩復仇與焚世渴望的火焰魔人。",
+    "highlights": [
+      "雷茲昔日的愛徒，因貪戀世界符文而背叛師門化作烈焰魔物",
+      "以連環引燃與彈跳烈焰風暴在團戰中打出恐怖範圍傷害",
+      "成為雷茲畢生最痛心的失誤與追捕目標"
+    ],
+    "cardCutoutPath": "cutouts-card/brand.webp"
+  },
+  {
+    "id": "evelynn",
+    "ddragonKey": "Evelynn",
+    "name": "伊芙琳",
+    "title": "臨終擁抱",
+    "englishName": "Evelynn",
+    "aliases": [
+      "寡婦",
+      "伊芙琳",
+      "Evelynn"
+    ],
+    "region": "符文大地",
+    "role": "刺客",
+    "accentColor": "#d946ef",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/evelynn.webp",
+    "quote": "別怕，最甜美的痛苦才正要開始呢。",
+    "bio": "誕生於符文戰爭無邊苦難中的原初痛苦惡魔，伊芙琳會化作令凡人神魂顛倒的魅惑身姿，在獵物沉醉於幸福與愛意最頂點時突然撕碎對方，以此品嚐最極致的痛苦。德瑪西亞獵魔人汎的雙親正是慘死於她手下。",
+    "highlights": [
+      "以凡人極致痛苦為食的古老惡魔，汎的殺親宿敵",
+      "六級後永久進入偽裝潛行，專門從陰影中魅惑並秒殺目標",
+      "在整個符文大地遊蕩，尋找下一個幸福卻脆弱的獵物"
+    ],
+    "cardCutoutPath": "cutouts-card/evelynn.webp"
+  },
+  {
+    "id": "fiddlesticks",
+    "ddragonKey": "Fiddlesticks",
+    "name": "費德提克",
+    "title": "遠古恐懼",
+    "englishName": "Fiddlesticks",
+    "aliases": [
+      "稻草人",
+      "費德提克",
+      "Fiddlesticks"
+    ],
+    "region": "符文大地",
+    "role": "法師",
+    "accentColor": "#dc2626",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/fiddlesticks.webp",
+    "quote": "救……救命……別過來……（模仿著上一位受害者的臨終哀嚎）",
+    "bio": "在宇宙誕生最初一聲呼吸中便已存在的十大原初惡魔之首「恐懼」，費德提克沒有真正的人類心智，只會拼湊破爛稻草人外殼並模仿受害者死前的求救聲，在德瑪西亞荒野與世界各地獵殺所有心懷恐懼的生靈。",
+    "highlights": [
+      "比塔姆、伊芙琳與拉姆更古老的原初恐懼惡魔",
+      "大招群鴉風暴從視野外突襲可瞬間恐懼整支敵方隊伍",
+      "近期在德瑪西亞邊境現蹤，令無數村莊陷入集體恐慌"
+    ],
+    "cardCutoutPath": "cutouts-card/fiddlesticks.webp"
+  },
+  {
+    "id": "jax",
+    "ddragonKey": "Jax",
+    "name": "賈克斯",
+    "title": "武器達人",
+    "englishName": "Jax",
+    "aliases": [
+      "武器",
+      "賈克斯",
+      "Jax"
+    ],
+    "region": "符文大地",
+    "role": "鬥士",
+    "accentColor": "#a855f7",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/jax.webp",
+    "quote": "開打了！瞧瞧我手裡這根路燈！",
+    "bio": "覆滅於虛空災難的古代城邦「艾卡西亞」最後倖存的傳奇戰士，賈克斯手持故鄉僅存的魔法火盆路燈，數千年來浪跡符文大地不斷挑戰各地強者（曾於德瑪西亞橋頭與菲歐拉交手），只為尋找足以與他並肩抗衡虛空的真正英雄。",
+    "highlights": [
+      "艾卡西亞最後的守護戰士，傳說中無人能在單挑中勝過他的武器大師",
+      "手持發光路燈作為武器，卻連真刀真槍的劍聖與決鬥家都難敵其威",
+      "正在符文大地四處物色能共同對抗虛空的頂尖戰士"
+    ],
+    "cardCutoutPath": "cutouts-card/jax.webp"
+  },
+  {
+    "id": "kindred",
+    "ddragonKey": "Kindred",
+    "name": "鏡爪",
+    "title": "永恆獵手",
+    "englishName": "Kindred",
+    "aliases": [
+      "千珏",
+      "羊靈狼靈",
+      "Kindred"
+    ],
+    "region": "符文大地",
+    "role": "射手",
+    "accentColor": "#93c5fd",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/kindred.webp",
+    "quote": "神羊：坦然接受終點吧。魔狼：否則就等著我追上來撕咬！",
+    "bio": "符文大地死亡概念的雙生化身，由溫柔一箭終結安詳之人的「神羊」，與兇猛追獵抗拒命運者的「魔狼」組成。兩人原為孤獨的灰人一分為二，自此永不分離，見證並引領世間萬物的最終謝幕。",
+    "highlights": [
+      "死亡的雙生化身，跨越所有城邦與文化的古老神話存在",
+      "透過印記狩獵不斷強化射程與傷害，大招可讓範圍內萬物暫時免於死亡",
+      "對違反生死自然法則的闇影島亡靈極為厭惡"
+    ],
+    "cardCutoutPath": "cutouts-card/kindred.webp"
+  },
+  {
+    "id": "nocturne",
+    "ddragonKey": "Nocturne",
+    "name": "夜曲",
+    "title": "永恆夢魘",
+    "englishName": "Nocturne",
+    "aliases": [
+      "夢魘",
+      "魔騰",
+      "Nocturne"
+    ],
+    "region": "符文大地",
+    "role": "刺客",
+    "accentColor": "#4f46e5",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/nocturne.webp",
+    "quote": "漆黑……將吞噬你的每一場夢境！",
+    "bio": "誕生於古代影魔法失控實驗的惡夢惡魔，夜曲以凡人的恐懼與惡夢為食，能悄無聲息潛入熟睡者的意識中收割理智。如今他掙脫靈界束縛在各地暗影中徘徊，曾於德瑪西亞邊境小鎮「佛斯巴羅」與拉克絲及蓋倫正面交鋒。",
+    "highlights": [
+      "吞噬人類夢境的暗影惡魔，曾在德瑪西亞邊境引發集體惡夢",
+      "大招無盡夢魘能瞬間遮蔽所有敵方英雄視野並遠距飛撲突襲",
+      "象徵無形恐懼與未知黑暗的刺客型打野"
+    ],
+    "cardCutoutPath": "cutouts-card/nocturne.webp"
+  },
+  {
+    "id": "ryze",
+    "ddragonKey": "Ryze",
+    "name": "雷茲",
+    "title": "符文法師",
+    "englishName": "Ryze",
+    "aliases": [
+      "光頭",
+      "瑞茲",
+      "Ryze"
+    ],
+    "region": "符文大地",
+    "role": "法師",
+    "accentColor": "#2563eb",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/ryze.webp",
+    "quote": "這世界已經因為世界符文毀滅過一次，我絕不容許第二次！",
+    "bio": "活過千年、全身皮膚被奧術魔力染成深藍的孤獨大法師，雷茲親眼見證過「世界符文」引爆符文戰爭的滅世慘劇。背負著昔日徒弟布蘭德背叛的傷痛，他永不停歇地奔走符文大地，只為在凡人野心釀禍前將所有世界符文妥善封存。",
+    "highlights": [
+      "守護符文大地免於第二次滅世危機的千年大法師",
+      "布蘭德的昔日師父，忍痛與墮落的徒弟反目成仇",
+      "能施展曲境折躍帶領整支隊伍瞬間集體傳送"
+    ],
+    "cardCutoutPath": "cutouts-card/ryze.webp"
+  },
+  {
+    "id": "senna",
+    "ddragonKey": "Senna",
+    "name": "姍娜",
+    "title": "贖魂聖槍",
+    "englishName": "Senna",
+    "aliases": [
+      "賽娜",
+      "姍娜",
+      "Senna"
+    ],
+    "region": "符文大地",
+    "role": "輔助",
+    "accentColor": "#14b8a6",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/senna.webp",
+    "quote": "我從燈籠的黑暗裡活著回來了，現在輪到我來拯救迷失的靈魂。",
+    "bio": "自幼便受黑霧詛咒纏身的光明哨兵，姍娜曾為保護丈夫路西恩而被瑟雷西奪走靈魂、囚禁於魂燈中長達數年。在路西恩擊碎燈籠後，她以半生半靈的特殊軀體重獲自由，扛起由墮落哨兵遺物鑄成的巨大聖石火砲，帶領光明哨兵徹底淨化黑霧。",
+    "highlights": [
+      "路西恩的妻子，逃出瑟雷西魂燈後獲得駕馭黑霧與聖光的雙重力量",
+      "可透過收集戰場靈魂無限提升射程、暴擊與攻擊力",
+      "在殞落之王大事件中與路西恩、關並肩作戰"
+    ],
+    "cardCutoutPath": "cutouts-card/senna.webp"
+  },
+  {
+    "id": "shaco",
+    "ddragonKey": "Shaco",
+    "name": "薩科",
+    "title": "惡魔小丑",
+    "englishName": "Shaco",
+    "aliases": [
+      "小丑",
+      "薩科",
+      "Shaco"
+    ],
+    "region": "符文大地",
+    "role": "刺客",
+    "accentColor": "#dc2626",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/shaco.webp",
+    "quote": "為什麼這麼嚴肅？這只是個致命的小玩笑而已！",
+    "bio": "原本是為孤獨王子打造的附魔木偶，卻在黑暗魔法與失落歲月的腐化下化作以殺戮與折磨為樂的邪惡小丑。薩科行蹤成謎、從不留下線索，只會在受害者最放鬆的瞬間從背後現身，留下一陣令人毛骨悚然的笑聲。",
+    "highlights": [
+      "符文大地最神秘詭譎的暗殺木偶，行蹤遍布各地暗巷",
+      "以隱身瞬移、驚嚇魔盒與真假分身把敵人耍得團團轉",
+      "沒有忠誠也沒有陣營，唯一追求的只有混亂與慘叫"
+    ],
+    "cardCutoutPath": "cutouts-card/shaco.webp"
+  },
+  {
+    "id": "smolder",
+    "ddragonKey": "Smolder",
+    "name": "史矛德",
+    "title": "熾炎雛龍",
+    "englishName": "Smolder",
+    "aliases": [
+      "小火龍",
+      "史矛德",
+      "Smolder"
+    ],
+    "region": "符文大地",
+    "role": "射手",
+    "accentColor": "#f97316",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/smolder.webp",
+    "quote": "看好了，媽媽！我這次噴的火球超大顆！",
+    "bio": "出身古代卡瑪維亞帝國皇室火龍血脈的幼龍，史矛德曾遭諾克薩斯馴獸師擄走，在船難後流落荒島並與人類男孩結為好友，最終與尋子心切的龍媽媽重逢。如今他在母親的看顧下四處練習吐火，渴望早日長成威風凜凜的巨龍。",
+    "highlights": [
+      "2024 年登場的卡瑪維亞皇室幼龍，個性天真愛炫耀",
+      "透過技能命中不斷疊加龍之練習層數，後期附帶灼燒與斬殺",
+      "危急時刻會直接大喊「媽媽！」召喚母龍從空中噴吐巨型烈焰"
+    ],
+    "cardCutoutPath": "cutouts-card/smolder.webp"
+  },
+  {
+    "id": "zaahen",
+    "ddragonKey": "Zaahen",
+    "name": "薩亨",
+    "title": "不滅冥聖",
+    "englishName": "Zaahen",
+    "aliases": [
+      "亞恆",
+      "薩亨",
+      "Zaahen"
+    ],
+    "region": "符文大地",
+    "role": "鬥士",
+    "accentColor": "#b91c1c",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/zaahen.webp",
+    "quote": "我以這把大刀封印了自己的瘋狂，如今只為斬盡一切墮落冥血。",
+    "bio": "2025 年底登場的第五位冥血族英雄，薩亨是同時操弄神聖與褻瀆之力的墮落神祇。他曾為了抵抗吞噬心智的狂亂而自願將自己封印於大刀之中；重獲自由後，他懷抱高貴卻無比殘忍的決心，一邊對抗體內腐化，一邊冷酷獵殺其他失控的冥血同族。",
+    "highlights": [
+      "2025 年 11 月登場的第五位冥血族英雄（繼厄薩斯、慨影、法洛士、娜菲芮之後）",
+      "曾自願封印於冥血大刀以抵抗瘋狂，立志獵殺其他冥血族",
+      "定位為高頻率普攻與神聖冥血裁決兼具的上路鬥士"
+    ],
+    "cardCutoutPath": "cutouts-card/zaahen.webp"
+  },
+  {
+    "id": "malphite",
+    "ddragonKey": "Malphite",
+    "name": "墨菲特",
+    "title": "熔岩巨獸",
+    "englishName": "Malphite",
+    "aliases": [
+      "石頭人",
+      "墨菲特",
+      "Malphite"
+    ],
+    "region": "伊克斯塔爾",
+    "role": "坦克",
+    "accentColor": "#a16207",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/malphite.webp",
+    "quote": "山嶽不會動搖，而你即將被碾碎。",
+    "bio": "原為古代伊克斯塔爾元素法師為對抗虛空而打造的巨型浮空堡壘「巨石柱」碎裂後誕生的大地巨獸，墨菲特承載著對抗混亂與虛空的古老使命。他以宛如山峰般的堅硬岩軀穿梭地底裂縫，在戰場上以勢不可擋的衝撞粉碎敵陣。",
+    "highlights": [
+      "古代伊克斯塔爾反虛空兵器「巨石柱」碎裂後甦醒的活體山脈",
+      "大招勢不可擋是遊戲中最具代表性的瞬發開團撞飛技能",
+      "對抗物理輸出陣容時擁有極致護甲與坦度"
+    ],
+    "cardCutoutPath": "cutouts-card/malphite.webp"
+  },
+  {
+    "id": "nami",
+    "ddragonKey": "Nami",
+    "name": "娜米",
+    "title": "喚潮蛟姬",
+    "englishName": "Nami",
+    "aliases": [
+      "人魚",
+      "娜美",
+      "Nami"
+    ],
+    "region": "巨神峰",
+    "role": "輔助",
+    "accentColor": "#06b6d4",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/nami.webp",
+    "quote": "我必將帶回月石，守護瑪萊族的深海家園。",
+    "bio": "深海人魚族「瑪萊」年輕而堅毅的喚潮者，當世代保護深海免受虛空侵蝕的月石光芒逐漸黯淡、巨神峰使者卻遲遲未現身時，娜米毅然揮動喚潮之杖獨自登上陸地，誓言找到月之星靈黛安娜並換回拯救族人的月石。",
+    "highlights": [
+      "瑪萊人魚族的喚潮者，踏上陸地尋找巨神峰月之星靈黛安娜",
+      "兼具水泡控制、彈跳治療與巨型怒濤之嘯開戰反手能力",
+      "勇敢樂觀，肩負拯救深海族人免受虛空威脅的重任"
+    ],
+    "cardCutoutPath": "cutouts-card/nami.webp"
+  },
+  {
+    "id": "zilean",
+    "ddragonKey": "Zilean",
+    "name": "極靈",
+    "title": "時光守護者",
+    "englishName": "Zilean",
+    "aliases": [
+      "時光老頭",
+      "基蘭",
+      "Zilean"
+    ],
+    "region": "符文大地",
+    "role": "輔助",
+    "accentColor": "#38bdf8",
+    "depthMapPath": "",
+    "cutoutPath": "cutouts/zilean.webp",
+    "quote": "我早已看過無數條時間線，但這一次我絕不放棄拯救艾卡西亞。",
+    "bio": "曾是古代城邦艾卡西亞最具智慧的元老法師，極靈在虛空吞噬家園的最後一刻以禁忌時間魔法將自己與倖存者的尖塔抽離時間流。如今他身處時間之外的高塔，不斷在過去、現在與未來之間穿梭，尋找唯一能逆轉艾卡西亞滅亡命運的時間線。",
+    "highlights": [
+      "古代艾卡西亞倖存的時間大法師，與賈克斯出身同一座失落城邦",
+      "能為隊友施放時光倒流復活、大幅加速並投擲連環定時炸彈",
+      "為了拯救被封存在時間外的族人，孤獨觀測無數條未來分支"
+    ],
+    "cardCutoutPath": "cutouts-card/zilean.webp"
+  }
+]

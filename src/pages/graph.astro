@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import RelationGraph from '../components/RelationGraph.astro';
+import champions from '../data/champions.json';
+import relationships from '../data/relationships.json';
+import { getAvatarUrl } from '../utils/ddragon';
+import { withBase } from '../utils/paths';
+
+const allNodes = champions.map((c) => ({
+  id: c.id,
+  name: c.name,
+  region: c.region,
+  avatarUrl: getAvatarUrl(c.ddragonKey),
+  href: withBase(`champions/${c.id}/`),
+}));
+---
+
+<BaseLayout title="互動關係圖譜" description="瀏覽英雄聯盟角色之間的血親、盟友與宿敵互動關係網路。">
+  <section class="container graph-page">
+    <div class="graph-head">
+      <div>
+        <span class="badge">互動網路</span>
+        <h1>英雄關係總覽圖譜</h1>
+        <p>可自由縮放、拖曳節點，依關係類型篩選，點擊英雄頭像直接進入該角色介紹頁。</p>
+      </div>
+      <div class="legend">
+        <span><i style="background:#f472b6;"></i>血親／姊妹</span>
+        <span><i style="background:#0ac8b9;"></i>盟友／搭檔</span>
+        <span><i style="background:#f97316;"></i>宿敵／對立</span>
+      </div>
+    </div>
+
+    <div class="panel">
+      <RelationGraph nodes={allNodes} edges={relationships} height="560px" showFilters={true} />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .graph-page {
+    padding-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .graph-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .graph-head h1 {
+    margin: 0.5rem 0 0.35rem;
+    color: var(--gold-bright);
+    font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+  }
+
+  .graph-head p {
+    margin: 0;
+    color: var(--text-muted);
+  }
+
+  .legend {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+
+  .legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .legend i {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 999px;
+  }
+</style>

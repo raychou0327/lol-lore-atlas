@@ -1,0 +1,400 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import champions from '../data/champions.json';
+import { getSplashUrl, getAvatarUrl } from '../utils/ddragon';
+import { withBase } from '../utils/paths';
+
+const championsHref = withBase('champions/');
+const graphHref = withBase('graph/');
+const featuredHeroSplash = getSplashUrl('Jayce');
+
+const regionCounts = champions.reduce<Record<string, number>>((acc, c) => {
+  acc[c.region] = (acc[c.region] || 0) + 1;
+  return acc;
+}, {});
+
+const gameplayCards = [
+  {
+    tag: '5v5 策略對戰',
+    title: '召喚峽谷的團隊攻防',
+    desc: '兩支五人隊伍各自守衛基地主堡，透過對線發育、視野掌控與團戰配合，一步步推進防禦塔與水晶兵營，率先摧毀敵方主堡即獲勝。',
+  },
+  {
+    tag: '五大位置分工',
+    title: '上路、打野、中路、下路與輔助',
+    desc: `全體 ${champions.length} 位英雄各自擁有獨特技能組與定位——從前排坦克、爆發刺客到遠程射手與團隊輔助，每場對局都能衍生出千變萬化的陣容搭配。`,
+  },
+  {
+    tag: '史詩地圖目標',
+    title: '元素飛龍、虛空幼蟲與巴龍納什',
+    desc: '除了正面交鋒，爭奪河道與野區的關鍵史詩野怪能為全隊帶來永久屬性加成或強大推塔增益，是左右勝負的戰術核心。',
+  },
+];
+
+const regionsMeta = [
+  { name: '皮爾托福', subtitle: '進步之城', desc: '建立在商貿、發明與海克斯科技之上的繁榮上城。' },
+  { name: '佐恩', subtitle: '底城陰影', desc: '充斥煉金科技、街頭勢力與瘋狂創造力的地下工業城。' },
+  { name: '諾克薩斯', subtitle: '力量帝國', desc: '崇尚實力至上的擴張帝國，暗藏黑色玫瑰千年權謀。' },
+  { name: '德瑪西亞', subtitle: '榮耀王國', desc: '以禁魔石構築的堅毅王國，在榮耀與法師覺醒間動盪。' },
+  { name: '愛歐尼亞', subtitle: '初生之土', desc: '崇尚自然與靈界平衡的島嶼大陸，孕育武道與忍術宗師。' },
+  { name: '弗雷爾卓德', subtitle: '極寒冰原', desc: '三部族鼎立與遠古半神並存的殘酷冰雪荒原。' },
+  { name: '蘇瑞瑪', subtitle: '失落砂帝國', desc: '隨著砂皇阿祈爾復生而重見天日的古代飛升文明。' },
+  { name: '比爾吉沃特', subtitle: '海盜港都', desc: '賞金獵人、海盜船長與深海怪物交織的法外之港。' },
+  { name: '闇影島', subtitle: '破敗迷霧', desc: '昔日福光島遭破敗災變吞噬後的亡靈詛咒之地。' },
+  { name: '巨神峰', subtitle: '星靈聖山', desc: '凡人攀登極限、與天界星靈相遇的巍峨聖峰。' },
+  { name: '虛空', subtitle: '吞噬深淵', desc: '來自宇宙裂縫之外、渴望吞噬與重塑物質界的未知恐懼。' },
+  { name: '伊克斯塔爾', subtitle: '元素秘境', desc: '隱居叢林深處、精通自然元素公理的古老城邦。' },
+  { name: '班德爾城', subtitle: '約德爾奇境', desc: '穿梭於靈界傳送門之間、充滿奇幻魔法的約德爾家園。' },
+  { name: '符文大地', subtitle: '無所屬傳奇', desc: '超越單一城邦的星界龍王、遠古惡魔、冥血族與旅者。' },
+];
+
+const featuredIds = ['jinx', 'darius', 'garen', 'yasuo', 'ashe', 'azir', 'viego', 'aatrox'];
+const featuredRoster = featuredIds
+  .map((id) => champions.find((c) => c.id === id))
+  .filter((c): c is (typeof champions)[number] => Boolean(c));
+---
+
+<BaseLayout title="英雄聯盟介紹">
+  <section class="home-hero">
+    <div class="home-hero__bg" aria-hidden="true">
+      <img src={featuredHeroSplash} alt="" />
+      <div class="home-hero__veil"></div>
+    </div>
+
+    <div class="container home-hero__content">
+      <span class="badge">全陣營收錄・共 {champions.length} 位遊戲登場英雄</span>
+      <h1>英雄聯盟<span class="home-hero__en">League of Legends</span></h1>
+      <p class="home-hero__lead">
+        《英雄聯盟》是由 Riot Games 開發的多人線上戰鬥競技場（MOBA）遊戲。在每場 5 對 5 的對局背後，更有一座橫跨 {regionsMeta.length} 個陣營與區域、由 {champions.length} 位英雄交織而成的龐大奇幻宇宙——<strong>符文大地（Runeterra）</strong>。
+      </p>
+      <div class="home-hero__actions">
+        <a href={championsHref} class="btn btn--primary">探索全體 {champions.length} 位英雄 →</a>
+        <a href={graphHref} class="btn">查看互動關係圖譜</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container home-section reveal">
+    <div class="section-intro">
+      <span class="badge">核心玩法</span>
+      <h2>什麼是英雄聯盟？</h2>
+      <p>結合即時操作、策略營運與團隊默契，每一場對局都是從零開始的成長與博弈。</p>
+    </div>
+
+    <div class="card-grid">
+      {gameplayCards.map((item) => (
+        <article class="panel info-card">
+          <span class="info-card__tag">{item.tag}</span>
+          <h3>{item.title}</h3>
+          <p>{item.desc}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="container home-section reveal">
+    <div class="section-intro">
+      <span class="badge">全收錄世界觀</span>
+      <h2>符文大地 {regionsMeta.length} 大陣營總覽</h2>
+      <p>全體 {champions.length} 位遊戲內可玩英雄皆已依陣營分類收錄完畢。</p>
+    </div>
+
+    <div class="region-grid">
+      {regionsMeta.map((r) => (
+        <article class="panel region-card">
+          <div class="region-card__head">
+            <h3>{r.name}</h3>
+            <span class="region-card__sub">{r.subtitle}</span>
+          </div>
+          <p>{r.desc}</p>
+          <span class="region-card__status">已收錄 {regionCounts[r.name] || 0} 位英雄</span>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="container home-section reveal">
+    <div class="section-intro section-intro--row">
+      <div>
+        <span class="badge">快速入口</span>
+        <h2>各大陣營代表英雄</h2>
+      </div>
+      <a href={championsHref} class="link-all">前往完整英雄總覽（共 {champions.length} 位）→</a>
+    </div>
+
+    <div class="quick-roster">
+      {featuredRoster.map((c) => (
+        <a href={withBase(`champions/${c.id}/`)} class="roster-pill">
+          <img src={getAvatarUrl(c.ddragonKey)} alt={c.name} loading="lazy" />
+          <div>
+            <strong>{c.name}</strong>
+            <span>{c.region}・{c.title}</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .home-hero {
+    position: relative;
+    min-height: calc(82svh - 60px);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border-gold);
+  }
+
+  .home-hero__bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .home-hero__bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    filter: saturate(0.85) brightness(0.55);
+    transform: scale(1.04);
+  }
+
+  .home-hero__veil {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(6, 13, 24, 0.92) 0%, rgba(6, 13, 24, 0.58) 52%, rgba(6, 13, 24, 0.25) 100%),
+      linear-gradient(180deg, rgba(6, 13, 24, 0.2) 0%, rgba(6, 13, 24, 0.96) 100%);
+  }
+
+  .home-hero__content {
+    position: relative;
+    z-index: 2;
+    padding: 4rem 0;
+    max-width: 720px;
+    margin-left: max(4vw, calc((100vw - 1180px) / 2));
+  }
+
+  .home-hero h1 {
+    margin: 0.9rem 0 0.75rem;
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    color: var(--gold-bright);
+    display: flex;
+    align-items: baseline;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+    line-height: 1.15;
+  }
+
+  .home-hero__en {
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    color: var(--gold);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .home-hero__lead {
+    margin: 0 0 1.8rem;
+    font-size: 1.05rem;
+    color: #d6e2f2;
+    max-width: 620px;
+  }
+
+  .home-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+  }
+
+  .btn--primary {
+    background: linear-gradient(135deg, rgba(200, 155, 60, 0.35), rgba(10, 200, 185, 0.25));
+    border-color: var(--gold);
+    font-weight: 600;
+  }
+
+  .home-section {
+    padding-top: 3.5rem;
+  }
+
+  .section-intro {
+    margin-bottom: 1.5rem;
+  }
+
+  .section-intro--row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .section-intro h2 {
+    margin: 0.55rem 0 0.35rem;
+    font-size: clamp(1.45rem, 3vw, 2rem);
+    color: var(--gold-bright);
+  }
+
+  .section-intro p {
+    margin: 0;
+    color: var(--text-muted);
+  }
+
+  .link-all {
+    color: var(--cyan);
+    font-size: 0.92rem;
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .info-card__tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    color: var(--cyan);
+    margin-bottom: 0.45rem;
+    letter-spacing: 0.05em;
+  }
+
+  .info-card h3 {
+    margin: 0 0 0.6rem;
+    color: var(--gold-bright);
+    font-size: 1.15rem;
+  }
+
+  .info-card p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+  }
+
+  .region-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+
+  .region-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding: 1.15rem;
+  }
+
+  .region-card__head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .region-card h3 {
+    margin: 0;
+    color: var(--gold-bright);
+    font-size: 1.05rem;
+  }
+
+  .region-card__sub {
+    font-size: 0.78rem;
+    color: var(--gold);
+  }
+
+  .region-card p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+
+  .region-card__status {
+    margin-top: auto;
+    padding-top: 0.45rem;
+    font-size: 0.76rem;
+    color: var(--cyan);
+  }
+
+  .quick-roster {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 0.9rem;
+  }
+
+  .roster-pill {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-panel);
+    transition: transform 0.16s ease, border-color 0.2s ease;
+  }
+
+  .roster-pill:hover {
+    transform: translateY(-2px);
+    border-color: var(--gold);
+  }
+
+  .roster-pill img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    object-fit: cover;
+  }
+
+  .roster-pill strong {
+    display: block;
+    color: var(--gold-bright);
+    font-size: 0.98rem;
+  }
+
+  .roster-pill span {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.65s ease, transform 0.65s ease;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  const targets = document.querySelectorAll<HTMLElement>('.reveal');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    targets.forEach((el) => observer.observe(el));
+  } else {
+    targets.forEach((el) => el.classList.add('is-visible'));
+  }
+</script>

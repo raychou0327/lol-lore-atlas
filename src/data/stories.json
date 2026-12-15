@@ -1,0 +1,248 @@
+[
+  {
+    "id": "piltover-zaun-fracture",
+    "title": "雙城裂痕：進步之城與底城陰影",
+    "region": "皮爾托福／佐恩",
+    "timeline": "海克斯紀元",
+    "summary": "在皮爾托福高聳的尖塔之下，佐恩長年承受工業廢氣與資源不均。隨著海克斯科技崛起與煉金勢力抬頭，上城與底城的矛盾不斷升溫，將兩座城市的命運推向臨界點。",
+    "featuredChampions": [
+      "jinx",
+      "vi",
+      "caitlyn",
+      "ekko",
+      "jayce",
+      "viktor",
+      "camille",
+      "renata",
+      "seraphine"
+    ]
+  },
+  {
+    "id": "sisters-of-zaun",
+    "title": "斷裂的羈絆：爆爆與菲艾",
+    "region": "佐恩",
+    "timeline": "雙城衝突前夕",
+    "summary": "原本只想向姊姊證明自己不是累贅的少女，在一次失控的救援行動中引發無法挽回的災難。多年後重逢，一邊是皮爾托福執法者，一邊已是令雙城聞風喪膽的暴走重砲。",
+    "featuredChampions": [
+      "jinx",
+      "vi",
+      "caitlyn",
+      "ekko",
+      "warwick",
+      "singed"
+    ]
+  },
+  {
+    "id": "hextech-divergence",
+    "title": "海克斯的分歧：明日守護與光榮進化",
+    "region": "皮爾托福",
+    "timeline": "海克斯科技誕生後",
+    "summary": "杰西與維克特曾懷抱相同理想，想讓魔法科技造福所有人。但在上城議會政治、漢默丁格的警示與底城苦難之間，兩人對科技的界線產生根本分歧。",
+    "featuredChampions": [
+      "jayce",
+      "viktor",
+      "heimerdinger",
+      "mel",
+      "ambessa",
+      "blitzcrank"
+    ]
+  },
+  {
+    "id": "trifarix-and-black-rose",
+    "title": "不朽堡壘的陰影：崔法利議會與黑色玫瑰",
+    "region": "諾克薩斯",
+    "timeline": "斯溫執政時期",
+    "summary": "斯溫攜手達瑞斯推翻暴君、建立崔法利議會後，諾克薩斯看似迎來革新，但勒布朗與弗拉迪米爾主導的黑色玫瑰仍在暗中策劃無數實驗與政變，防範古代暴君魔鬥凱薩歸來。",
+    "featuredChampions": [
+      "swain",
+      "darius",
+      "draven",
+      "leblanc",
+      "vladimir",
+      "mordekaiser",
+      "katarina",
+      "rell",
+      "briar",
+      "sion"
+    ]
+  },
+  {
+    "id": "medarda-bloodline",
+    "title": "狼與狐：梅德拉達家族的抉擇",
+    "region": "諾克薩斯／皮爾托福",
+    "timeline": "雙城危機期間",
+    "summary": "為了對抗黑色玫瑰的追殺，戰爭女豪安比薩率軍進駐皮爾托福，卻與堅持外交與和平路線的女兒梅爾正面決裂，也徹底改寫了諾克薩斯與皮爾托福的權力版圖。",
+    "featuredChampions": [
+      "ambessa",
+      "mel",
+      "jayce",
+      "caitlyn",
+      "leblanc"
+    ]
+  },
+  {
+    "id": "demacia-mage-rebellion",
+    "title": "碎裂的禁魔石：德瑪西亞法師叛亂",
+    "region": "德瑪西亞",
+    "timeline": "嘉文四世即位時期",
+    "summary": "賽勒斯掙脫十五年囚禁後掀起席捲王國的法師革命，逼使拉克絲直面自己的光魔法、蓋倫在忠誠與親情間動搖，也讓新王嘉文四世必須重新審視王國數百年來的禁魔律法。",
+    "featuredChampions": [
+      "sylas",
+      "lux",
+      "garen",
+      "jarvaniv",
+      "galio",
+      "xinzhao",
+      "shyvana",
+      "sona"
+    ]
+  },
+  {
+    "id": "winged-protectors-and-shadows",
+    "title": "羽翼與灰燼：德瑪西亞的光明與暗面",
+    "region": "德瑪西亞",
+    "timeline": "建國神話至現代",
+    "summary": "從遠古守護姊妹凱爾與魔甘娜因正義與寬恕反目，到現代獵魔人汎、光明哨兵路西恩與灰燼驅魔師洛克各自對抗潛伏黑暗，德瑪西亞潔白城牆之下始終交織著信仰與人性的考驗。",
+    "featuredChampions": [
+      "kayle",
+      "morgana",
+      "poppy",
+      "vayne",
+      "lucian",
+      "locke",
+      "fiora",
+      "quinn"
+    ]
+  },
+  {
+    "id": "ionia-balance-and-shadow",
+    "title": "均衡與暗影：初生之土的分裂",
+    "region": "愛歐尼亞",
+    "timeline": "諾克薩斯入侵後",
+    "summary": "諾克薩斯入侵徹底改變了和平的愛歐尼亞。均衡教派的慎、創立影流的劫、獨立行動的阿卡莉與連環殺手燼之間的衝突，將靈界與凡間推向動盪邊緣。",
+    "featuredChampions": [
+      "shen",
+      "zed",
+      "akali",
+      "kennen",
+      "kayn",
+      "jhin",
+      "hwei",
+      "irelia",
+      "karma",
+      "yasuo",
+      "yone",
+      "yunara"
+    ]
+  },
+  {
+    "id": "freljord-three-sisters",
+    "title": "極寒三部族與遠古半神",
+    "region": "弗雷爾卓德",
+    "timeline": "寒冰紀元",
+    "summary": "艾希的阿瓦羅薩、史瓦妮的冬之爪與麗珊卓的冰霜守衛在極寒冰原三足鼎立；在神話層面，鄂爾、弗力貝爾與艾妮維亞的半神紛爭，以及深淵下蠢蠢欲動的虛空監視者正悄然逼近。",
+    "featuredChampions": [
+      "ashe",
+      "sejuani",
+      "lissandra",
+      "tryndamere",
+      "braum",
+      "ornn",
+      "volibear",
+      "anivia",
+      "aurora",
+      "udyr",
+      "olaf",
+      "trundle"
+    ]
+  },
+  {
+    "id": "shurima-fall-and-rebirth",
+    "title": "太陽圓盤的重生與虛空裂縫",
+    "region": "蘇瑞瑪／虛空",
+    "timeline": "現代蘇瑞瑪",
+    "summary": "隨著砂皇阿祈爾因後裔希維爾的鮮血奇蹟復生，齊勒斯、雷尼克頓與納瑟斯的千年恩怨再度點燃；與此同時，地底的虛空女皇貝爾薇斯與凱莎、卡薩丁的對決也一觸即發。",
+    "featuredChampions": [
+      "azir",
+      "xerath",
+      "sivir",
+      "nasus",
+      "renekton",
+      "taliyah",
+      "ksante",
+      "kaisa",
+      "kassadin",
+      "malzahar",
+      "belveth"
+    ]
+  },
+  {
+    "id": "ruination-shadow-isles",
+    "title": "破敗之咒：殞落之王與光明哨兵",
+    "region": "闇影島／比爾吉沃特",
+    "timeline": "破敗大事件",
+    "summary": "維爾戈為復活亡妻釋放席捲符文大地的破敗黑霧，促使路西恩、姍娜、關、阿克尚與葛雷夫等光明哨兵跨越海域集結，與約瑞科、茂凱共同直面闇影島千年的詛咒。",
+    "featuredChampions": [
+      "viego",
+      "gwen",
+      "thresh",
+      "lucian",
+      "senna",
+      "kalista",
+      "hecarim",
+      "yorick",
+      "maokai",
+      "vex",
+      "akshan",
+      "graves",
+      "missfortune",
+      "pyke"
+    ]
+  },
+  {
+    "id": "targon-and-darkin",
+    "title": "星靈山巔與遠古冥血之戰",
+    "region": "巨神峰／符文大地",
+    "timeline": "星界與冥血紀元",
+    "summary": "在巨神峰上，烈陽與月環的衝突牽動雷歐娜、黛安娜、亞菲利歐與前來尋求月石的娜米；而在群山之下，潘森與五大冥血族（厄薩斯、慨影、法洛士、娜菲芮、薩亨）的宿命對決從未止息。",
+    "featuredChampions": [
+      "leona",
+      "diana",
+      "aphelios",
+      "nami",
+      "pantheon",
+      "aurelionsol",
+      "zoe",
+      "soraka",
+      "taric",
+      "aatrox",
+      "varus",
+      "kayn",
+      "naafiri",
+      "zaahen"
+    ]
+  },
+  {
+    "id": "ixtal-and-bandle",
+    "title": "秘境叢林與班德爾奇境",
+    "region": "伊克斯塔爾／班德爾城",
+    "timeline": "現代符文大地",
+    "summary": "隱世千年的元素古國伊克斯塔爾正因姬亞娜的野心與米里歐的崛起而迎來變革；而在奇幻的班德爾城，提摩、崔絲塔娜、露璐與維迦等約德爾英雄則以獨特方式守護著世界各地的冒險。",
+    "featuredChampions": [
+      "qiyana",
+      "milio",
+      "neeko",
+      "nidalee",
+      "rengar",
+      "malphite",
+      "zyra",
+      "teemo",
+      "tristana",
+      "rumble",
+      "lulu",
+      "veigar",
+      "corki",
+      "yuumi"
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "League of Legends Champions Data",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "ddragonKey",
+      "name",
+      "title",
+      "englishName",
+      "aliases",
+      "region",
+      "role",
+      "splashUrl",
+      "avatarUrl",
+      "bio"
+    ],
+    "properties": {
+      "id": { "type": "string", "description": "網址用小寫英文 ID，例如 jinx" },
+      "ddragonKey": { "type": "string", "description": "Riot Data Dragon 鍵值，例如 Jinx 或 LeeSin" },
+      "name": { "type": "string", "description": "繁體中文正式名稱" },
+      "title": { "type": "string", "description": "英雄稱號" },
+      "englishName": { "type": "string", "description": "英文原名" },
+      "aliases": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "搜尋用別名（陸服譯名、俗稱、英文）"
+      },
+      "region": { "type": "string", "description": "所屬地區或陣營" },
+      "role": { "type": "string", "description": "定位（射手、鬥士、法師、刺客、坦克、輔助）" },
+      "accentColor": { "type": "string", "description": "角色主題色 HEX，例如 #0ac8b9" },
+      "splashUrl": { "type": "string", "format": "uri" },
+      "avatarUrl": { "type": "string", "format": "uri" },
+      "depthMapUrl": {
+        "type": "string",
+        "description": "選填：相對於 public/ 的深度圖路徑，例如 depth/jinx.webp"
+      },
+      "quote": { "type": "string" },
+      "bio": { "type": "string" },
+      "highlights": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    }
+  }
+}
